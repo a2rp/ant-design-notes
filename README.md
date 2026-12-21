@@ -2,11 +2,11 @@
 
 A structured, chapter-by-chapter learning guide to **Ant Design for React**. The notes will cover the design system, component library, theming, responsive layouts, forms, data-heavy interfaces, accessibility, and practical application patterns.
 
-> **Course status:** Chapters 001 to 009 are complete. The remaining chapter files are outlines and will be completed in order.
+> **Course status:** Chapters 001 to 010 are complete. The remaining chapter files are outlines and will be completed in order.
 
 ## Lesson progress
 
-**9 of 71 chapters complete:** [001 - Follow the Ant Design Learning Roadmap](chapters/001-follow-the-ant-design-learning-roadmap.md), [002 - Understand Ant Design and Ant Design of React](chapters/002-understand-ant-design-and-ant-design-of-react.md), [003 - Explore Ant Design Language and Design Principles](chapters/003-explore-ant-design-language-and-design-principles.md), [004 - Review HTML, CSS, JavaScript, and React Foundations](chapters/004-review-html-css-javascript-and-react-foundations.md), [005 - Prepare the Development Environment](chapters/005-prepare-the-development-environment.md), [006 - Create a React App with Vite](chapters/006-create-a-react-app-with-vite.md), [007 - Install Ant Design and the Icon Package](chapters/007-install-ant-design-and-the-icon-package.md), [008 - Build Your First Ant Design Screen](chapters/008-build-your-first-ant-design-screen.md), [009 - Structure an Ant Design React Application](chapters/009-structure-an-ant-design-react-application.md).
+**10 of 71 chapters complete:** [001 - Follow the Ant Design Learning Roadmap](chapters/001-follow-the-ant-design-learning-roadmap.md), [002 - Understand Ant Design and Ant Design of React](chapters/002-understand-ant-design-and-ant-design-of-react.md), [003 - Explore Ant Design Language and Design Principles](chapters/003-explore-ant-design-language-and-design-principles.md), [004 - Review HTML, CSS, JavaScript, and React Foundations](chapters/004-review-html-css-javascript-and-react-foundations.md), [005 - Prepare the Development Environment](chapters/005-prepare-the-development-environment.md), [006 - Create a React App with Vite](chapters/006-create-a-react-app-with-vite.md), [007 - Install Ant Design and the Icon Package](chapters/007-install-ant-design-and-the-icon-package.md), [008 - Build Your First Ant Design Screen](chapters/008-build-your-first-ant-design-screen.md), [009 - Structure an Ant Design React Application](chapters/009-structure-an-ant-design-react-application.md), [010 - Configure the Application with ConfigProvider](chapters/010-configure-the-application-with-configprovider.md).
 
 ## Start here
 
