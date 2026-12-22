@@ -2,10 +2,12 @@
 
 <hr>
 
-<p align="left"><a href="./070-practice-exercises-and-solutions.md">Previous: Practice Exercises and Solutions</a></p>
-<p align="right"><a href="../README.md">All chapters</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Practice Exercises and Solutions](./070-practice-exercises-and-solutions.md) | [All chapters](../README.md) |
 
-<hr clear="all">
+<hr>
+
 
 
 This final chapter gathers essential terms, answers recurring questions, and gives a practical plan for continuing beyond the notes. Use the glossary as a quick reference, then return to the relevant chapter for examples.
@@ -138,7 +140,8 @@ The 71 chapters now form a path from foundations through components, routing, fo
 
 <hr>
 
-<p align="left"><a href="./070-practice-exercises-and-solutions.md">Previous: Practice Exercises and Solutions</a></p>
-<p align="right"><a href="../README.md">All chapters</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Practice Exercises and Solutions](./070-practice-exercises-and-solutions.md) | [All chapters](../README.md) |
 
-<hr clear="all">
+<hr>

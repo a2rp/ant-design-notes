@@ -2,10 +2,12 @@
 
 <hr>
 
-<p align="left"><a href="./033-build-forms-with-form-and-formitem.md">Previous: Build Forms with Form and Form.Item</a></p>
-<p align="right"><a href="./035-build-dynamic-forms-and-dependent-fields.md">Next: Build Dynamic Forms and Dependent Fields</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Build Forms with Form and Form.Item](./033-build-forms-with-form-and-formitem.md) | [Next: Build Dynamic Forms and Dependent Fields](./035-build-dynamic-forms-and-dependent-fields.md) |
 
-<hr clear="all">
+<hr>
+
 
 
 A form can contain correct fields and still feel difficult if labels are far from controls, errors are vague, or validation interrupts someone while they type. This chapter focuses on form layout and validation decisions that make longer forms easier to scan and complete.
@@ -254,7 +256,8 @@ Do not use placeholder as the only label. It disappears during typing and may no
 
 <hr>
 
-<p align="left"><a href="./033-build-forms-with-form-and-formitem.md">Previous: Build Forms with Form and Form.Item</a></p>
-<p align="right"><a href="./035-build-dynamic-forms-and-dependent-fields.md">Next: Build Dynamic Forms and Dependent Fields</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Build Forms with Form and Form.Item](./033-build-forms-with-form-and-formitem.md) | [Next: Build Dynamic Forms and Dependent Fields](./035-build-dynamic-forms-and-dependent-fields.md) |
 
-<hr clear="all">
+<hr>

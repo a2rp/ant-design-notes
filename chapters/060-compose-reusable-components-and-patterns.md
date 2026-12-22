@@ -2,10 +2,12 @@
 
 <hr>
 
-<p align="left"><a href="./059-customize-brand-styles-safely.md">Previous: Customize Brand Styles Safely</a></p>
-<p align="right"><a href="./061-use-ant-design-with-react-router.md">Next: Use Ant Design with React Router</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Customize Brand Styles Safely](./059-customize-brand-styles-safely.md) | [Next: Use Ant Design with React Router](./061-use-ant-design-with-react-router.md) |
 
-<hr clear="all">
+<hr>
+
 
 
 Reusable components make interfaces more consistent when they capture a real repeated need. Reuse is not the same as making one component handle every possible variation. A good component has a clear responsibility, a small understandable API, and behavior that is tested in the contexts where it is used.
@@ -107,7 +109,8 @@ Document non-obvious prop behavior and supported values. If a component depends 
 
 <hr>
 
-<p align="left"><a href="./059-customize-brand-styles-safely.md">Previous: Customize Brand Styles Safely</a></p>
-<p align="right"><a href="./061-use-ant-design-with-react-router.md">Next: Use Ant Design with React Router</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Customize Brand Styles Safely](./059-customize-brand-styles-safely.md) | [Next: Use Ant Design with React Router](./061-use-ant-design-with-react-router.md) |
 
-<hr clear="all">
+<hr>

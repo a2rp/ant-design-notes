@@ -2,10 +2,12 @@
 
 <hr>
 
-<p align="left"><a href="./069-capstone-build-a-form-driven-workflow.md">Previous: Capstone: Build a Form-Driven Workflow</a></p>
-<p align="right"><a href="./071-glossary-troubleshooting-and-next-steps.md">Next: Glossary, Troubleshooting, and Next Steps</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Capstone: Build a Form-Driven Workflow](./069-capstone-build-a-form-driven-workflow.md) | [Next: Glossary, Troubleshooting, and Next Steps](./071-glossary-troubleshooting-and-next-steps.md) |
 
-<hr clear="all">
+<hr>
+
 
 
 Use these exercises to review the course. Every problem includes an answer in this chapter. Check the installed Ant Design version if an API has changed.
@@ -279,7 +281,8 @@ For each solution, explain the data flow, name the accessible control, and descr
 
 <hr>
 
-<p align="left"><a href="./069-capstone-build-a-form-driven-workflow.md">Previous: Capstone: Build a Form-Driven Workflow</a></p>
-<p align="right"><a href="./071-glossary-troubleshooting-and-next-steps.md">Next: Glossary, Troubleshooting, and Next Steps</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Capstone: Build a Form-Driven Workflow](./069-capstone-build-a-form-driven-workflow.md) | [Next: Glossary, Troubleshooting, and Next Steps](./071-glossary-troubleshooting-and-next-steps.md) |
 
-<hr clear="all">
+<hr>

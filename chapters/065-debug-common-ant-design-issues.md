@@ -2,10 +2,12 @@
 
 <hr>
 
-<p align="left"><a href="./064-improve-performance-and-bundle-size.md">Previous: Improve Performance and Bundle Size</a></p>
-<p align="right"><a href="./066-use-ant-design-with-nextjs-and-server-rendering.md">Next: Use Ant Design with Next.js and Server Rendering</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Improve Performance and Bundle Size](./064-improve-performance-and-bundle-size.md) | [Next: Use Ant Design with Next.js and Server Rendering](./066-use-ant-design-with-nextjs-and-server-rendering.md) |
 
-<hr clear="all">
+<hr>
+
 
 
 When a component looks or behaves unexpectedly, make the problem reproducible before adding a CSS override. Record the Ant Design version, React version, browser, provider configuration, and smallest component example that shows the issue. Many apparent component bugs come from missing styles, conflicting providers, stale state, or an unsupported customization.
@@ -91,7 +93,8 @@ For production-only issues, compare production build settings, browser console o
 
 <hr>
 
-<p align="left"><a href="./064-improve-performance-and-bundle-size.md">Previous: Improve Performance and Bundle Size</a></p>
-<p align="right"><a href="./066-use-ant-design-with-nextjs-and-server-rendering.md">Next: Use Ant Design with Next.js and Server Rendering</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Improve Performance and Bundle Size](./064-improve-performance-and-bundle-size.md) | [Next: Use Ant Design with Next.js and Server Rendering](./066-use-ant-design-with-nextjs-and-server-rendering.md) |
 
-<hr clear="all">
+<hr>

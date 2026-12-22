@@ -2,10 +2,12 @@
 
 <hr>
 
-<p align="left"><a href="./035-build-dynamic-forms-and-dependent-fields.md">Previous: Build Dynamic Forms and Dependent Fields</a></p>
-<p align="right"><a href="./037-present-content-with-card-avatar-badge-and-tag.md">Next: Present Content with Card, Avatar, Badge, and Tag</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Build Dynamic Forms and Dependent Fields](./035-build-dynamic-forms-and-dependent-fields.md) | [Next: Present Content with Card, Avatar, Badge, and Tag](./037-present-content-with-card-avatar-badge-and-tag.md) |
 
-<hr clear="all">
+<hr>
+
 
 
 Ant Design Form can bind its built-in controls directly. A custom or third-party control needs a small adapter when it uses a different value prop, emits a different event shape, or stores a different data type. This chapter shows how to connect those controls without creating duplicate state or confusing validation.
@@ -280,7 +282,8 @@ No. Use it only when asynchronous work can update state outside the form's valid
 
 <hr>
 
-<p align="left"><a href="./035-build-dynamic-forms-and-dependent-fields.md">Previous: Build Dynamic Forms and Dependent Fields</a></p>
-<p align="right"><a href="./037-present-content-with-card-avatar-badge-and-tag.md">Next: Present Content with Card, Avatar, Badge, and Tag</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Build Dynamic Forms and Dependent Fields](./035-build-dynamic-forms-and-dependent-fields.md) | [Next: Present Content with Card, Avatar, Badge, and Tag](./037-present-content-with-card-avatar-badge-and-tag.md) |
 
-<hr clear="all">
+<hr>

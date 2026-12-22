@@ -2,10 +2,12 @@
 
 <hr>
 
-<p align="left"><a href="./004-review-html-css-javascript-and-react-foundations.md">Previous: Review HTML, CSS, JavaScript, and React Foundations</a></p>
-<p align="right"><a href="./006-create-a-react-app-with-vite.md">Next: Create a React App with Vite</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Review HTML, CSS, JavaScript, and React Foundations](./004-review-html-css-javascript-and-react-foundations.md) | [Next: Create a React App with Vite](./006-create-a-react-app-with-vite.md) |
 
-<hr clear="all">
+<hr>
+
 
 
 ## What you will learn
@@ -276,7 +278,8 @@ Your Vite guide says your Node.js version is too old. What is the safe sequence?
 
 <hr>
 
-<p align="left"><a href="./004-review-html-css-javascript-and-react-foundations.md">Previous: Review HTML, CSS, JavaScript, and React Foundations</a></p>
-<p align="right"><a href="./006-create-a-react-app-with-vite.md">Next: Create a React App with Vite</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Review HTML, CSS, JavaScript, and React Foundations](./004-review-html-css-javascript-and-react-foundations.md) | [Next: Create a React App with Vite](./006-create-a-react-app-with-vite.md) |
 
-<hr clear="all">
+<hr>

@@ -2,10 +2,12 @@
 
 <hr>
 
-<p align="left"><a href="./051-show-progress-loading-and-skeleton-states.md">Previous: Show Progress, Loading, and Skeleton States</a></p>
-<p align="right"><a href="./053-guide-users-with-tour.md">Next: Guide Users with Tour</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Show Progress, Loading, and Skeleton States](./051-show-progress-loading-and-skeleton-states.md) | [Next: Guide Users with Tour](./053-guide-users-with-tour.md) |
 
-<hr clear="all">
+<hr>
+
 
 
 Empty, Result, Watermark, and QRCode solve different needs. Empty explains that a collection has no content. Result summarizes an important operation outcome. Watermark marks a region. QRCode encodes a value that can be scanned. Each needs clear context and should not replace the underlying meaning with decoration.
@@ -168,7 +170,8 @@ Provide the destination or invitation URL as readable text with a Copy action, a
 
 <hr>
 
-<p align="left"><a href="./051-show-progress-loading-and-skeleton-states.md">Previous: Show Progress, Loading, and Skeleton States</a></p>
-<p align="right"><a href="./053-guide-users-with-tour.md">Next: Guide Users with Tour</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Show Progress, Loading, and Skeleton States](./051-show-progress-loading-and-skeleton-states.md) | [Next: Guide Users with Tour](./053-guide-users-with-tour.md) |
 
-<hr clear="all">
+<hr>

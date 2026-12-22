@@ -2,10 +2,12 @@
 
 <hr>
 
-<p align="left"><a href="./055-build-a-dashboard-with-ant-design.md">Previous: Build a Dashboard with Ant Design</a></p>
-<p align="right"><a href="./057-support-accessibility-keyboard-and-semantic-dom.md">Next: Support Accessibility, Keyboard Use, and Semantic DOM</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Build a Dashboard with Ant Design](./055-build-a-dashboard-with-ant-design.md) | [Next: Support Accessibility, Keyboard Use, and Semantic DOM](./057-support-accessibility-keyboard-and-semantic-dom.md) |
 
-<hr clear="all">
+<hr>
+
 
 
 Responsive design means the interface adapts to the available space and input method while preserving the task a person came to complete. It is more than shrinking a desktop page. A useful mobile screen has a clear reading order, controls that fit a finger, content that can reflow, and navigation that remains understandable.
@@ -138,7 +140,8 @@ Do not disable browser zoom. Test at 200 percent zoom and check that labels rema
 
 <hr>
 
-<p align="left"><a href="./055-build-a-dashboard-with-ant-design.md">Previous: Build a Dashboard with Ant Design</a></p>
-<p align="right"><a href="./057-support-accessibility-keyboard-and-semantic-dom.md">Next: Support Accessibility, Keyboard Use, and Semantic DOM</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Build a Dashboard with Ant Design](./055-build-a-dashboard-with-ant-design.md) | [Next: Support Accessibility, Keyboard Use, and Semantic DOM](./057-support-accessibility-keyboard-and-semantic-dom.md) |
 
-<hr clear="all">
+<hr>

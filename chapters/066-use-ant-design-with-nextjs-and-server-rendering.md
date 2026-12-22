@@ -2,10 +2,12 @@
 
 <hr>
 
-<p align="left"><a href="./065-debug-common-ant-design-issues.md">Previous: Debug Common Ant Design Issues</a></p>
-<p align="right"><a href="./067-upgrade-and-migrate-ant-design.md">Next: Upgrade and Migrate Ant Design</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Debug Common Ant Design Issues](./065-debug-common-ant-design-issues.md) | [Next: Upgrade and Migrate Ant Design](./067-upgrade-and-migrate-ant-design.md) |
 
-<hr clear="all">
+<hr>
+
 
 
 Next.js App Router pages and layouts are Server Components by default. Ant Design includes interactive controls that need browser behavior, while its CSS-in-JS styles must be collected correctly during server rendering to avoid a flash of unstyled content. Integration requires a small amount of framework-specific setup and clear boundaries between server-rendered and interactive UI.
@@ -163,7 +165,8 @@ Run the production build and inspect server-rendered routes. Test a direct URL a
 
 <hr>
 
-<p align="left"><a href="./065-debug-common-ant-design-issues.md">Previous: Debug Common Ant Design Issues</a></p>
-<p align="right"><a href="./067-upgrade-and-migrate-ant-design.md">Next: Upgrade and Migrate Ant Design</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Debug Common Ant Design Issues](./065-debug-common-ant-design-issues.md) | [Next: Upgrade and Migrate Ant Design](./067-upgrade-and-migrate-ant-design.md) |
 
-<hr clear="all">
+<hr>

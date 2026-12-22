@@ -2,10 +2,12 @@
 
 <hr>
 
-<p align="left"><a href="./015-customize-global-and-component-tokens.md">Previous: Customize Global and Component Tokens</a></p>
-<p align="right"><a href="./017-use-icons-effectively.md">Next: Use Icons Effectively</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Customize Global and Component Tokens](./015-customize-global-and-component-tokens.md) | [Next: Use Icons Effectively](./017-use-icons-effectively.md) |
 
-<hr clear="all">
+<hr>
+
 
 
 Text is the main way an interface communicates labels, explanations, status, and actions. Ant Design's `Typography` components provide consistent heading, paragraph, text, and link styles. They also include useful behaviors such as copy, edit, and ellipsis when those interactions fit the task.
@@ -293,7 +295,8 @@ No. The component exposes an edit interaction and callback. The application deci
 
 <hr>
 
-<p align="left"><a href="./015-customize-global-and-component-tokens.md">Previous: Customize Global and Component Tokens</a></p>
-<p align="right"><a href="./017-use-icons-effectively.md">Next: Use Icons Effectively</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Customize Global and Component Tokens](./015-customize-global-and-component-tokens.md) | [Next: Use Icons Effectively](./017-use-icons-effectively.md) |
 
-<hr clear="all">
+<hr>

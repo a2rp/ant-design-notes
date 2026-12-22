@@ -2,10 +2,12 @@
 
 <hr>
 
-<p align="left"><a href="./011-load-styles-and-understand-style-reset.md">Previous: Load Styles and Understand Style Reset</a></p>
-<p align="right"><a href="./013-work-with-design-tokens-and-theme-algorithms.md">Next: Work with Design Tokens and Theme Algorithms</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Load Styles and Understand Style Reset](./011-load-styles-and-understand-style-reset.md) | [Next: Work with Design Tokens and Theme Algorithms](./013-work-with-design-tokens-and-theme-algorithms.md) |
 
-<hr clear="all">
+<hr>
+
 
 
 ## What you will learn
@@ -270,7 +272,8 @@ Your ordinary Vite page uses default Ant Design styles and has no third-party ca
 
 <hr>
 
-<p align="left"><a href="./011-load-styles-and-understand-style-reset.md">Previous: Load Styles and Understand Style Reset</a></p>
-<p align="right"><a href="./013-work-with-design-tokens-and-theme-algorithms.md">Next: Work with Design Tokens and Theme Algorithms</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Load Styles and Understand Style Reset](./011-load-styles-and-understand-style-reset.md) | [Next: Work with Design Tokens and Theme Algorithms](./013-work-with-design-tokens-and-theme-algorithms.md) |
 
-<hr clear="all">
+<hr>

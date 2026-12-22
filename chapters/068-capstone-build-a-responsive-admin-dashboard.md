@@ -2,10 +2,12 @@
 
 <hr>
 
-<p align="left"><a href="./067-upgrade-and-migrate-ant-design.md">Previous: Upgrade and Migrate Ant Design</a></p>
-<p align="right"><a href="./069-capstone-build-a-form-driven-workflow.md">Next: Capstone: Build a Form-Driven Workflow</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Upgrade and Migrate Ant Design](./067-upgrade-and-migrate-ant-design.md) | [Next: Capstone: Build a Form-Driven Workflow](./069-capstone-build-a-form-driven-workflow.md) |
 
-<hr clear="all">
+<hr>
+
 
 
 This capstone combines the foundations, navigation, forms, data display, themes, responsive layout, and testing patterns from earlier chapters. Build a fictional operations dashboard with sample data. Label the data as illustrative and do not imply that the interface connects to a real business account.
@@ -137,7 +139,8 @@ Test desktop, tablet, and narrow phone widths. Check navigation drawer open/clos
 
 <hr>
 
-<p align="left"><a href="./067-upgrade-and-migrate-ant-design.md">Previous: Upgrade and Migrate Ant Design</a></p>
-<p align="right"><a href="./069-capstone-build-a-form-driven-workflow.md">Next: Capstone: Build a Form-Driven Workflow</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Upgrade and Migrate Ant Design](./067-upgrade-and-migrate-ant-design.md) | [Next: Capstone: Build a Form-Driven Workflow](./069-capstone-build-a-form-driven-workflow.md) |
 
-<hr clear="all">
+<hr>

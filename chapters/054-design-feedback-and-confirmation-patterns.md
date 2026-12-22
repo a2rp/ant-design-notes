@@ -2,10 +2,12 @@
 
 <hr>
 
-<p align="left"><a href="./053-guide-users-with-tour.md">Previous: Guide Users with Tour</a></p>
-<p align="right"><a href="./055-build-a-dashboard-with-ant-design.md">Next: Build a Dashboard with Ant Design</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Guide Users with Tour](./053-guide-users-with-tour.md) | [Next: Build a Dashboard with Ant Design](./055-build-a-dashboard-with-ant-design.md) |
 
-<hr clear="all">
+<hr>
+
 
 
 Feedback should answer three questions: what happened, what is happening now, and what can the person do next? Confirmation should prevent meaningful mistakes without making routine work slow. This chapter combines the component examples from earlier lessons into a decision process for real workflows.
@@ -158,7 +160,8 @@ Only if that behavior is expected and clearly communicated. Keep important detai
 
 <hr>
 
-<p align="left"><a href="./053-guide-users-with-tour.md">Previous: Guide Users with Tour</a></p>
-<p align="right"><a href="./055-build-a-dashboard-with-ant-design.md">Next: Build a Dashboard with Ant Design</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Guide Users with Tour](./053-guide-users-with-tour.md) | [Next: Build a Dashboard with Ant Design](./055-build-a-dashboard-with-ant-design.md) |
 
-<hr clear="all">
+<hr>

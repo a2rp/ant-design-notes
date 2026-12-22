@@ -2,10 +2,12 @@
 
 <hr>
 
-<p align="left"><a href="./049-show-dialogs-with-modal-and-drawer.md">Previous: Show Dialogs with Modal and Drawer</a></p>
-<p align="right"><a href="./051-show-progress-loading-and-skeleton-states.md">Next: Show Progress, Loading, and Skeleton States</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Show Dialogs with Modal and Drawer](./049-show-dialogs-with-modal-and-drawer.md) | [Next: Show Progress, Loading, and Skeleton States](./051-show-progress-loading-and-skeleton-states.md) |
 
-<hr clear="all">
+<hr>
+
 
 
 Alert, Message, and Notification communicate different kinds of feedback. Alert stays in the page and can be read in context. Message is a brief, temporary response to an action. Notification is a larger floating update that can include more detail or actions. Use the least disruptive component that communicates the result.
@@ -169,7 +171,8 @@ Only when the content is urgent enough to interrupt reading. Routine updates are
 
 <hr>
 
-<p align="left"><a href="./049-show-dialogs-with-modal-and-drawer.md">Previous: Show Dialogs with Modal and Drawer</a></p>
-<p align="right"><a href="./051-show-progress-loading-and-skeleton-states.md">Next: Show Progress, Loading, and Skeleton States</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Show Dialogs with Modal and Drawer](./049-show-dialogs-with-modal-and-drawer.md) | [Next: Show Progress, Loading, and Skeleton States](./051-show-progress-loading-and-skeleton-states.md) |
 
-<hr clear="all">
+<hr>

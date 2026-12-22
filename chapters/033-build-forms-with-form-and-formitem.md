@@ -2,10 +2,12 @@
 
 <hr>
 
-<p align="left"><a href="./032-use-slider-rate-colorpicker-and-upload.md">Previous: Use Slider, Rate, ColorPicker, and Upload</a></p>
-<p align="right"><a href="./034-lay-out-forms-and-validate-fields.md">Next: Lay Out Forms and Validate Fields</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Use Slider, Rate, ColorPicker, and Upload](./032-use-slider-rate-colorpicker-and-upload.md) | [Next: Lay Out Forms and Validate Fields](./034-lay-out-forms-and-validate-fields.md) |
 
-<hr clear="all">
+<hr>
+
 
 
 Ant Design `Form` keeps a set of field values together and coordinates validation and submission. `Form.Item` connects a named field to its child control, displays a label and help, and reports validation feedback. This chapter builds a small sign-in form and explains the pieces you will reuse in larger forms.
@@ -294,7 +296,8 @@ Yes. Put helper text in `Form.Item`'s `extra` or `help`. If the layout needs a n
 
 <hr>
 
-<p align="left"><a href="./032-use-slider-rate-colorpicker-and-upload.md">Previous: Use Slider, Rate, ColorPicker, and Upload</a></p>
-<p align="right"><a href="./034-lay-out-forms-and-validate-fields.md">Next: Lay Out Forms and Validate Fields</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Use Slider, Rate, ColorPicker, and Upload](./032-use-slider-rate-colorpicker-and-upload.md) | [Next: Lay Out Forms and Validate Fields](./034-lay-out-forms-and-validate-fields.md) |
 
-<hr clear="all">
+<hr>

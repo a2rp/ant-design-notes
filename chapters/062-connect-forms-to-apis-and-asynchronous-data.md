@@ -2,10 +2,12 @@
 
 <hr>
 
-<p align="left"><a href="./061-use-ant-design-with-react-router.md">Previous: Use Ant Design with React Router</a></p>
-<p align="right"><a href="./063-test-components-and-user-flows.md">Next: Test Components and User Flows</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Use Ant Design with React Router](./061-use-ant-design-with-react-router.md) | [Next: Test Components and User Flows](./063-test-components-and-user-flows.md) |
 
-<hr clear="all">
+<hr>
+
 
 
 Ant Design Form manages field values, validation, and form interaction. It does not decide how an application calls a server, authenticates a request, handles a network failure, or reconciles stale data. Keep those responsibilities explicit so the UI tells users what is happening and preserves their work.
@@ -176,7 +178,8 @@ Use a loading label or `aria-busy` on the relevant region when appropriate. Keep
 
 <hr>
 
-<p align="left"><a href="./061-use-ant-design-with-react-router.md">Previous: Use Ant Design with React Router</a></p>
-<p align="right"><a href="./063-test-components-and-user-flows.md">Next: Test Components and User Flows</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Use Ant Design with React Router](./061-use-ant-design-with-react-router.md) | [Next: Test Components and User Flows](./063-test-components-and-user-flows.md) |
 
-<hr clear="all">
+<hr>

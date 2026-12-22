@@ -2,10 +2,12 @@
 
 <hr>
 
-<p align="left"><a href="./012-understand-css-in-js-and-semantic-dom.md">Previous: Understand CSS-in-JS and Semantic DOM</a></p>
-<p align="right"><a href="./014-create-light-dark-and-compact-themes.md">Next: Create Light, Dark, and Compact Themes</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Understand CSS-in-JS and Semantic DOM](./012-understand-css-in-js-and-semantic-dom.md) | [Next: Create Light, Dark, and Compact Themes](./014-create-light-dark-and-compact-themes.md) |
 
-<hr clear="all">
+<hr>
+
 
 
 Design tokens are named values that describe the visual decisions used across an interface. Instead of scattering color codes, corner radii, and spacing values through component styles, an application can use a shared set of names such as `colorPrimary`, `colorText`, and `borderRadius`. Ant Design uses these tokens to make its components consistent and to let an application change its visual language in one place.
@@ -329,7 +331,8 @@ Yes. The `algorithm` setting accepts an array. For example, `algorithm: [theme.d
 
 <hr>
 
-<p align="left"><a href="./012-understand-css-in-js-and-semantic-dom.md">Previous: Understand CSS-in-JS and Semantic DOM</a></p>
-<p align="right"><a href="./014-create-light-dark-and-compact-themes.md">Next: Create Light, Dark, and Compact Themes</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Understand CSS-in-JS and Semantic DOM](./012-understand-css-in-js-and-semantic-dom.md) | [Next: Create Light, Dark, and Compact Themes](./014-create-light-dark-and-compact-themes.md) |
 
-<hr clear="all">
+<hr>

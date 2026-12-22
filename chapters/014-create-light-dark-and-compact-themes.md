@@ -2,10 +2,12 @@
 
 <hr>
 
-<p align="left"><a href="./013-work-with-design-tokens-and-theme-algorithms.md">Previous: Work with Design Tokens and Theme Algorithms</a></p>
-<p align="right"><a href="./015-customize-global-and-component-tokens.md">Next: Customize Global and Component Tokens</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Work with Design Tokens and Theme Algorithms](./013-work-with-design-tokens-and-theme-algorithms.md) | [Next: Customize Global and Component Tokens](./015-customize-global-and-component-tokens.md) |
 
-<hr clear="all">
+<hr>
+
 
 
 Ant Design provides built-in theme algorithms for a standard light appearance, a dark appearance, and compact spacing. A theme can be changed by updating the `theme` prop passed to `ConfigProvider`. This chapter builds a small theme switcher and explains how to keep the selected mode clear and predictable.
@@ -264,7 +266,8 @@ Those colors are likely hard-coded in your CSS. Use tokens through `theme.useTok
 
 <hr>
 
-<p align="left"><a href="./013-work-with-design-tokens-and-theme-algorithms.md">Previous: Work with Design Tokens and Theme Algorithms</a></p>
-<p align="right"><a href="./015-customize-global-and-component-tokens.md">Next: Customize Global and Component Tokens</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Work with Design Tokens and Theme Algorithms](./013-work-with-design-tokens-and-theme-algorithms.md) | [Next: Customize Global and Component Tokens](./015-customize-global-and-component-tokens.md) |
 
-<hr clear="all">
+<hr>

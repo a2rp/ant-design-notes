@@ -2,10 +2,12 @@
 
 <hr>
 
-<p align="left"><a href="./030-collect-dates-and-times.md">Previous: Collect Dates and Times</a></p>
-<p align="right"><a href="./032-use-slider-rate-colorpicker-and-upload.md">Next: Use Slider, Rate, ColorPicker, and Upload</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Collect Dates and Times](./030-collect-dates-and-times.md) | [Next: Use Slider, Rate, ColorPicker, and Upload](./032-use-slider-rate-colorpicker-and-upload.md) |
 
-<hr clear="all">
+<hr>
+
 
 
 Some choices form a hierarchy, while others require moving many records between two sets. Ant Design provides `Cascader` for choosing a path through related levels, `TreeSelect` for selecting from a tree, and `Transfer` for moving items from a source list to a target list.
@@ -218,7 +220,8 @@ That depends on the data model. Decide whether selecting a parent includes desce
 
 <hr>
 
-<p align="left"><a href="./030-collect-dates-and-times.md">Previous: Collect Dates and Times</a></p>
-<p align="right"><a href="./032-use-slider-rate-colorpicker-and-upload.md">Next: Use Slider, Rate, ColorPicker, and Upload</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Collect Dates and Times](./030-collect-dates-and-times.md) | [Next: Use Slider, Rate, ColorPicker, and Upload](./032-use-slider-rate-colorpicker-and-upload.md) |
 
-<hr clear="all">
+<hr>

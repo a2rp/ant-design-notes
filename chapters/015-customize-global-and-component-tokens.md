@@ -2,10 +2,12 @@
 
 <hr>
 
-<p align="left"><a href="./014-create-light-dark-and-compact-themes.md">Previous: Create Light, Dark, and Compact Themes</a></p>
-<p align="right"><a href="./016-display-text-with-typography.md">Next: Display Text with Typography</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Create Light, Dark, and Compact Themes](./014-create-light-dark-and-compact-themes.md) | [Next: Display Text with Typography](./016-display-text-with-typography.md) |
 
-<hr clear="all">
+<hr>
+
 
 
 Global tokens set shared visual defaults across an Ant Design application. Component tokens let you adjust one component family without changing every other component. Knowing which layer to edit helps keep a theme consistent and prevents a local styling request from turning into a collection of unrelated overrides.
@@ -262,7 +264,8 @@ Use the documented token or component API first. Internal markup and generated c
 
 <hr>
 
-<p align="left"><a href="./014-create-light-dark-and-compact-themes.md">Previous: Create Light, Dark, and Compact Themes</a></p>
-<p align="right"><a href="./016-display-text-with-typography.md">Next: Display Text with Typography</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Create Light, Dark, and Compact Themes](./014-create-light-dark-and-compact-themes.md) | [Next: Display Text with Typography](./016-display-text-with-typography.md) |
 
-<hr clear="all">
+<hr>

@@ -2,10 +2,12 @@
 
 <hr>
 
-<p align="left"><a href="./016-display-text-with-typography.md">Previous: Display Text with Typography</a></p>
-<p align="right"><a href="./018-build-actions-with-button-and-floatbutton.md">Next: Build Actions with Button and FloatButton</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Display Text with Typography](./016-display-text-with-typography.md) | [Next: Build Actions with Button and FloatButton](./018-build-actions-with-button-and-floatbutton.md) |
 
-<hr clear="all">
+<hr>
+
 
 
 Icons help people recognize actions and concepts quickly, but an icon should not make an interface harder to understand. Ant Design Icons provides React components for icons that work with Ant Design's visual system. This chapter covers installation, imports, sizing, color, accessible labels, and choosing an icon that fits its purpose.
@@ -175,7 +177,8 @@ Yes. A class is useful for repeated visual styling. For state-sensitive colors, 
 
 <hr>
 
-<p align="left"><a href="./016-display-text-with-typography.md">Previous: Display Text with Typography</a></p>
-<p align="right"><a href="./018-build-actions-with-button-and-floatbutton.md">Next: Build Actions with Button and FloatButton</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Display Text with Typography](./016-display-text-with-typography.md) | [Next: Build Actions with Button and FloatButton](./018-build-actions-with-button-and-floatbutton.md) |
 
-<hr clear="all">
+<hr>

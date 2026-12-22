@@ -2,10 +2,12 @@
 
 <hr>
 
-<p align="left"><a href="./027-collect-text-with-input-textarea-and-inputnumber.md">Previous: Collect Text with Input, TextArea, and InputNumber</a></p>
-<p align="right"><a href="./029-choose-values-with-select-autocomplete-and-mentions.md">Next: Choose Values with Select, AutoComplete, and Mentions</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Collect Text with Input, TextArea, and InputNumber](./027-collect-text-with-input-textarea-and-inputnumber.md) | [Next: Choose Values with Select, AutoComplete, and Mentions](./029-choose-values-with-select-autocomplete-and-mentions.md) |
 
-<hr clear="all">
+<hr>
+
 
 
 Checkbox, Radio, and Switch all collect choices, but they communicate different interactions. A checkbox supports one independent choice or several selections. A radio group selects exactly one option from a small set. A switch immediately turns a setting on or off. Choosing the right control helps users predict what will happen.
@@ -211,7 +213,8 @@ No. It represents a partial selection of child options. Store the selected child
 
 <hr>
 
-<p align="left"><a href="./027-collect-text-with-input-textarea-and-inputnumber.md">Previous: Collect Text with Input, TextArea, and InputNumber</a></p>
-<p align="right"><a href="./029-choose-values-with-select-autocomplete-and-mentions.md">Next: Choose Values with Select, AutoComplete, and Mentions</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Collect Text with Input, TextArea, and InputNumber](./027-collect-text-with-input-textarea-and-inputnumber.md) | [Next: Choose Values with Select, AutoComplete, and Mentions](./029-choose-values-with-select-autocomplete-and-mentions.md) |
 
-<hr clear="all">
+<hr>

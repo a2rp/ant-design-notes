@@ -2,10 +2,12 @@
 
 <hr>
 
-<p align="left"><a href="./031-choose-hierarchical-and-multiple-values.md">Previous: Choose Hierarchical and Multiple Values</a></p>
-<p align="right"><a href="./033-build-forms-with-form-and-formitem.md">Next: Build Forms with Form and Form.Item</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Choose Hierarchical and Multiple Values](./031-choose-hierarchical-and-multiple-values.md) | [Next: Build Forms with Form and Form.Item](./033-build-forms-with-form-and-formitem.md) |
 
-<hr clear="all">
+<hr>
+
 
 
 This chapter covers four controls that let people set a value, give a rating, choose a color, or select files. They look different, but each one benefits from the same form design habits: explain the value, show the current selection, validate early, and make the result useful to the person filling out the form.
@@ -267,7 +269,8 @@ Use `onChange` when the interface needs to react continuously while a color chan
 
 <hr>
 
-<p align="left"><a href="./031-choose-hierarchical-and-multiple-values.md">Previous: Choose Hierarchical and Multiple Values</a></p>
-<p align="right"><a href="./033-build-forms-with-form-and-formitem.md">Next: Build Forms with Form and Form.Item</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Choose Hierarchical and Multiple Values](./031-choose-hierarchical-and-multiple-values.md) | [Next: Build Forms with Form and Form.Item](./033-build-forms-with-form-and-formitem.md) |
 
-<hr clear="all">
+<hr>

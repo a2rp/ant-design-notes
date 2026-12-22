@@ -2,10 +2,12 @@
 
 <hr>
 
-<p align="left"><a href="./018-build-actions-with-button-and-floatbutton.md">Previous: Build Actions with Button and FloatButton</a></p>
-<p align="right"><a href="./020-build-responsive-grids-and-breakpoints.md">Next: Build Responsive Grids and Breakpoints</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Build Actions with Button and FloatButton](./018-build-actions-with-button-and-floatbutton.md) | [Next: Build Responsive Grids and Breakpoints](./020-build-responsive-grids-and-breakpoints.md) |
 
-<hr clear="all">
+<hr>
+
 
 
 Most application pages have a shared structure: a navigation area, a header, a main content region, and sometimes a footer or sidebar. Ant Design's `Layout` components provide a starting structure for these regions. They do not decide the complete page design for you, but they help organize a responsive shell.
@@ -180,7 +182,8 @@ Yes. Layout supports nested structures and more than one `Sider`. Use multiple s
 
 <hr>
 
-<p align="left"><a href="./018-build-actions-with-button-and-floatbutton.md">Previous: Build Actions with Button and FloatButton</a></p>
-<p align="right"><a href="./020-build-responsive-grids-and-breakpoints.md">Next: Build Responsive Grids and Breakpoints</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Build Actions with Button and FloatButton](./018-build-actions-with-button-and-floatbutton.md) | [Next: Build Responsive Grids and Breakpoints](./020-build-responsive-grids-and-breakpoints.md) |
 
-<hr clear="all">
+<hr>

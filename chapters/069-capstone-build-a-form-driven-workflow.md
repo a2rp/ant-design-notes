@@ -2,10 +2,12 @@
 
 <hr>
 
-<p align="left"><a href="./068-capstone-build-a-responsive-admin-dashboard.md">Previous: Capstone: Build a Responsive Admin Dashboard</a></p>
-<p align="right"><a href="./070-practice-exercises-and-solutions.md">Next: Practice Exercises and Solutions</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Capstone: Build a Responsive Admin Dashboard](./068-capstone-build-a-responsive-admin-dashboard.md) | [Next: Practice Exercises and Solutions](./070-practice-exercises-and-solutions.md) |
 
-<hr clear="all">
+<hr>
+
 
 
 This capstone builds a four-step onboarding and plan selection flow using Ant Design Form, Steps, Radio, Select, Alert, and Result. It demonstrates client-side interaction only. No account is created, no payment is taken, and no information is sent to a server.
@@ -145,7 +147,8 @@ Associate labels with inputs, announce validation errors, keep focus visible, an
 
 <hr>
 
-<p align="left"><a href="./068-capstone-build-a-responsive-admin-dashboard.md">Previous: Capstone: Build a Responsive Admin Dashboard</a></p>
-<p align="right"><a href="./070-practice-exercises-and-solutions.md">Next: Practice Exercises and Solutions</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Capstone: Build a Responsive Admin Dashboard](./068-capstone-build-a-responsive-admin-dashboard.md) | [Next: Practice Exercises and Solutions](./070-practice-exercises-and-solutions.md) |
 
-<hr clear="all">
+<hr>

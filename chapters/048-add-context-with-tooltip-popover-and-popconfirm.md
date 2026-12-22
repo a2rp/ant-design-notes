@@ -2,10 +2,12 @@
 
 <hr>
 
-<p align="left"><a href="./047-organize-content-with-collapse-and-calendar.md">Previous: Organize Content with Collapse and Calendar</a></p>
-<p align="right"><a href="./049-show-dialogs-with-modal-and-drawer.md">Next: Show Dialogs with Modal and Drawer</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Organize Content with Collapse and Calendar](./047-organize-content-with-collapse-and-calendar.md) | [Next: Show Dialogs with Modal and Drawer](./049-show-dialogs-with-modal-and-drawer.md) |
 
-<hr clear="all">
+<hr>
+
 
 
 Tooltip, Popover, and Popconfirm all place content near a trigger, but they serve different purposes. Tooltip gives a short explanation. Popover can hold richer content or actions. Popconfirm asks for confirmation before an action. Choosing the right one keeps the interface helpful without adding unnecessary dialogs.
@@ -207,7 +209,8 @@ Usually not. Keep it open, show the failure, and let the user retry or cancel.
 
 <hr>
 
-<p align="left"><a href="./047-organize-content-with-collapse-and-calendar.md">Previous: Organize Content with Collapse and Calendar</a></p>
-<p align="right"><a href="./049-show-dialogs-with-modal-and-drawer.md">Next: Show Dialogs with Modal and Drawer</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Organize Content with Collapse and Calendar](./047-organize-content-with-collapse-and-calendar.md) | [Next: Show Dialogs with Modal and Drawer](./049-show-dialogs-with-modal-and-drawer.md) |
 
-<hr clear="all">
+<hr>

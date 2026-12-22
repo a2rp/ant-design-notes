@@ -2,10 +2,12 @@
 
 <hr>
 
-<p align="left"><a href="./010-configure-the-application-with-configprovider.md">Previous: Configure the Application with ConfigProvider</a></p>
-<p align="right"><a href="./012-understand-css-in-js-and-semantic-dom.md">Next: Understand CSS-in-JS and Semantic DOM</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Configure the Application with ConfigProvider](./010-configure-the-application-with-configprovider.md) | [Next: Understand CSS-in-JS and Semantic DOM](./012-understand-css-in-js-and-semantic-dom.md) |
 
-<hr clear="all">
+<hr>
+
 
 
 ## What you will learn
@@ -236,7 +238,8 @@ Name four things to inspect after adding a reset.
 
 <hr>
 
-<p align="left"><a href="./010-configure-the-application-with-configprovider.md">Previous: Configure the Application with ConfigProvider</a></p>
-<p align="right"><a href="./012-understand-css-in-js-and-semantic-dom.md">Next: Understand CSS-in-JS and Semantic DOM</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Configure the Application with ConfigProvider](./010-configure-the-application-with-configprovider.md) | [Next: Understand CSS-in-JS and Semantic DOM](./012-understand-css-in-js-and-semantic-dom.md) |
 
-<hr clear="all">
+<hr>

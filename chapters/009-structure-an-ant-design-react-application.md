@@ -2,10 +2,12 @@
 
 <hr>
 
-<p align="left"><a href="./008-build-your-first-ant-design-screen.md">Previous: Build Your First Ant Design Screen</a></p>
-<p align="right"><a href="./010-configure-the-application-with-configprovider.md">Next: Configure the Application with ConfigProvider</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Build Your First Ant Design Screen](./008-build-your-first-ant-design-screen.md) | [Next: Configure the Application with ConfigProvider](./010-configure-the-application-with-configprovider.md) |
 
-<hr clear="all">
+<hr>
+
 
 
 ## What you will learn
@@ -361,7 +363,8 @@ In the example, why does `SetupTaskCard` receive `onComplete`?
 
 <hr>
 
-<p align="left"><a href="./008-build-your-first-ant-design-screen.md">Previous: Build Your First Ant Design Screen</a></p>
-<p align="right"><a href="./010-configure-the-application-with-configprovider.md">Next: Configure the Application with ConfigProvider</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Build Your First Ant Design Screen](./008-build-your-first-ant-design-screen.md) | [Next: Configure the Application with ConfigProvider](./010-configure-the-application-with-configprovider.md) |
 
-<hr clear="all">
+<hr>

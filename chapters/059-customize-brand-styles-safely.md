@@ -2,10 +2,12 @@
 
 <hr>
 
-<p align="left"><a href="./058-localize-content-and-handle-direction-and-dates.md">Previous: Localize Content and Handle Direction and Dates</a></p>
-<p align="right"><a href="./060-compose-reusable-components-and-patterns.md">Next: Compose Reusable Components and Patterns</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Localize Content and Handle Direction and Dates](./058-localize-content-and-handle-direction-and-dates.md) | [Next: Compose Reusable Components and Patterns](./060-compose-reusable-components-and-patterns.md) |
 
-<hr clear="all">
+<hr>
+
 
 
 A branded interface should feel distinct while remaining consistent, readable, and maintainable. Ant Design's token system is the preferred starting point because it lets the library coordinate colors, spacing, borders, and component states. Reaching immediately for broad CSS selectors can fix one screenshot while quietly breaking other pages, themes, or upgrades.
@@ -135,7 +137,8 @@ When a token does not produce the desired result, inspect the component's token 
 
 <hr>
 
-<p align="left"><a href="./058-localize-content-and-handle-direction-and-dates.md">Previous: Localize Content and Handle Direction and Dates</a></p>
-<p align="right"><a href="./060-compose-reusable-components-and-patterns.md">Next: Compose Reusable Components and Patterns</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Localize Content and Handle Direction and Dates](./058-localize-content-and-handle-direction-and-dates.md) | [Next: Compose Reusable Components and Patterns](./060-compose-reusable-components-and-patterns.md) |
 
-<hr clear="all">
+<hr>

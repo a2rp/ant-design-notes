@@ -2,10 +2,12 @@
 
 <hr>
 
-<p align="left"><a href="./026-navigate-flows-with-steps-pagination-and-anchor.md">Previous: Navigate Flows with Steps, Pagination, and Anchor</a></p>
-<p align="right"><a href="./028-collect-choices-with-checkbox-radio-and-switch.md">Next: Collect Choices with Checkbox, Radio, and Switch</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Navigate Flows with Steps, Pagination, and Anchor](./026-navigate-flows-with-steps-pagination-and-anchor.md) | [Next: Collect Choices with Checkbox, Radio, and Switch](./028-collect-choices-with-checkbox-radio-and-switch.md) |
 
-<hr clear="all">
+<hr>
+
 
 
 Ant Design provides `Input` for short text, `Input.TextArea` for multi-line text, and `InputNumber` for numeric values. The control should match the kind of value being collected. This chapter covers controlled values, labels, prefixes, character counts, limits, numeric formatting, and the difference between display formatting and stored data.
@@ -215,7 +217,8 @@ No. Show a counter when a meaningful limit exists or users need to plan content 
 
 <hr>
 
-<p align="left"><a href="./026-navigate-flows-with-steps-pagination-and-anchor.md">Previous: Navigate Flows with Steps, Pagination, and Anchor</a></p>
-<p align="right"><a href="./028-collect-choices-with-checkbox-radio-and-switch.md">Next: Collect Choices with Checkbox, Radio, and Switch</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Navigate Flows with Steps, Pagination, and Anchor](./026-navigate-flows-with-steps-pagination-and-anchor.md) | [Next: Collect Choices with Checkbox, Radio, and Switch](./028-collect-choices-with-checkbox-radio-and-switch.md) |
 
-<hr clear="all">
+<hr>

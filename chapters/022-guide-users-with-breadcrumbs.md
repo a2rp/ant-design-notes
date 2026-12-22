@@ -2,10 +2,12 @@
 
 <hr>
 
-<p align="left"><a href="./021-arrange-content-with-flex-space-and-divider.md">Previous: Arrange Content with Flex, Space, and Divider</a></p>
-<p align="right"><a href="./023-navigate-with-menus.md">Next: Navigate with Menus</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Arrange Content with Flex, Space, and Divider](./021-arrange-content-with-flex-space-and-divider.md) | [Next: Navigate with Menus](./023-navigate-with-menus.md) |
 
-<hr clear="all">
+<hr>
+
 
 
 A breadcrumb shows where the current page sits in a hierarchy and gives users a short path back to higher levels. It is most useful in applications with nested sections, such as Workspace, Projects, and Project details. A breadcrumb should match the real information architecture and should not replace the main navigation.
@@ -152,7 +154,8 @@ It can accept route-like `items`, and `itemRender` can adapt the rendered item. 
 
 <hr>
 
-<p align="left"><a href="./021-arrange-content-with-flex-space-and-divider.md">Previous: Arrange Content with Flex, Space, and Divider</a></p>
-<p align="right"><a href="./023-navigate-with-menus.md">Next: Navigate with Menus</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Arrange Content with Flex, Space, and Divider](./021-arrange-content-with-flex-space-and-divider.md) | [Next: Navigate with Menus](./023-navigate-with-menus.md) |
 
-<hr clear="all">
+<hr>

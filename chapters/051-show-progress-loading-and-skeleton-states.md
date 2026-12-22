@@ -2,10 +2,12 @@
 
 <hr>
 
-<p align="left"><a href="./050-give-feedback-with-alert-message-and-notification.md">Previous: Give Feedback with Alert, Message, and Notification</a></p>
-<p align="right"><a href="./052-handle-empty-results-and-use-result-watermark-and-qrcode.md">Next: Handle Empty Results and Use Result, Watermark, and QRCode</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Give Feedback with Alert, Message, and Notification](./050-give-feedback-with-alert-message-and-notification.md) | [Next: Handle Empty Results and Use Result, Watermark, and QRCode](./052-handle-empty-results-and-use-result-watermark-and-qrcode.md) |
 
-<hr clear="all">
+<hr>
+
 
 
 Progress, Spin, and Skeleton tell users that work is happening, but each communicates a different state. Progress is useful when completion can be measured. Spin indicates ongoing work when the duration or percentage is unknown. Skeleton reserves the shape of content while it loads, especially on a first visit.
@@ -157,7 +159,8 @@ No. Loading means work is pending. Empty means the request succeeded and there i
 
 <hr>
 
-<p align="left"><a href="./050-give-feedback-with-alert-message-and-notification.md">Previous: Give Feedback with Alert, Message, and Notification</a></p>
-<p align="right"><a href="./052-handle-empty-results-and-use-result-watermark-and-qrcode.md">Next: Handle Empty Results and Use Result, Watermark, and QRCode</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Give Feedback with Alert, Message, and Notification](./050-give-feedback-with-alert-message-and-notification.md) | [Next: Handle Empty Results and Use Result, Watermark, and QRCode](./052-handle-empty-results-and-use-result-watermark-and-qrcode.md) |
 
-<hr clear="all">
+<hr>

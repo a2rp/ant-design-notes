@@ -2,10 +2,12 @@
 
 <hr>
 
-<p align="left"><a href="./023-navigate-with-menus.md">Previous: Navigate with Menus</a></p>
-<p align="right"><a href="./025-switch-views-with-tabs-and-segmented-controls.md">Next: Switch Views with Tabs and Segmented Controls</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Navigate with Menus](./023-navigate-with-menus.md) | [Next: Switch Views with Tabs and Segmented Controls](./025-switch-views-with-tabs-and-segmented-controls.md) |
 
-<hr clear="all">
+<hr>
+
 
 
 Dropdown hides a set of related choices behind a trigger. It is useful when a control has several actions and showing them all would make the page crowded. This chapter covers menu items, trigger modes, controlled visibility, safe actions, and how Dropdown differs from navigation Menu and Popover.
@@ -194,7 +196,8 @@ Use Popover for custom popup content such as a small interactive panel. Use Drop
 
 <hr>
 
-<p align="left"><a href="./023-navigate-with-menus.md">Previous: Navigate with Menus</a></p>
-<p align="right"><a href="./025-switch-views-with-tabs-and-segmented-controls.md">Next: Switch Views with Tabs and Segmented Controls</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Navigate with Menus](./023-navigate-with-menus.md) | [Next: Switch Views with Tabs and Segmented Controls](./025-switch-views-with-tabs-and-segmented-controls.md) |
 
-<hr clear="all">
+<hr>

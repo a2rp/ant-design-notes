@@ -2,10 +2,12 @@
 
 <hr>
 
-<p align="left"><a href="../README.md">All chapters</a></p>
-<p align="right"><a href="./002-understand-ant-design-and-ant-design-of-react.md">Next: Understand Ant Design and Ant Design of React</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [All chapters](../README.md) | [Next: Understand Ant Design and Ant Design of React](./002-understand-ant-design-and-ant-design-of-react.md) |
 
-<hr clear="all">
+<hr>
+
 
 
 ## What you will learn
@@ -282,7 +284,8 @@ Your answers may differ. The important part is to study with a question and test
 
 <hr>
 
-<p align="left"><a href="../README.md">All chapters</a></p>
-<p align="right"><a href="./002-understand-ant-design-and-ant-design-of-react.md">Next: Understand Ant Design and Ant Design of React</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [All chapters](../README.md) | [Next: Understand Ant Design and Ant Design of React](./002-understand-ant-design-and-ant-design-of-react.md) |
 
-<hr clear="all">
+<hr>

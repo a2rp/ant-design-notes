@@ -2,10 +2,12 @@
 
 <hr>
 
-<p align="left"><a href="./001-follow-the-ant-design-learning-roadmap.md">Previous: Follow the Ant Design Learning Roadmap</a></p>
-<p align="right"><a href="./003-explore-ant-design-language-and-design-principles.md">Next: Explore Ant Design Language and Design Principles</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Follow the Ant Design Learning Roadmap](./001-follow-the-ant-design-learning-roadmap.md) | [Next: Explore Ant Design Language and Design Principles](./003-explore-ant-design-language-and-design-principles.md) |
 
-<hr clear="all">
+<hr>
+
 
 
 ## What you will learn
@@ -269,7 +271,8 @@ Your page contains one heading and one paragraph. Is a component library automat
 
 <hr>
 
-<p align="left"><a href="./001-follow-the-ant-design-learning-roadmap.md">Previous: Follow the Ant Design Learning Roadmap</a></p>
-<p align="right"><a href="./003-explore-ant-design-language-and-design-principles.md">Next: Explore Ant Design Language and Design Principles</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Follow the Ant Design Learning Roadmap](./001-follow-the-ant-design-learning-roadmap.md) | [Next: Explore Ant Design Language and Design Principles](./003-explore-ant-design-language-and-design-principles.md) |
 
-<hr clear="all">
+<hr>

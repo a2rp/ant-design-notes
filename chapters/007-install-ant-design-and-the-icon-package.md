@@ -2,10 +2,12 @@
 
 <hr>
 
-<p align="left"><a href="./006-create-a-react-app-with-vite.md">Previous: Create a React App with Vite</a></p>
-<p align="right"><a href="./008-build-your-first-ant-design-screen.md">Next: Build Your First Ant Design Screen</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Create a React App with Vite](./006-create-a-react-app-with-vite.md) | [Next: Build Your First Ant Design Screen](./008-build-your-first-ant-design-screen.md) |
 
-<hr clear="all">
+<hr>
+
 
 
 ## What you will learn
@@ -281,7 +283,8 @@ Vite reports that it cannot resolve the `antd` import. Name two checks.
 
 <hr>
 
-<p align="left"><a href="./006-create-a-react-app-with-vite.md">Previous: Create a React App with Vite</a></p>
-<p align="right"><a href="./008-build-your-first-ant-design-screen.md">Next: Build Your First Ant Design Screen</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Create a React App with Vite](./006-create-a-react-app-with-vite.md) | [Next: Build Your First Ant Design Screen](./008-build-your-first-ant-design-screen.md) |
 
-<hr clear="all">
+<hr>

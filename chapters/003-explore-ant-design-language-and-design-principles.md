@@ -2,10 +2,12 @@
 
 <hr>
 
-<p align="left"><a href="./002-understand-ant-design-and-ant-design-of-react.md">Previous: Understand Ant Design and Ant Design of React</a></p>
-<p align="right"><a href="./004-review-html-css-javascript-and-react-foundations.md">Next: Review HTML, CSS, JavaScript, and React Foundations</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Understand Ant Design and Ant Design of React](./002-understand-ant-design-and-ant-design-of-react.md) | [Next: Review HTML, CSS, JavaScript, and React Foundations](./004-review-html-css-javascript-and-react-foundations.md) |
 
-<hr clear="all">
+<hr>
+
 
 
 ## What you will learn
@@ -256,7 +258,8 @@ Other clear questions are valid. Each should relate the value to a real user tas
 
 <hr>
 
-<p align="left"><a href="./002-understand-ant-design-and-ant-design-of-react.md">Previous: Understand Ant Design and Ant Design of React</a></p>
-<p align="right"><a href="./004-review-html-css-javascript-and-react-foundations.md">Next: Review HTML, CSS, JavaScript, and React Foundations</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Understand Ant Design and Ant Design of React](./002-understand-ant-design-and-ant-design-of-react.md) | [Next: Review HTML, CSS, JavaScript, and React Foundations](./004-review-html-css-javascript-and-react-foundations.md) |
 
-<hr clear="all">
+<hr>

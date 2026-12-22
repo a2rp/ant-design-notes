@@ -2,10 +2,12 @@
 
 <hr>
 
-<p align="left"><a href="./045-explain-records-with-descriptions-and-timeline.md">Previous: Explain Records with Descriptions and Timeline</a></p>
-<p align="right"><a href="./047-organize-content-with-collapse-and-calendar.md">Next: Organize Content with Collapse and Calendar</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Explain Records with Descriptions and Timeline](./045-explain-records-with-descriptions-and-timeline.md) | [Next: Organize Content with Collapse and Calendar](./047-organize-content-with-collapse-and-calendar.md) |
 
-<hr clear="all">
+<hr>
+
 
 
 `Image` displays a picture and can provide a preview interaction. `Carousel` cycles through a small set of related slides. Both can save space, but they need accessible descriptions and predictable controls. A carousel should not hide important content behind automatic movement.
@@ -202,7 +204,8 @@ Use a gallery when people need to scan, compare, or choose among many images at 
 
 <hr>
 
-<p align="left"><a href="./045-explain-records-with-descriptions-and-timeline.md">Previous: Explain Records with Descriptions and Timeline</a></p>
-<p align="right"><a href="./047-organize-content-with-collapse-and-calendar.md">Next: Organize Content with Collapse and Calendar</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Explain Records with Descriptions and Timeline](./045-explain-records-with-descriptions-and-timeline.md) | [Next: Organize Content with Collapse and Calendar](./047-organize-content-with-collapse-and-calendar.md) |
 
-<hr clear="all">
+<hr>

@@ -2,10 +2,12 @@
 
 <hr>
 
-<p align="left"><a href="./041-sort-filter-and-paginate-table-data.md">Previous: Sort, Filter, and Paginate Table Data</a></p>
-<p align="right"><a href="./043-make-data-tables-responsive.md">Next: Make Data Tables Responsive</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Sort, Filter, and Paginate Table Data](./041-sort-filter-and-paginate-table-data.md) | [Next: Make Data Tables Responsive](./043-make-data-tables-responsive.md) |
 
-<hr clear="all">
+<hr>
+
 
 
 Tables often need row selection for bulk actions and an editing path for changing a record. Keep selected identity in controlled state and make edits explicit. This avoids acting on the wrong rows when data is sorted, filtered, or paginated.
@@ -205,7 +207,8 @@ Remove archived IDs from the data and clear or reconcile selected keys. Confirm 
 
 <hr>
 
-<p align="left"><a href="./041-sort-filter-and-paginate-table-data.md">Previous: Sort, Filter, and Paginate Table Data</a></p>
-<p align="right"><a href="./043-make-data-tables-responsive.md">Next: Make Data Tables Responsive</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Sort, Filter, and Paginate Table Data](./041-sort-filter-and-paginate-table-data.md) | [Next: Make Data Tables Responsive](./043-make-data-tables-responsive.md) |
 
-<hr clear="all">
+<hr>

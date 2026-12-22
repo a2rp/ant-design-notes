@@ -2,10 +2,12 @@
 
 <hr>
 
-<p align="left"><a href="./037-present-content-with-card-avatar-badge-and-tag.md">Previous: Present Content with Card, Avatar, Badge, and Tag</a></p>
-<p align="right"><a href="./039-display-collections-with-list.md">Next: Display Collections with List</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Present Content with Card, Avatar, Badge, and Tag](./037-present-content-with-card-avatar-badge-and-tag.md) | [Next: Display Collections with List](./039-display-collections-with-list.md) |
 
-<hr clear="all">
+<hr>
+
 
 
 `Statistic` presents a number with a title and optional prefix or suffix. It is useful for a dashboard KPI, account balance, percentage, or count. A large number without context is not a useful summary, so include a clear label, unit, time period, and comparison when those details matter.
@@ -194,7 +196,8 @@ No. It displays time based on the browser clock. A server must validate any actu
 
 <hr>
 
-<p align="left"><a href="./037-present-content-with-card-avatar-badge-and-tag.md">Previous: Present Content with Card, Avatar, Badge, and Tag</a></p>
-<p align="right"><a href="./039-display-collections-with-list.md">Next: Display Collections with List</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Present Content with Card, Avatar, Badge, and Tag](./037-present-content-with-card-avatar-badge-and-tag.md) | [Next: Display Collections with List](./039-display-collections-with-list.md) |
 
-<hr clear="all">
+<hr>

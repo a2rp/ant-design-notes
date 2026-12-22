@@ -2,10 +2,12 @@
 
 <hr>
 
-<p align="left"><a href="./017-use-icons-effectively.md">Previous: Use Icons Effectively</a></p>
-<p align="right"><a href="./019-compose-pages-with-layout.md">Next: Compose Pages with Layout</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Use Icons Effectively](./017-use-icons-effectively.md) | [Next: Compose Pages with Layout](./019-compose-pages-with-layout.md) |
 
-<hr clear="all">
+<hr>
+
 
 
 Buttons trigger operations. A good button makes the next action clear, communicates its priority, and responds correctly while work is in progress or unavailable. Ant Design's `Button` covers common in-flow actions, while `FloatButton` is for a small number of important actions that should remain available as the user browses.
@@ -221,7 +223,8 @@ Set `htmlType="button"`. Use `htmlType="submit"` for the form submission action.
 
 <hr>
 
-<p align="left"><a href="./017-use-icons-effectively.md">Previous: Use Icons Effectively</a></p>
-<p align="right"><a href="./019-compose-pages-with-layout.md">Next: Compose Pages with Layout</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Use Icons Effectively](./017-use-icons-effectively.md) | [Next: Compose Pages with Layout](./019-compose-pages-with-layout.md) |
 
-<hr clear="all">
+<hr>

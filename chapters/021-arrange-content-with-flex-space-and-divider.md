@@ -2,10 +2,12 @@
 
 <hr>
 
-<p align="left"><a href="./020-build-responsive-grids-and-breakpoints.md">Previous: Build Responsive Grids and Breakpoints</a></p>
-<p align="right"><a href="./022-guide-users-with-breadcrumbs.md">Next: Guide Users with Breadcrumbs</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Build Responsive Grids and Breakpoints](./020-build-responsive-grids-and-breakpoints.md) | [Next: Guide Users with Breadcrumbs](./022-guide-users-with-breadcrumbs.md) |
 
-<hr clear="all">
+<hr>
+
 
 
 `Flex`, `Space`, and `Divider` all help arrange content, but they solve different problems. `Flex` is a layout container for alignment and wrapping. `Space` adds predictable gaps between inline or compact groups of children. `Divider` separates related sections or inline actions. Choosing the right one keeps page layout clear without adding unnecessary CSS.
@@ -203,7 +205,8 @@ Yes. Set `wrap` so its children can move to another line when there is not enoug
 
 <hr>
 
-<p align="left"><a href="./020-build-responsive-grids-and-breakpoints.md">Previous: Build Responsive Grids and Breakpoints</a></p>
-<p align="right"><a href="./022-guide-users-with-breadcrumbs.md">Next: Guide Users with Breadcrumbs</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Build Responsive Grids and Breakpoints](./020-build-responsive-grids-and-breakpoints.md) | [Next: Guide Users with Breadcrumbs](./022-guide-users-with-breadcrumbs.md) |
 
-<hr clear="all">
+<hr>

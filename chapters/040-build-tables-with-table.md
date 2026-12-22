@@ -2,10 +2,12 @@
 
 <hr>
 
-<p align="left"><a href="./039-display-collections-with-list.md">Previous: Display Collections with List</a></p>
-<p align="right"><a href="./041-sort-filter-and-paginate-table-data.md">Next: Sort, Filter, and Paginate Table Data</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Display Collections with List](./039-display-collections-with-list.md) | [Next: Sort, Filter, and Paginate Table Data](./041-sort-filter-and-paginate-table-data.md) |
 
-<hr clear="all">
+<hr>
+
 
 
 Use a table when people need to scan records that share the same fields, compare values by column, or take row-level actions. Ant Design `Table` accepts a `dataSource` array and a `columns` description. The most important foundation is a stable row identity and clear columns.
@@ -228,7 +230,8 @@ No. A table is useful for shared fields and comparison. A list is often clearer 
 
 <hr>
 
-<p align="left"><a href="./039-display-collections-with-list.md">Previous: Display Collections with List</a></p>
-<p align="right"><a href="./041-sort-filter-and-paginate-table-data.md">Next: Sort, Filter, and Paginate Table Data</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Display Collections with List](./039-display-collections-with-list.md) | [Next: Sort, Filter, and Paginate Table Data](./041-sort-filter-and-paginate-table-data.md) |
 
-<hr clear="all">
+<hr>

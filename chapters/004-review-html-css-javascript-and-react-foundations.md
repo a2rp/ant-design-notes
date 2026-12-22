@@ -2,10 +2,12 @@
 
 <hr>
 
-<p align="left"><a href="./003-explore-ant-design-language-and-design-principles.md">Previous: Explore Ant Design Language and Design Principles</a></p>
-<p align="right"><a href="./005-prepare-the-development-environment.md">Next: Prepare the Development Environment</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Explore Ant Design Language and Design Principles](./003-explore-ant-design-language-and-design-principles.md) | [Next: Prepare the Development Environment](./005-prepare-the-development-environment.md) |
 
-<hr clear="all">
+<hr>
+
 
 
 ## What you will learn
@@ -411,7 +413,8 @@ In the `TaskCounter` example, what causes the status text and button label to ch
 
 <hr>
 
-<p align="left"><a href="./003-explore-ant-design-language-and-design-principles.md">Previous: Explore Ant Design Language and Design Principles</a></p>
-<p align="right"><a href="./005-prepare-the-development-environment.md">Next: Prepare the Development Environment</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Explore Ant Design Language and Design Principles](./003-explore-ant-design-language-and-design-principles.md) | [Next: Prepare the Development Environment](./005-prepare-the-development-environment.md) |
 
-<hr clear="all">
+<hr>

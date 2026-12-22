@@ -2,10 +2,12 @@
 
 <hr>
 
-<p align="left"><a href="./022-guide-users-with-breadcrumbs.md">Previous: Guide Users with Breadcrumbs</a></p>
-<p align="right"><a href="./024-show-actions-with-dropdowns.md">Next: Show Actions with Dropdowns</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Guide Users with Breadcrumbs](./022-guide-users-with-breadcrumbs.md) | [Next: Show Actions with Dropdowns](./024-show-actions-with-dropdowns.md) |
 
-<hr clear="all">
+<hr>
+
 
 
 `Menu` organizes navigation choices into a horizontal or vertical interface. It supports nested items, selected states, and collapsed inline presentation. This chapter covers menu structure, controlled selection, route integration, and choosing a menu mode that matches the page.
@@ -192,7 +194,8 @@ No. Use Menu for structured navigation. For a few footer links or inline links, 
 
 <hr>
 
-<p align="left"><a href="./022-guide-users-with-breadcrumbs.md">Previous: Guide Users with Breadcrumbs</a></p>
-<p align="right"><a href="./024-show-actions-with-dropdowns.md">Next: Show Actions with Dropdowns</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Guide Users with Breadcrumbs](./022-guide-users-with-breadcrumbs.md) | [Next: Show Actions with Dropdowns](./024-show-actions-with-dropdowns.md) |
 
-<hr clear="all">
+<hr>

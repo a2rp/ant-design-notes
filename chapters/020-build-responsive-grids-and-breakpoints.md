@@ -2,10 +2,12 @@
 
 <hr>
 
-<p align="left"><a href="./019-compose-pages-with-layout.md">Previous: Compose Pages with Layout</a></p>
-<p align="right"><a href="./021-arrange-content-with-flex-space-and-divider.md">Next: Arrange Content with Flex, Space, and Divider</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Compose Pages with Layout](./019-compose-pages-with-layout.md) | [Next: Arrange Content with Flex, Space, and Divider](./021-arrange-content-with-flex-space-and-divider.md) |
 
-<hr clear="all">
+<hr>
+
 
 
 Responsive layouts rearrange content to fit the available space. Ant Design's `Row` and `Col` form a 24-column grid, and responsive props let a column use different widths at different viewport breakpoints. This chapter explains the grid model, gutters, responsive spans, ordering, and when a different layout approach may be simpler.
@@ -190,7 +192,8 @@ Ant Design supports breakpoint customization through theme configuration. Check 
 
 <hr>
 
-<p align="left"><a href="./019-compose-pages-with-layout.md">Previous: Compose Pages with Layout</a></p>
-<p align="right"><a href="./021-arrange-content-with-flex-space-and-divider.md">Next: Arrange Content with Flex, Space, and Divider</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Compose Pages with Layout](./019-compose-pages-with-layout.md) | [Next: Arrange Content with Flex, Space, and Divider](./021-arrange-content-with-flex-space-and-divider.md) |
 
-<hr clear="all">
+<hr>

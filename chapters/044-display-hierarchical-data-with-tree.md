@@ -2,10 +2,12 @@
 
 <hr>
 
-<p align="left"><a href="./043-make-data-tables-responsive.md">Previous: Make Data Tables Responsive</a></p>
-<p align="right"><a href="./045-explain-records-with-descriptions-and-timeline.md">Next: Explain Records with Descriptions and Timeline</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Make Data Tables Responsive](./043-make-data-tables-responsive.md) | [Next: Explain Records with Descriptions and Timeline](./045-explain-records-with-descriptions-and-timeline.md) |
 
-<hr clear="all">
+<hr>
+
 
 
 Tree presents parent and child relationships such as folders, organization structures, product categories, and permission groups. It supports expanding nodes, selecting nodes, checking nodes, and loading children asynchronously. Decide which of those interactions users need before making the whole tree interactive.
@@ -170,7 +172,8 @@ Keep the parent branch available for retry, show a clear error or retry affordan
 
 <hr>
 
-<p align="left"><a href="./043-make-data-tables-responsive.md">Previous: Make Data Tables Responsive</a></p>
-<p align="right"><a href="./045-explain-records-with-descriptions-and-timeline.md">Next: Explain Records with Descriptions and Timeline</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Make Data Tables Responsive](./043-make-data-tables-responsive.md) | [Next: Explain Records with Descriptions and Timeline](./045-explain-records-with-descriptions-and-timeline.md) |
 
-<hr clear="all">
+<hr>

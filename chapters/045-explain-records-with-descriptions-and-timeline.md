@@ -2,10 +2,12 @@
 
 <hr>
 
-<p align="left"><a href="./044-display-hierarchical-data-with-tree.md">Previous: Display Hierarchical Data with Tree</a></p>
-<p align="right"><a href="./046-show-images-and-carousel-content.md">Next: Show Images and Carousel Content</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Display Hierarchical Data with Tree](./044-display-hierarchical-data-with-tree.md) | [Next: Show Images and Carousel Content](./046-show-images-and-carousel-content.md) |
 
-<hr clear="all">
+<hr>
+
 
 
 `Descriptions` presents a set of read-only label and value pairs, commonly on a record detail page. `Timeline` shows events in chronological or reverse chronological order. Together they can explain both the current state of a record and how it reached that state.
@@ -183,7 +185,8 @@ Use it for read-only review. Use Form fields for editing and validation.
 
 <hr>
 
-<p align="left"><a href="./044-display-hierarchical-data-with-tree.md">Previous: Display Hierarchical Data with Tree</a></p>
-<p align="right"><a href="./046-show-images-and-carousel-content.md">Next: Show Images and Carousel Content</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Display Hierarchical Data with Tree](./044-display-hierarchical-data-with-tree.md) | [Next: Show Images and Carousel Content](./046-show-images-and-carousel-content.md) |
 
-<hr clear="all">
+<hr>

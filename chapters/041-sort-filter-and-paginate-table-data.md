@@ -2,10 +2,12 @@
 
 <hr>
 
-<p align="left"><a href="./040-build-tables-with-table.md">Previous: Build Tables with Table</a></p>
-<p align="right"><a href="./042-select-and-edit-table-rows.md">Next: Select and Edit Table Rows</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Build Tables with Table](./040-build-tables-with-table.md) | [Next: Select and Edit Table Rows](./042-select-and-edit-table-rows.md) |
 
-<hr clear="all">
+<hr>
+
 
 
 Tables become useful when people can narrow and order records. Ant Design Table supports local sorting and filtering through column definitions and reports changes through `onChange`. For remote data, keep query state in React and ask the service for the requested page and filters.
@@ -196,7 +198,8 @@ No. Empty means a successful query had zero results. A failure means the request
 
 <hr>
 
-<p align="left"><a href="./040-build-tables-with-table.md">Previous: Build Tables with Table</a></p>
-<p align="right"><a href="./042-select-and-edit-table-rows.md">Next: Select and Edit Table Rows</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Build Tables with Table](./040-build-tables-with-table.md) | [Next: Select and Edit Table Rows](./042-select-and-edit-table-rows.md) |
 
-<hr clear="all">
+<hr>

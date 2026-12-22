@@ -2,10 +2,12 @@
 
 <hr>
 
-<p align="left"><a href="./025-switch-views-with-tabs-and-segmented-controls.md">Previous: Switch Views with Tabs and Segmented Controls</a></p>
-<p align="right"><a href="./027-collect-text-with-input-textarea-and-inputnumber.md">Next: Collect Text with Input, TextArea, and InputNumber</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Switch Views with Tabs and Segmented Controls](./025-switch-views-with-tabs-and-segmented-controls.md) | [Next: Collect Text with Input, TextArea, and InputNumber](./027-collect-text-with-input-textarea-and-inputnumber.md) |
 
-<hr clear="all">
+<hr>
+
 
 
 Steps, Pagination, and Anchor all help people move through information, but they solve different navigation problems. Steps show progress through a sequence. Pagination divides a large collection into pages. Anchor moves through sections on one long page. Choose the component based on the structure users are navigating.
@@ -248,7 +250,8 @@ No. Anchor is for sections within the current document. Use a router or navigati
 
 <hr>
 
-<p align="left"><a href="./025-switch-views-with-tabs-and-segmented-controls.md">Previous: Switch Views with Tabs and Segmented Controls</a></p>
-<p align="right"><a href="./027-collect-text-with-input-textarea-and-inputnumber.md">Next: Collect Text with Input, TextArea, and InputNumber</a></p>
+| Previous chapter | Next chapter |
+| :--- | ---: |
+| [Previous: Switch Views with Tabs and Segmented Controls](./025-switch-views-with-tabs-and-segmented-controls.md) | [Next: Collect Text with Input, TextArea, and InputNumber](./027-collect-text-with-input-textarea-and-inputnumber.md) |
 
-<hr clear="all">
+<hr>
