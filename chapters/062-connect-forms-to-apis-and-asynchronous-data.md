@@ -2,6 +2,13 @@
 
 Ant Design Form manages field values, validation, and form interaction. It does not decide how an application calls a server, authenticates a request, handles a network failure, or reconciles stale data. Keep those responsibilities explicit so the UI tells users what is happening and preserves their work.
 
+## Learning goals
+
+- Separate API requests from form presentation.
+- Model loading, success, empty, and error states.
+- Preserve form values and show server validation feedback.
+- Prevent duplicate submissions and stale responses.
+
 ## Separate the API function from the component
 
 Put request construction in a small API module. Parse responses and check HTTP status because `fetch` does not reject automatically for responses such as 400 or 500:

@@ -2,6 +2,13 @@
 
 This capstone combines the foundations, navigation, forms, data display, themes, responsive layout, and testing patterns from earlier chapters. Build a fictional operations dashboard with sample data. Label the data as illustrative and do not imply that the interface connects to a real business account.
 
+## Learning goals
+
+- Plan a dashboard around concrete user questions.
+- Compose routes, navigation, metrics, charts, and tables.
+- Build responsive filters and clearly labeled sample data.
+- Validate accessibility and core journeys.
+
 ## Define the product and routes
 
 Create these pages:

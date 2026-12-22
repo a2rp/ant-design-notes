@@ -2,6 +2,13 @@
 
 This capstone builds a four-step onboarding and plan selection flow using Ant Design Form, Steps, Radio, Select, Alert, and Result. It demonstrates client-side interaction only. No account is created, no payment is taken, and no information is sent to a server.
 
+## Learning goals
+
+- Model a multi-step workflow with one clear form state.
+- Validate fields before advancing between steps.
+- Review and edit values without losing entered data.
+- Make the demo completion state and limitations explicit.
+
 ## Define the user journey and data
 
 Create four steps:

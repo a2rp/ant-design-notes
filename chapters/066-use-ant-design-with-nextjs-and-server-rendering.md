@@ -4,6 +4,13 @@ Next.js App Router pages and layouts are Server Components by default. Ant Desig
 
 Next.js and Ant Design APIs change over time. Use the official integration guide for the versions installed in your project, especially when using a major framework upgrade.
 
+## Learning goals
+
+- Configure first-render style extraction for the App Router.
+- Separate Server Components from interactive client boundaries.
+- Place Ant Design providers where context is needed.
+- Check hydration and production hard-refresh behavior.
+
 ## Add the Ant Design style registry
 
 For the App Router, the Ant Design guide recommends `@ant-design/nextjs-registry` so first-screen styles can be extracted and injected into the HTML. Install the package using the project package manager, then place the registry around the application tree in the root layout:

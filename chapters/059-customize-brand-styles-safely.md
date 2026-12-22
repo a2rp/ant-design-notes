@@ -2,6 +2,13 @@
 
 A branded interface should feel distinct while remaining consistent, readable, and maintainable. Ant Design's token system is the preferred starting point because it lets the library coordinate colors, spacing, borders, and component states. Reaching immediately for broad CSS selectors can fix one screenshot while quietly breaking other pages, themes, or upgrades.
 
+## Learning goals
+
+- Choose global and component tokens for a brand theme.
+- Apply scoped CSS through stable, documented styling APIs.
+- Check contrast and interaction states across themes.
+- Validate custom styling at different widths and content lengths.
+
 ## Use a design brief before changing tokens
 
 Write down the visual goals: brand colors, type scale, density, corner shape, elevation, and the contrast requirements for text and controls. Identify which values should be global and which belong to one component. A primary brand color, for example, may be global. A special destructive button treatment should not redefine every button.

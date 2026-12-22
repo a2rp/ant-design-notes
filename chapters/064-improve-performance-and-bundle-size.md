@@ -2,6 +2,13 @@
 
 Performance work should begin with evidence. A slow page may be caused by a large JavaScript bundle, an expensive render, too many DOM nodes, a slow request, or a layout problem. Applying memoization everywhere can make code harder to understand without fixing the cause.
 
+## Learning goals
+
+- Measure production performance before changing code.
+- Reduce unnecessary rendering and inspect bundle output.
+- Choose pagination or virtualization based on the data and task.
+- Validate performance changes against a baseline.
+
 ## Measure before changing code
 
 Use browser performance tools, a production build, and React Profiler to identify the slow part. Compare the initial load and an interaction separately. Look at JavaScript transfer and parse time, repeated renders, long tasks, layout shifts, and network waterfalls. A development build is not a reliable measure of production bundle size or runtime performance.

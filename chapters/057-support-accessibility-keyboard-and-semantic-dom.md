@@ -4,6 +4,13 @@ Accessibility is part of making a control understandable and operable for more p
 
 This chapter covers practical checks for React interfaces made with Ant Design. Test with the exact library version and assistive technology combinations that matter to your users.
 
+## Learning goals
+
+- Use semantic controls and meaningful accessible names.
+- Keep focus and keyboard behavior predictable.
+- Communicate validation and dynamic state changes.
+- Combine automated checks with manual accessibility review.
+
 ## Start with semantic HTML
 
 Use the HTML element that matches the action. A link navigates to a destination. A button performs an action. A heading identifies a section. A form label identifies its control. Replacing these with generic `div` elements removes built-in behavior that browsers and assistive technology understand.

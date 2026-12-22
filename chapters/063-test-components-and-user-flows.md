@@ -2,6 +2,13 @@
 
 Component tests should verify what a person can observe and do, not Ant Design's private DOM structure. A useful test checks the accessible interface, the user's action, and the resulting outcome. This keeps tests meaningful when internal markup changes during a library update.
 
+## Learning goals
+
+- Query controls by accessible role and name.
+- Test form validation, pending, success, and failure behavior.
+- Test overlays without depending on private DOM structure.
+- Combine component tests with browser and manual checks.
+
 ## Choose a test setup
 
 For a Vite React project, Vitest can run tests and use `jsdom` for browser-like DOM behavior. React Testing Library renders components and provides queries that follow accessibility semantics. `user-event` simulates higher-level user interactions. Install the tools as development dependencies and follow their current setup instructions for your project.

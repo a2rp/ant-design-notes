@@ -2,6 +2,13 @@
 
 This final chapter gathers essential terms, answers recurring questions, and gives a practical plan for continuing beyond the notes. Use the glossary as a quick reference, then return to the relevant chapter for examples.
 
+## Learning goals
+
+- Recall key terms used across the course.
+- Diagnose common styling, form, routing, and responsive issues.
+- Choose a practical sequence for a first product project.
+- Find the relevant chapter and official reference when needed.
+
 ## Glossary
 
 **Accessibility**: Designing and building an interface that people with different abilities can perceive, understand, navigate, and operate.

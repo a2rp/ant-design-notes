@@ -2,6 +2,13 @@
 
 When a component looks or behaves unexpectedly, make the problem reproducible before adding a CSS override. Record the Ant Design version, React version, browser, provider configuration, and smallest component example that shows the issue. Many apparent component bugs come from missing styles, conflicting providers, stale state, or an unsupported customization.
 
+## Learning goals
+
+- Match component APIs to the installed Ant Design version.
+- Trace style and theme problems with provider and browser tools.
+- Diagnose form, overlay, key, and hydration issues.
+- Reduce failures to a reproducible example.
+
 ## Check version and supported API first
 
 Read the installed package version and use matching documentation. Ant Design APIs and tokens can change between major releases, and examples found online may belong to a different version. Check the project's lockfile and package manager output rather than assuming the latest docs match.

@@ -2,6 +2,13 @@
 
 Upgrading a component library changes a product's dependencies, rendered markup, styling, and sometimes interaction behavior. Treat migration as a planned engineering change with a baseline, a compatibility review, and user-flow validation. Do not update the package version and assume the UI is correct because the build passed.
 
+## Learning goals
+
+- Inventory dependencies and current warnings before upgrading.
+- Follow the official guide for the exact version range.
+- Replace deprecated APIs and review custom styles.
+- Test production behavior and prepare a rollback path.
+
 ## Inventory the current application
 
 Before changing dependencies, record the current versions of React, `antd`, `@ant-design/icons`, the framework, and related style or SSR packages. Run the existing checks and save screenshots of high-value screens. List components with deprecated API warnings, custom CSS targeting Ant Design internals, custom theme tokens, and overlays or forms with complex behavior.

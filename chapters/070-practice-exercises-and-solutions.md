@@ -2,6 +2,13 @@
 
 Use these exercises to review the course. Every problem includes an answer in this chapter. Check the installed Ant Design version if an API has changed.
 
+## Learning goals
+
+- Apply responsive layout, URL state, and form patterns.
+- Use dynamic fields and destructive confirmations.
+- Test validation through observable user behavior.
+- Explain accessibility and empty versus error states.
+
 ## Exercise 1: Build a responsive KPI row
 
 Show three metric cards, one per row on a phone, two on a tablet, and three on a large screen.

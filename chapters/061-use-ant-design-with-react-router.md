@@ -2,6 +2,13 @@
 
 Ant Design provides visual and interaction components. React Router connects pages to URLs and browser navigation. They work well together when each has a clear job: the router owns location and route matching, while Ant Design renders navigation and layout. This chapter uses the declarative APIs common to current React Router releases; check the documentation for the version installed in your app because package modes and APIs evolve.
 
+## Learning goals
+
+- Compose shared Ant Design layouts with nested routes.
+- Connect Menu selection to the current URL.
+- Keep shareable filter state in query parameters.
+- Verify deep links, focus, and scroll behavior.
+
 ## Define routes separately from the application shell
 
 The shell usually contains persistent navigation, a header, and a content outlet. Route pages provide the changing content. With the declarative router API:

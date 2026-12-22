@@ -4,6 +4,13 @@ Responsive design means the interface adapts to the available space and input me
 
 This chapter uses Ant Design's responsive grid, breakpoints, `Grid.useBreakpoint`, and component layout props. Examples assume a current Ant Design React release. Check the installed version's API when working in an existing application.
 
+## Learning goals
+
+- Design a mobile-first page without hiding essential tasks.
+- Use Ant Design grid breakpoints to reflow content.
+- Choose between responsive props and Grid.useBreakpoint.
+- Test touch, keyboard, zoom, and narrow layouts.
+
 ## Start with the content and a narrow viewport
 
 List the information and actions that matter before choosing columns. On a wide screen, a dashboard may show a sidebar, filters, a chart, and a table at once. On a phone, the same content should become a deliberate sequence: page heading, key figures, filters, chart, then table. Hiding a needed action to make the layout fit is not responsiveness.

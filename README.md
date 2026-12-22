@@ -1,6 +1,6 @@
 # Ant Design Notes
 
-A structured, chapter-by-chapter learning guide to **Ant Design for React**. The notes will cover the design system, component library, theming, responsive layouts, forms, data-heavy interfaces, accessibility, and practical application patterns.
+A structured, chapter-by-chapter learning guide to **Ant Design for React**. The course covers the design system, component library, theming, responsive layouts, forms, data-heavy interfaces, accessibility, and practical application patterns.
 
 > **Course status:** All 71 chapters are complete. Each chapter includes practical explanations, examples, answers, and references.
 
@@ -114,7 +114,7 @@ Comfort with JavaScript and basic React components, props, state, and events wil
 
 ## Suggested setup for examples
 
-The examples are planned for a React app created with Vite. Install Ant Design and its icon package in that app:
+The examples use a React app created with Vite. Install Ant Design and its icon package in that app:
 
 ```bash
 npm create vite@latest ant-design-practice -- --template react

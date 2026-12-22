@@ -2,6 +2,13 @@
 
 Localization means adapting an interface for a language, region, writing direction, and local conventions. Translating button labels is only one part. Dates, numbers, currency, plural forms, validation messages, time zones, and layout direction can also change. Ant Design can localize component-provided text, while application content still needs a localization strategy.
 
+## Learning goals
+
+- Configure Ant Design locale and application-owned translations.
+- Format numbers, currency, and timestamps by locale.
+- Distinguish date-only values from timestamps.
+- Test right-to-left and mixed-direction content.
+
 ## Set the Ant Design locale
 
 `ConfigProvider` supplies locale settings to Ant Design components. Import the locale object supported by the installed Ant Design release and place the provider around the interface:

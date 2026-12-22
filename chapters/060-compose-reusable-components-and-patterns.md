@@ -2,6 +2,13 @@
 
 Reusable components make interfaces more consistent when they capture a real repeated need. Reuse is not the same as making one component handle every possible variation. A good component has a clear responsibility, a small understandable API, and behavior that is tested in the contexts where it is used.
 
+## Learning goals
+
+- Identify repeated product meaning worth extracting.
+- Design focused component props and clear state ownership.
+- Separate domain data from display decisions.
+- Test reusable components through their public behavior.
+
 ## Start from repeated product behavior
 
 Look for repetition in both appearance and meaning. If several pages show a project name, owner, status, and actions in the same arrangement, that may be a reusable project summary. If two cards happen to have the same border but serve unrelated tasks, they may not need one shared component.
