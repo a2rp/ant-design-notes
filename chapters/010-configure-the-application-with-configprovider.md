@@ -1,5 +1,13 @@
 # 010 - Configure the Application with ConfigProvider
 
+<hr>
+
+<p align="left"><a href="./009-structure-an-ant-design-react-application.md">Previous: Structure an Ant Design React Application</a></p>
+<p align="right"><a href="./011-load-styles-and-understand-style-reset.md">Next: Load Styles and Understand Style Reset</a></p>
+
+<hr clear="all">
+
+
 ## What you will learn
 
 After this chapter, you will be able to:
@@ -287,3 +295,10 @@ The entire app should use the same primary color and medium-sized controls. Whic
 - [Ant Design App component](https://ant.design/components/app/)
 - [Ant Design: Customize theme](https://ant.design/docs/react/customize-theme/)
 - [React: Passing data deeply with context](https://react.dev/learn/passing-data-deeply-with-context)
+
+<hr>
+
+<p align="left"><a href="./009-structure-an-ant-design-react-application.md">Previous: Structure an Ant Design React Application</a></p>
+<p align="right"><a href="./011-load-styles-and-understand-style-reset.md">Next: Load Styles and Understand Style Reset</a></p>
+
+<hr clear="all">

@@ -1,5 +1,13 @@
 # 039 - Display Collections with List
 
+<hr>
+
+<p align="left"><a href="./038-summarize-data-with-statistic.md">Previous: Summarize Data with Statistic</a></p>
+<p align="right"><a href="./040-build-tables-with-table.md">Next: Build Tables with Table</a></p>
+
+<hr clear="all">
+
+
 A list presents related records in a repeated, scannable structure. It works well for activity, messages, contacts, and compact search results. Ant Design's current documentation marks the `List` component as deprecated and documents `Listy` as its successor in versions that include it. Check the installed Ant Design version before choosing an API. The design principles in this chapter apply to either component.
 
 ## Learning goals
@@ -180,3 +188,10 @@ State that there are no results and, where useful, explain how to get results, s
 - [Ant Design List and Listy migration guidance](https://ant.design/components/list/)
 - [Ant Design Table](https://ant.design/components/table/)
 - [Ant Design Empty](https://ant.design/components/empty/)
+
+<hr>
+
+<p align="left"><a href="./038-summarize-data-with-statistic.md">Previous: Summarize Data with Statistic</a></p>
+<p align="right"><a href="./040-build-tables-with-table.md">Next: Build Tables with Table</a></p>
+
+<hr clear="all">

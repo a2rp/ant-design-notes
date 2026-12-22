@@ -1,5 +1,13 @@
 # 062 - Connect Forms to APIs and Asynchronous Data
 
+<hr>
+
+<p align="left"><a href="./061-use-ant-design-with-react-router.md">Previous: Use Ant Design with React Router</a></p>
+<p align="right"><a href="./063-test-components-and-user-flows.md">Next: Test Components and User Flows</a></p>
+
+<hr clear="all">
+
+
 Ant Design Form manages field values, validation, and form interaction. It does not decide how an application calls a server, authenticates a request, handles a network failure, or reconciles stale data. Keep those responsibilities explicit so the UI tells users what is happening and preserves their work.
 
 ## Learning goals
@@ -165,3 +173,10 @@ Use a loading label or `aria-busy` on the relevant region when appropriate. Keep
 - [Ant Design Skeleton](https://ant.design/components/skeleton)
 - [MDN: Using Fetch](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch)
 - [React: Synchronizing with Effects](https://react.dev/learn/synchronizing-with-effects)
+
+<hr>
+
+<p align="left"><a href="./061-use-ant-design-with-react-router.md">Previous: Use Ant Design with React Router</a></p>
+<p align="right"><a href="./063-test-components-and-user-flows.md">Next: Test Components and User Flows</a></p>
+
+<hr clear="all">

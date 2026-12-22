@@ -1,5 +1,13 @@
 # 035 - Build Dynamic Forms and Dependent Fields
 
+<hr>
+
+<p align="left"><a href="./034-lay-out-forms-and-validate-fields.md">Previous: Lay Out Forms and Validate Fields</a></p>
+<p align="right"><a href="./036-connect-custom-controls-and-asynchronous-validation.md">Next: Connect Custom Controls and Asynchronous Validation</a></p>
+
+<hr clear="all">
+
+
 Some forms have a changing shape. A person may add several team members, addresses, or line items, or select an option that reveals more questions. Ant Design provides `Form.List` for repeatable groups and dependencies or watched values for conditional fields.
 
 ## Learning goals
@@ -282,3 +290,10 @@ Yes. Use the `move` operation supplied by Form.List and provide a keyboard-acces
 - [Ant Design Form and Form.List](https://ant.design/components/form/)
 - [Ant Design Select](https://ant.design/components/select/)
 - [React: Rendering Lists](https://react.dev/learn/rendering-lists)
+
+<hr>
+
+<p align="left"><a href="./034-lay-out-forms-and-validate-fields.md">Previous: Lay Out Forms and Validate Fields</a></p>
+<p align="right"><a href="./036-connect-custom-controls-and-asynchronous-validation.md">Next: Connect Custom Controls and Asynchronous Validation</a></p>
+
+<hr clear="all">

@@ -1,5 +1,13 @@
 # Chapter 021: Arrange Content with Flex, Space, and Divider
 
+<hr>
+
+<p align="left"><a href="./020-build-responsive-grids-and-breakpoints.md">Previous: Build Responsive Grids and Breakpoints</a></p>
+<p align="right"><a href="./022-guide-users-with-breadcrumbs.md">Next: Guide Users with Breadcrumbs</a></p>
+
+<hr clear="all">
+
+
 `Flex`, `Space`, and `Divider` all help arrange content, but they solve different problems. `Flex` is a layout container for alignment and wrapping. `Space` adds predictable gaps between inline or compact groups of children. `Divider` separates related sections or inline actions. Choosing the right one keeps page layout clear without adding unnecessary CSS.
 
 ## Learning goals
@@ -192,3 +200,10 @@ Yes. Set `wrap` so its children can move to another line when there is not enoug
 - [Ant Design: Flex](https://ant.design/components/flex/) - alignment, direction, gaps, and wrapping.
 - [Ant Design: Space](https://ant.design/components/space/) - spacing groups and compact controls.
 - [Ant Design: Divider](https://ant.design/components/divider/) - section and inline separators.
+
+<hr>
+
+<p align="left"><a href="./020-build-responsive-grids-and-breakpoints.md">Previous: Build Responsive Grids and Breakpoints</a></p>
+<p align="right"><a href="./022-guide-users-with-breadcrumbs.md">Next: Guide Users with Breadcrumbs</a></p>
+
+<hr clear="all">

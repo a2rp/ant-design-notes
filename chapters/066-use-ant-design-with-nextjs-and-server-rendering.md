@@ -1,5 +1,13 @@
 # 066 - Use Ant Design with Next.js and Server Rendering
 
+<hr>
+
+<p align="left"><a href="./065-debug-common-ant-design-issues.md">Previous: Debug Common Ant Design Issues</a></p>
+<p align="right"><a href="./067-upgrade-and-migrate-ant-design.md">Next: Upgrade and Migrate Ant Design</a></p>
+
+<hr clear="all">
+
+
 Next.js App Router pages and layouts are Server Components by default. Ant Design includes interactive controls that need browser behavior, while its CSS-in-JS styles must be collected correctly during server rendering to avoid a flash of unstyled content. Integration requires a small amount of framework-specific setup and clear boundaries between server-rendered and interactive UI.
 
 Next.js and Ant Design APIs change over time. Use the official integration guide for the versions installed in your project, especially when using a major framework upgrade.
@@ -152,3 +160,10 @@ Run the production build and inspect server-rendered routes. Test a direct URL a
 - [Next.js: Server and Client Components](https://nextjs.org/docs/app/getting-started/server-and-client-components)
 - [Next.js: use client directive](https://nextjs.org/docs/app/api-reference/directives/use-client)
 - [Next.js: CSS-in-JS libraries](https://nextjs.org/docs/app/building-your-application/styling/css-in-js)
+
+<hr>
+
+<p align="left"><a href="./065-debug-common-ant-design-issues.md">Previous: Debug Common Ant Design Issues</a></p>
+<p align="right"><a href="./067-upgrade-and-migrate-ant-design.md">Next: Upgrade and Migrate Ant Design</a></p>
+
+<hr clear="all">

@@ -1,5 +1,13 @@
 # Chapter 016: Display Text with Typography
 
+<hr>
+
+<p align="left"><a href="./015-customize-global-and-component-tokens.md">Previous: Customize Global and Component Tokens</a></p>
+<p align="right"><a href="./017-use-icons-effectively.md">Next: Use Icons Effectively</a></p>
+
+<hr clear="all">
+
+
 Text is the main way an interface communicates labels, explanations, status, and actions. Ant Design's `Typography` components provide consistent heading, paragraph, text, and link styles. They also include useful behaviors such as copy, edit, and ellipsis when those interactions fit the task.
 
 This chapter explains the core Typography pieces, how to keep visual heading levels aligned with document structure, and how to use interactive text features responsibly.
@@ -282,3 +290,10 @@ No. The component exposes an edit interaction and callback. The application deci
 - [Ant Design: Typography](https://ant.design/components/typography/) - component usage, formatting, copy, edit, and ellipsis APIs.
 - [React Router: Link](https://reactrouter.com/api/components/Link) - client-side links for route navigation.
 - [W3C WAI: Headings](https://www.w3.org/WAI/tutorials/page-structure/headings/) - structuring headings so the document is understandable.
+
+<hr>
+
+<p align="left"><a href="./015-customize-global-and-component-tokens.md">Previous: Customize Global and Component Tokens</a></p>
+<p align="right"><a href="./017-use-icons-effectively.md">Next: Use Icons Effectively</a></p>
+
+<hr clear="all">

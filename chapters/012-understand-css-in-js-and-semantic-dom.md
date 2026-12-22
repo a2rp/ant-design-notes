@@ -1,5 +1,13 @@
 # 012 - Understand CSS-in-JS and Semantic DOM
 
+<hr>
+
+<p align="left"><a href="./011-load-styles-and-understand-style-reset.md">Previous: Load Styles and Understand Style Reset</a></p>
+<p align="right"><a href="./013-work-with-design-tokens-and-theme-algorithms.md">Next: Work with Design Tokens and Theme Algorithms</a></p>
+
+<hr clear="all">
+
+
 ## What you will learn
 
 After this chapter, you will be able to:
@@ -259,3 +267,10 @@ Your ordinary Vite page uses default Ant Design styles and has no third-party ca
 - [Ant Design CSS compatibility guide](https://ant.design/docs/react/compatible-style/)
 - [Ant Design: Customize theme](https://ant.design/docs/react/customize-theme/)
 - [Ant Design server-side rendering](https://ant.design/docs/react/server-side-rendering/)
+
+<hr>
+
+<p align="left"><a href="./011-load-styles-and-understand-style-reset.md">Previous: Load Styles and Understand Style Reset</a></p>
+<p align="right"><a href="./013-work-with-design-tokens-and-theme-algorithms.md">Next: Work with Design Tokens and Theme Algorithms</a></p>
+
+<hr clear="all">

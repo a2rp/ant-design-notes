@@ -1,5 +1,13 @@
 # 055 - Build a Dashboard with Ant Design
 
+<hr>
+
+<p align="left"><a href="./054-design-feedback-and-confirmation-patterns.md">Previous: Design Feedback and Confirmation Patterns</a></p>
+<p align="right"><a href="./056-create-responsive-mobile-interactions.md">Next: Create Responsive Mobile Interactions</a></p>
+
+<hr clear="all">
+
+
 A dashboard should help someone understand a situation and decide what to do next. Ant Design supplies the layout and data display components, but it does not decide which metrics matter. This chapter assembles a sample operations dashboard and separates demonstration data from live business data.
 
 ## Learning goals
@@ -184,3 +192,10 @@ They can be plausible for a visual demo, but the interface must label them as sa
 - [Ant Design Table](https://ant.design/components/table/)
 - [Ant Design Charts Quick Start](https://ant-design-charts.antgroup.com/en/manual/getting-started/)
 - [Ant Design Charts Introduction](https://ant-design-charts.antgroup.com/en/manual/introduction/)
+
+<hr>
+
+<p align="left"><a href="./054-design-feedback-and-confirmation-patterns.md">Previous: Design Feedback and Confirmation Patterns</a></p>
+<p align="right"><a href="./056-create-responsive-mobile-interactions.md">Next: Create Responsive Mobile Interactions</a></p>
+
+<hr clear="all">

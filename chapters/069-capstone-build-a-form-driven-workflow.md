@@ -1,5 +1,13 @@
 # 069 - Capstone: Build a Form-Driven Workflow
 
+<hr>
+
+<p align="left"><a href="./068-capstone-build-a-responsive-admin-dashboard.md">Previous: Capstone: Build a Responsive Admin Dashboard</a></p>
+<p align="right"><a href="./070-practice-exercises-and-solutions.md">Next: Practice Exercises and Solutions</a></p>
+
+<hr clear="all">
+
+
 This capstone builds a four-step onboarding and plan selection flow using Ant Design Form, Steps, Radio, Select, Alert, and Result. It demonstrates client-side interaction only. No account is created, no payment is taken, and no information is sent to a server.
 
 ## Learning goals
@@ -134,3 +142,10 @@ Associate labels with inputs, announce validation errors, keep focus visible, an
 - [Ant Design Radio](https://ant.design/components/radio)
 - [Ant Design Result](https://ant.design/components/result)
 - [W3C WAI: Forms Tutorial](https://www.w3.org/WAI/tutorials/forms/)
+
+<hr>
+
+<p align="left"><a href="./068-capstone-build-a-responsive-admin-dashboard.md">Previous: Capstone: Build a Responsive Admin Dashboard</a></p>
+<p align="right"><a href="./070-practice-exercises-and-solutions.md">Next: Practice Exercises and Solutions</a></p>
+
+<hr clear="all">

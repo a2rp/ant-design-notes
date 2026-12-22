@@ -1,5 +1,13 @@
 # Chapter 027: Collect Text with Input, TextArea, and InputNumber
 
+<hr>
+
+<p align="left"><a href="./026-navigate-flows-with-steps-pagination-and-anchor.md">Previous: Navigate Flows with Steps, Pagination, and Anchor</a></p>
+<p align="right"><a href="./028-collect-choices-with-checkbox-radio-and-switch.md">Next: Collect Choices with Checkbox, Radio, and Switch</a></p>
+
+<hr clear="all">
+
+
 Ant Design provides `Input` for short text, `Input.TextArea` for multi-line text, and `InputNumber` for numeric values. The control should match the kind of value being collected. This chapter covers controlled values, labels, prefixes, character counts, limits, numeric formatting, and the difference between display formatting and stored data.
 
 ## Learning goals
@@ -204,3 +212,10 @@ No. Show a counter when a meaningful limit exists or users need to plan content 
 - [Ant Design: Input](https://ant.design/components/input/) - text fields, TextArea, counts, and status.
 - [Ant Design: InputNumber](https://ant.design/components/input-number/) - numeric values, ranges, formatting, and parsing.
 - [MDN: `<label>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/label) - associating a visible label with a form control.
+
+<hr>
+
+<p align="left"><a href="./026-navigate-flows-with-steps-pagination-and-anchor.md">Previous: Navigate Flows with Steps, Pagination, and Anchor</a></p>
+<p align="right"><a href="./028-collect-choices-with-checkbox-radio-and-switch.md">Next: Collect Choices with Checkbox, Radio, and Switch</a></p>
+
+<hr clear="all">

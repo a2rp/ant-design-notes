@@ -1,5 +1,13 @@
 # 003 - Explore Ant Design Language and Design Principles
 
+<hr>
+
+<p align="left"><a href="./002-understand-ant-design-and-ant-design-of-react.md">Previous: Understand Ant Design and Ant Design of React</a></p>
+<p align="right"><a href="./004-review-html-css-javascript-and-react-foundations.md">Next: Review HTML, CSS, JavaScript, and React Foundations</a></p>
+
+<hr clear="all">
+
+
 ## What you will learn
 
 After this chapter, you will be able to:
@@ -245,3 +253,10 @@ Other clear questions are valid. Each should relate the value to a real user tas
 
 - [Ant Design design specification: introduction](https://ant.design/docs/spec/introduce/)
 - [Ant Design design values](https://ant.design/docs/spec/values/)
+
+<hr>
+
+<p align="left"><a href="./002-understand-ant-design-and-ant-design-of-react.md">Previous: Understand Ant Design and Ant Design of React</a></p>
+<p align="right"><a href="./004-review-html-css-javascript-and-react-foundations.md">Next: Review HTML, CSS, JavaScript, and React Foundations</a></p>
+
+<hr clear="all">

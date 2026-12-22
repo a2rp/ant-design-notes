@@ -1,5 +1,13 @@
 # 037 - Present Content with Card, Avatar, Badge, and Tag
 
+<hr>
+
+<p align="left"><a href="./036-connect-custom-controls-and-asynchronous-validation.md">Previous: Connect Custom Controls and Asynchronous Validation</a></p>
+<p align="right"><a href="./038-summarize-data-with-statistic.md">Next: Summarize Data with Statistic</a></p>
+
+<hr clear="all">
+
+
 Card, Avatar, Badge, and Tag help organize and identify content. A Card groups information about one subject. Avatar represents a person or entity. Badge draws attention to a count or status. Tag labels a category or attribute. Use them together only when each element has a clear job.
 
 ## Learning goals
@@ -219,3 +227,10 @@ Yes, but label actions clearly and ensure they are separate keyboard controls. A
 - [Ant Design Badge](https://ant.design/components/badge/)
 - [Ant Design Tag](https://ant.design/components/tag/)
 - [W3C WAI: Images tutorial](https://www.w3.org/WAI/tutorials/images/)
+
+<hr>
+
+<p align="left"><a href="./036-connect-custom-controls-and-asynchronous-validation.md">Previous: Connect Custom Controls and Asynchronous Validation</a></p>
+<p align="right"><a href="./038-summarize-data-with-statistic.md">Next: Summarize Data with Statistic</a></p>
+
+<hr clear="all">

@@ -1,5 +1,13 @@
 # 057 - Support Accessibility, Keyboard Use, and Semantic DOM
 
+<hr>
+
+<p align="left"><a href="./056-create-responsive-mobile-interactions.md">Previous: Create Responsive Mobile Interactions</a></p>
+<p align="right"><a href="./058-localize-content-and-handle-direction-and-dates.md">Next: Localize Content and Handle Direction and Dates</a></p>
+
+<hr clear="all">
+
+
 Accessibility is part of making a control understandable and operable for more people. Ant Design provides many useful defaults, but a component library cannot decide whether the page's labels make sense, whether a custom interaction has a keyboard equivalent, or whether a status change is communicated. The application is responsible for those decisions.
 
 This chapter covers practical checks for React interfaces made with Ant Design. Test with the exact library version and assistive technology combinations that matter to your users.
@@ -133,3 +141,10 @@ When customizing an Ant Design component, inspect its documented props and seman
 - [W3C WAI: Keyboard Accessibility](https://www.w3.org/WAI/WCAG22/Understanding/keyboard.html)
 - [W3C WAI: Labels or Instructions](https://www.w3.org/WAI/WCAG22/Understanding/labels-or-instructions.html)
 - [MDN: ARIA live regions](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Guides/Live_regions)
+
+<hr>
+
+<p align="left"><a href="./056-create-responsive-mobile-interactions.md">Previous: Create Responsive Mobile Interactions</a></p>
+<p align="right"><a href="./058-localize-content-and-handle-direction-and-dates.md">Next: Localize Content and Handle Direction and Dates</a></p>
+
+<hr clear="all">

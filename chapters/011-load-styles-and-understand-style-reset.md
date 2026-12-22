@@ -1,5 +1,13 @@
 # 011 - Load Styles and Understand Style Reset
 
+<hr>
+
+<p align="left"><a href="./010-configure-the-application-with-configprovider.md">Previous: Configure the Application with ConfigProvider</a></p>
+<p align="right"><a href="./012-understand-css-in-js-and-semantic-dom.md">Next: Understand CSS-in-JS and Semantic DOM</a></p>
+
+<hr clear="all">
+
+
 ## What you will learn
 
 After this chapter, you will understand:
@@ -225,3 +233,10 @@ Name four things to inspect after adding a reset.
 - [Ant Design of React: introduction and installation](https://ant.design/docs/react/introduce/)
 - [MDN: Introduction to the CSS cascade](https://developer.mozilla.org/en-US/docs/Web/CSS/Cascade)
 - [MDN: CSS specificity](https://developer.mozilla.org/en-US/docs/Web/CSS/Specificity)
+
+<hr>
+
+<p align="left"><a href="./010-configure-the-application-with-configprovider.md">Previous: Configure the Application with ConfigProvider</a></p>
+<p align="right"><a href="./012-understand-css-in-js-and-semantic-dom.md">Next: Understand CSS-in-JS and Semantic DOM</a></p>
+
+<hr clear="all">

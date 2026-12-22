@@ -1,5 +1,13 @@
 # Chapter 013: Work with Design Tokens and Theme Algorithms
 
+<hr>
+
+<p align="left"><a href="./012-understand-css-in-js-and-semantic-dom.md">Previous: Understand CSS-in-JS and Semantic DOM</a></p>
+<p align="right"><a href="./014-create-light-dark-and-compact-themes.md">Next: Create Light, Dark, and Compact Themes</a></p>
+
+<hr clear="all">
+
+
 Design tokens are named values that describe the visual decisions used across an interface. Instead of scattering color codes, corner radii, and spacing values through component styles, an application can use a shared set of names such as `colorPrimary`, `colorText`, and `borderRadius`. Ant Design uses these tokens to make its components consistent and to let an application change its visual language in one place.
 
 This chapter explains the token layers used by Ant Design, shows how seed values influence the rest of a theme, and demonstrates how to read the active token values from a React component.
@@ -318,3 +326,10 @@ Yes. The `algorithm` setting accepts an array. For example, `algorithm: [theme.d
 - [Ant Design: Customize Theme](https://ant.design/docs/react/customize-theme/) - token layers, theme algorithms, configuration, and token access.
 - [Ant Design: ConfigProvider](https://ant.design/components/config-provider/) - provider API and theme configuration.
 - [React: Rules of Hooks](https://react.dev/reference/rules/rules-of-hooks) - rules for calling hooks such as `theme.useToken()`.
+
+<hr>
+
+<p align="left"><a href="./012-understand-css-in-js-and-semantic-dom.md">Previous: Understand CSS-in-JS and Semantic DOM</a></p>
+<p align="right"><a href="./014-create-light-dark-and-compact-themes.md">Next: Create Light, Dark, and Compact Themes</a></p>
+
+<hr clear="all">

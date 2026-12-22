@@ -1,5 +1,13 @@
 # Chapter 028: Collect Choices with Checkbox, Radio, and Switch
 
+<hr>
+
+<p align="left"><a href="./027-collect-text-with-input-textarea-and-inputnumber.md">Previous: Collect Text with Input, TextArea, and InputNumber</a></p>
+<p align="right"><a href="./029-choose-values-with-select-autocomplete-and-mentions.md">Next: Choose Values with Select, AutoComplete, and Mentions</a></p>
+
+<hr clear="all">
+
+
 Checkbox, Radio, and Switch all collect choices, but they communicate different interactions. A checkbox supports one independent choice or several selections. A radio group selects exactly one option from a small set. A switch immediately turns a setting on or off. Choosing the right control helps users predict what will happen.
 
 ## Learning goals
@@ -200,3 +208,10 @@ No. It represents a partial selection of child options. Store the selected child
 - [Ant Design: Radio](https://ant.design/components/radio/) - mutually exclusive choices.
 - [Ant Design: Switch](https://ant.design/components/switch/) - immediate on/off state and Form binding.
 - [Ant Design: Form](https://ant.design/components/form/) - field binding and submission behavior.
+
+<hr>
+
+<p align="left"><a href="./027-collect-text-with-input-textarea-and-inputnumber.md">Previous: Collect Text with Input, TextArea, and InputNumber</a></p>
+<p align="right"><a href="./029-choose-values-with-select-autocomplete-and-mentions.md">Next: Choose Values with Select, AutoComplete, and Mentions</a></p>
+
+<hr clear="all">

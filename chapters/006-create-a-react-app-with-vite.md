@@ -1,5 +1,13 @@
 # 006 - Create a React App with Vite
 
+<hr>
+
+<p align="left"><a href="./005-prepare-the-development-environment.md">Previous: Prepare the Development Environment</a></p>
+<p align="right"><a href="./007-install-ant-design-and-the-icon-package.md">Next: Install Ant Design and the Icon Package</a></p>
+
+<hr clear="all">
+
+
 ## What you will learn
 
 In this chapter, you will:
@@ -320,3 +328,10 @@ The terminal says Vite is running, but your browser is blank. What should you ch
 - [Vite: Getting started](https://vite.dev/guide/)
 - [Vite: Using React](https://vite.dev/guide/)
 - [React: Quick start](https://react.dev/learn)
+
+<hr>
+
+<p align="left"><a href="./005-prepare-the-development-environment.md">Previous: Prepare the Development Environment</a></p>
+<p align="right"><a href="./007-install-ant-design-and-the-icon-package.md">Next: Install Ant Design and the Icon Package</a></p>
+
+<hr clear="all">

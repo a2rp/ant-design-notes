@@ -1,5 +1,13 @@
 # 060 - Compose Reusable Components and Patterns
 
+<hr>
+
+<p align="left"><a href="./059-customize-brand-styles-safely.md">Previous: Customize Brand Styles Safely</a></p>
+<p align="right"><a href="./061-use-ant-design-with-react-router.md">Next: Use Ant Design with React Router</a></p>
+
+<hr clear="all">
+
+
 Reusable components make interfaces more consistent when they capture a real repeated need. Reuse is not the same as making one component handle every possible variation. A good component has a clear responsibility, a small understandable API, and behavior that is tested in the contexts where it is used.
 
 ## Learning goals
@@ -96,3 +104,10 @@ Document non-obvious prop behavior and supported values. If a component depends 
 - [React: Passing props to a component](https://react.dev/learn/passing-props-to-a-component)
 - [Ant Design Form](https://ant.design/components/form)
 - [Ant Design Card](https://ant.design/components/card)
+
+<hr>
+
+<p align="left"><a href="./059-customize-brand-styles-safely.md">Previous: Customize Brand Styles Safely</a></p>
+<p align="right"><a href="./061-use-ant-design-with-react-router.md">Next: Use Ant Design with React Router</a></p>
+
+<hr clear="all">

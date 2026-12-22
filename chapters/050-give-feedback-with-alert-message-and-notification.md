@@ -1,5 +1,13 @@
 # 050 - Give Feedback with Alert, Message, and Notification
 
+<hr>
+
+<p align="left"><a href="./049-show-dialogs-with-modal-and-drawer.md">Previous: Show Dialogs with Modal and Drawer</a></p>
+<p align="right"><a href="./051-show-progress-loading-and-skeleton-states.md">Next: Show Progress, Loading, and Skeleton States</a></p>
+
+<hr clear="all">
+
+
 Alert, Message, and Notification communicate different kinds of feedback. Alert stays in the page and can be read in context. Message is a brief, temporary response to an action. Notification is a larger floating update that can include more detail or actions. Use the least disruptive component that communicates the result.
 
 ## Learning goals
@@ -158,3 +166,10 @@ Only when the content is urgent enough to interrupt reading. Routine updates are
 - [Ant Design Message](https://ant.design/components/message/)
 - [Ant Design Notification](https://ant.design/components/notification/)
 - [Ant Design App](https://ant.design/components/app/)
+
+<hr>
+
+<p align="left"><a href="./049-show-dialogs-with-modal-and-drawer.md">Previous: Show Dialogs with Modal and Drawer</a></p>
+<p align="right"><a href="./051-show-progress-loading-and-skeleton-states.md">Next: Show Progress, Loading, and Skeleton States</a></p>
+
+<hr clear="all">

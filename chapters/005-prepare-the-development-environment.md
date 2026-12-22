@@ -1,5 +1,13 @@
 # 005 - Prepare the Development Environment
 
+<hr>
+
+<p align="left"><a href="./004-review-html-css-javascript-and-react-foundations.md">Previous: Review HTML, CSS, JavaScript, and React Foundations</a></p>
+<p align="right"><a href="./006-create-a-react-app-with-vite.md">Next: Create a React App with Vite</a></p>
+
+<hr clear="all">
+
+
 ## What you will learn
 
 After this chapter, you will know how to prepare a computer for the React and Ant Design examples. You will be able to:
@@ -265,3 +273,10 @@ Your Vite guide says your Node.js version is too old. What is the safe sequence?
 - [npm: Downloading and installing Node.js and npm](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm)
 - [npm: Try the latest stable version of Node.js](https://docs.npmjs.com/try-the-latest-stable-version-of-node/)
 - [Vite: Getting started and requirements](https://vite.dev/guide/)
+
+<hr>
+
+<p align="left"><a href="./004-review-html-css-javascript-and-react-foundations.md">Previous: Review HTML, CSS, JavaScript, and React Foundations</a></p>
+<p align="right"><a href="./006-create-a-react-app-with-vite.md">Next: Create a React App with Vite</a></p>
+
+<hr clear="all">

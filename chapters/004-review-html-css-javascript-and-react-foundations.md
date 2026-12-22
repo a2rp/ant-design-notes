@@ -1,5 +1,13 @@
 # 004 - Review HTML, CSS, JavaScript, and React Foundations
 
+<hr>
+
+<p align="left"><a href="./003-explore-ant-design-language-and-design-principles.md">Previous: Explore Ant Design Language and Design Principles</a></p>
+<p align="right"><a href="./005-prepare-the-development-environment.md">Next: Prepare the Development Environment</a></p>
+
+<hr clear="all">
+
+
 ## What you will learn
 
 This chapter gives you the foundation needed to follow the rest of the course. You will learn:
@@ -400,3 +408,10 @@ In the `TaskCounter` example, what causes the status text and button label to ch
 - [React: State, a component's memory](https://react.dev/learn/state-a-components-memory)
 - [Node.js: Introduction](https://nodejs.org/en/learn/getting-started/introduction-to-nodejs)
 - [npm documentation](https://docs.npmjs.com/)
+
+<hr>
+
+<p align="left"><a href="./003-explore-ant-design-language-and-design-principles.md">Previous: Explore Ant Design Language and Design Principles</a></p>
+<p align="right"><a href="./005-prepare-the-development-environment.md">Next: Prepare the Development Environment</a></p>
+
+<hr clear="all">

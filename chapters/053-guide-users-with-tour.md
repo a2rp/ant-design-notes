@@ -1,5 +1,13 @@
 # 053 - Guide Users with Tour
 
+<hr>
+
+<p align="left"><a href="./052-handle-empty-results-and-use-result-watermark-and-qrcode.md">Previous: Handle Empty Results and Use Result, Watermark, and QRCode</a></p>
+<p align="right"><a href="./054-design-feedback-and-confirmation-patterns.md">Next: Design Feedback and Confirmation Patterns</a></p>
+
+<hr clear="all">
+
+
 Tour places a short sequence of guide cards around interface elements. It can introduce a page or explain a new feature. A tour should help someone complete a task, remain optional, and not replace clear labels or good defaults.
 
 ## Learning goals
@@ -154,3 +162,10 @@ No. Tour content disappears. Keep essential labels and instructions in the regul
 - [Ant Design Tour](https://ant.design/components/tour/)
 - [Ant Design Button](https://ant.design/components/button/)
 - [MDN: `Element.scrollIntoView`](https://developer.mozilla.org/en-US/docs/Web/API/Element/scrollIntoView)
+
+<hr>
+
+<p align="left"><a href="./052-handle-empty-results-and-use-result-watermark-and-qrcode.md">Previous: Handle Empty Results and Use Result, Watermark, and QRCode</a></p>
+<p align="right"><a href="./054-design-feedback-and-confirmation-patterns.md">Next: Design Feedback and Confirmation Patterns</a></p>
+
+<hr clear="all">

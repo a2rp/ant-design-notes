@@ -1,5 +1,13 @@
 # Chapter 024: Show Actions with Dropdowns
 
+<hr>
+
+<p align="left"><a href="./023-navigate-with-menus.md">Previous: Navigate with Menus</a></p>
+<p align="right"><a href="./025-switch-views-with-tabs-and-segmented-controls.md">Next: Switch Views with Tabs and Segmented Controls</a></p>
+
+<hr clear="all">
+
+
 Dropdown hides a set of related choices behind a trigger. It is useful when a control has several actions and showing them all would make the page crowded. This chapter covers menu items, trigger modes, controlled visibility, safe actions, and how Dropdown differs from navigation Menu and Popover.
 
 ## Learning goals
@@ -183,3 +191,10 @@ Use Popover for custom popup content such as a small interactive panel. Use Drop
 - [Ant Design: Dropdown](https://ant.design/components/dropdown/) - menu configuration, trigger modes, and visibility control.
 - [Ant Design: Menu](https://ant.design/components/menu/) - structured navigation menus.
 - [Ant Design: Popover](https://ant.design/components/popover/) - popup content beyond action menus.
+
+<hr>
+
+<p align="left"><a href="./023-navigate-with-menus.md">Previous: Navigate with Menus</a></p>
+<p align="right"><a href="./025-switch-views-with-tabs-and-segmented-controls.md">Next: Switch Views with Tabs and Segmented Controls</a></p>
+
+<hr clear="all">

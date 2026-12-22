@@ -1,5 +1,13 @@
 # Chapter 015: Customize Global and Component Tokens
 
+<hr>
+
+<p align="left"><a href="./014-create-light-dark-and-compact-themes.md">Previous: Create Light, Dark, and Compact Themes</a></p>
+<p align="right"><a href="./016-display-text-with-typography.md">Next: Display Text with Typography</a></p>
+
+<hr clear="all">
+
+
 Global tokens set shared visual defaults across an Ant Design application. Component tokens let you adjust one component family without changing every other component. Knowing which layer to edit helps keep a theme consistent and prevents a local styling request from turning into a collection of unrelated overrides.
 
 This chapter builds on the token layers in Chapter 013 and the theme algorithms in Chapter 014. It covers global overrides, component-specific overrides, nested themes, and a practical way to decide where a change belongs.
@@ -251,3 +259,10 @@ Use the documented token or component API first. Internal markup and generated c
 - [Ant Design: ConfigProvider](https://ant.design/components/config-provider/) - provider configuration and inheritance options.
 - [Ant Design: Button](https://ant.design/components/button/) - a component reference for checking supported component behavior and tokens.
 - [React: Sharing State Between Components](https://react.dev/learn/sharing-state-between-components) - organizing shared theme state in an application.
+
+<hr>
+
+<p align="left"><a href="./014-create-light-dark-and-compact-themes.md">Previous: Create Light, Dark, and Compact Themes</a></p>
+<p align="right"><a href="./016-display-text-with-typography.md">Next: Display Text with Typography</a></p>
+
+<hr clear="all">

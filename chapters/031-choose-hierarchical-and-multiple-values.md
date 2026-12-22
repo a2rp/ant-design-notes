@@ -1,5 +1,13 @@
 # Chapter 031: Choose Hierarchical and Multiple Values
 
+<hr>
+
+<p align="left"><a href="./030-collect-dates-and-times.md">Previous: Collect Dates and Times</a></p>
+<p align="right"><a href="./032-use-slider-rate-colorpicker-and-upload.md">Next: Use Slider, Rate, ColorPicker, and Upload</a></p>
+
+<hr clear="all">
+
+
 Some choices form a hierarchy, while others require moving many records between two sets. Ant Design provides `Cascader` for choosing a path through related levels, `TreeSelect` for selecting from a tree, and `Transfer` for moving items from a source list to a target list.
 
 ## Learning goals
@@ -207,3 +215,10 @@ That depends on the data model. Decide whether selecting a parent includes desce
 - [Ant Design: Cascader](https://ant.design/components/cascader/) - hierarchical path selection.
 - [Ant Design: TreeSelect](https://ant.design/components/tree-select/) - tree data and single or multiple selection.
 - [Ant Design: Transfer](https://ant.design/components/transfer/) - controlled source and target lists.
+
+<hr>
+
+<p align="left"><a href="./030-collect-dates-and-times.md">Previous: Collect Dates and Times</a></p>
+<p align="right"><a href="./032-use-slider-rate-colorpicker-and-upload.md">Next: Use Slider, Rate, ColorPicker, and Upload</a></p>
+
+<hr clear="all">

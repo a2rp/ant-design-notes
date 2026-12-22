@@ -1,5 +1,13 @@
 # 007 - Install Ant Design and the Icon Package
 
+<hr>
+
+<p align="left"><a href="./006-create-a-react-app-with-vite.md">Previous: Create a React App with Vite</a></p>
+<p align="right"><a href="./008-build-your-first-ant-design-screen.md">Next: Build Your First Ant Design Screen</a></p>
+
+<hr clear="all">
+
+
 ## What you will learn
 
 By the end of this chapter, you will be able to:
@@ -270,3 +278,10 @@ Vite reports that it cannot resolve the `antd` import. Name two checks.
 - [Ant Design: migration from version 5 to version 6](https://ant.design/docs/react/migration-v6/)
 - [Ant Design icons package](https://github.com/ant-design/ant-design-icons)
 - [npm: Installing a package](https://docs.npmjs.com/cli/v11/commands/npm-install)
+
+<hr>
+
+<p align="left"><a href="./006-create-a-react-app-with-vite.md">Previous: Create a React App with Vite</a></p>
+<p align="right"><a href="./008-build-your-first-ant-design-screen.md">Next: Build Your First Ant Design Screen</a></p>
+
+<hr clear="all">

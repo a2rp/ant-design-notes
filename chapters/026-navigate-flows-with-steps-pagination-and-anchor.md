@@ -1,5 +1,13 @@
 # Chapter 026: Navigate Flows with Steps, Pagination, and Anchor
 
+<hr>
+
+<p align="left"><a href="./025-switch-views-with-tabs-and-segmented-controls.md">Previous: Switch Views with Tabs and Segmented Controls</a></p>
+<p align="right"><a href="./027-collect-text-with-input-textarea-and-inputnumber.md">Next: Collect Text with Input, TextArea, and InputNumber</a></p>
+
+<hr clear="all">
+
+
 Steps, Pagination, and Anchor all help people move through information, but they solve different navigation problems. Steps show progress through a sequence. Pagination divides a large collection into pages. Anchor moves through sections on one long page. Choose the component based on the structure users are navigating.
 
 ## Learning goals
@@ -237,3 +245,10 @@ No. Anchor is for sections within the current document. Use a router or navigati
 - [Ant Design: Steps](https://ant.design/components/steps/) - current step, items, and step navigation.
 - [Ant Design: Pagination](https://ant.design/components/pagination/) - page state, page size, totals, and callbacks.
 - [Ant Design: Anchor](https://ant.design/components/anchor/) - in-page section navigation and offsets.
+
+<hr>
+
+<p align="left"><a href="./025-switch-views-with-tabs-and-segmented-controls.md">Previous: Switch Views with Tabs and Segmented Controls</a></p>
+<p align="right"><a href="./027-collect-text-with-input-textarea-and-inputnumber.md">Next: Collect Text with Input, TextArea, and InputNumber</a></p>
+
+<hr clear="all">

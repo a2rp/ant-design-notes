@@ -1,5 +1,13 @@
 # 032 - Use Slider, Rate, ColorPicker, and Upload
 
+<hr>
+
+<p align="left"><a href="./031-choose-hierarchical-and-multiple-values.md">Previous: Choose Hierarchical and Multiple Values</a></p>
+<p align="right"><a href="./033-build-forms-with-form-and-formitem.md">Next: Build Forms with Form and Form.Item</a></p>
+
+<hr clear="all">
+
+
 This chapter covers four controls that let people set a value, give a rating, choose a color, or select files. They look different, but each one benefits from the same form design habits: explain the value, show the current selection, validate early, and make the result useful to the person filling out the form.
 
 ## Learning goals
@@ -256,3 +264,10 @@ Use `onChange` when the interface needs to react continuously while a color chan
 - [Ant Design ColorPicker](https://ant.design/components/color-picker/)
 - [Ant Design Upload](https://ant.design/components/upload/)
 - [Ant Design Data Entry design guidance](https://ant.design/docs/spec/data-entry/)
+
+<hr>
+
+<p align="left"><a href="./031-choose-hierarchical-and-multiple-values.md">Previous: Choose Hierarchical and Multiple Values</a></p>
+<p align="right"><a href="./033-build-forms-with-form-and-formitem.md">Next: Build Forms with Form and Form.Item</a></p>
+
+<hr clear="all">

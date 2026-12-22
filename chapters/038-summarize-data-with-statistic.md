@@ -1,5 +1,13 @@
 # 038 - Summarize Data with Statistic
 
+<hr>
+
+<p align="left"><a href="./037-present-content-with-card-avatar-badge-and-tag.md">Previous: Present Content with Card, Avatar, Badge, and Tag</a></p>
+<p align="right"><a href="./039-display-collections-with-list.md">Next: Display Collections with List</a></p>
+
+<hr clear="all">
+
+
 `Statistic` presents a number with a title and optional prefix or suffix. It is useful for a dashboard KPI, account balance, percentage, or count. A large number without context is not a useful summary, so include a clear label, unit, time period, and comparison when those details matter.
 
 ## Learning goals
@@ -183,3 +191,10 @@ No. It displays time based on the browser clock. A server must validate any actu
 - [Ant Design Statistic](https://ant.design/components/statistic/)
 - [Ant Design Card](https://ant.design/components/card/)
 - [MDN: Intl.NumberFormat](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat)
+
+<hr>
+
+<p align="left"><a href="./037-present-content-with-card-avatar-badge-and-tag.md">Previous: Present Content with Card, Avatar, Badge, and Tag</a></p>
+<p align="right"><a href="./039-display-collections-with-list.md">Next: Display Collections with List</a></p>
+
+<hr clear="all">

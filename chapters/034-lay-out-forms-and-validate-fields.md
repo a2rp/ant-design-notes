@@ -1,5 +1,13 @@
 # 034 - Lay Out Forms and Validate Fields
 
+<hr>
+
+<p align="left"><a href="./033-build-forms-with-form-and-formitem.md">Previous: Build Forms with Form and Form.Item</a></p>
+<p align="right"><a href="./035-build-dynamic-forms-and-dependent-fields.md">Next: Build Dynamic Forms and Dependent Fields</a></p>
+
+<hr clear="all">
+
+
 A form can contain correct fields and still feel difficult if labels are far from controls, errors are vague, or validation interrupts someone while they type. This chapter focuses on form layout and validation decisions that make longer forms easier to scan and complete.
 
 ## Learning goals
@@ -243,3 +251,10 @@ Do not use placeholder as the only label. It disappears during typing and may no
 - [Ant Design Form](https://ant.design/components/form/)
 - [Ant Design Input](https://ant.design/components/input/)
 - [Ant Design Form design guidance](https://ant.design/docs/spec/data-entry/)
+
+<hr>
+
+<p align="left"><a href="./033-build-forms-with-form-and-formitem.md">Previous: Build Forms with Form and Form.Item</a></p>
+<p align="right"><a href="./035-build-dynamic-forms-and-dependent-fields.md">Next: Build Dynamic Forms and Dependent Fields</a></p>
+
+<hr clear="all">

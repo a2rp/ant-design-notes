@@ -1,5 +1,13 @@
 # 065 - Debug Common Ant Design Issues
 
+<hr>
+
+<p align="left"><a href="./064-improve-performance-and-bundle-size.md">Previous: Improve Performance and Bundle Size</a></p>
+<p align="right"><a href="./066-use-ant-design-with-nextjs-and-server-rendering.md">Next: Use Ant Design with Next.js and Server Rendering</a></p>
+
+<hr clear="all">
+
+
 When a component looks or behaves unexpectedly, make the problem reproducible before adding a CSS override. Record the Ant Design version, React version, browser, provider configuration, and smallest component example that shows the issue. Many apparent component bugs come from missing styles, conflicting providers, stale state, or an unsupported customization.
 
 ## Learning goals
@@ -80,3 +88,10 @@ For production-only issues, compare production build settings, browser console o
 - [Ant Design ConfigProvider](https://ant.design/components/config-provider)
 - [React: Hydration errors](https://react.dev/errors/418)
 - [React: Rendering lists](https://react.dev/learn/rendering-lists)
+
+<hr>
+
+<p align="left"><a href="./064-improve-performance-and-bundle-size.md">Previous: Improve Performance and Bundle Size</a></p>
+<p align="right"><a href="./066-use-ant-design-with-nextjs-and-server-rendering.md">Next: Use Ant Design with Next.js and Server Rendering</a></p>
+
+<hr clear="all">

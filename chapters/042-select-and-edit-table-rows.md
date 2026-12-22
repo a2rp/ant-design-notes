@@ -1,5 +1,13 @@
 # 042 - Select and Edit Table Rows
 
+<hr>
+
+<p align="left"><a href="./041-sort-filter-and-paginate-table-data.md">Previous: Sort, Filter, and Paginate Table Data</a></p>
+<p align="right"><a href="./043-make-data-tables-responsive.md">Next: Make Data Tables Responsive</a></p>
+
+<hr clear="all">
+
+
 Tables often need row selection for bulk actions and an editing path for changing a record. Keep selected identity in controlled state and make edits explicit. This avoids acting on the wrong rows when data is sorted, filtered, or paginated.
 
 ## Learning goals
@@ -194,3 +202,10 @@ Remove archived IDs from the data and clear or reconcile selected keys. Confirm 
 - [Ant Design Table row selection](https://ant.design/components/table/)
 - [Ant Design Form](https://ant.design/components/form/)
 - [Ant Design Modal](https://ant.design/components/modal/)
+
+<hr>
+
+<p align="left"><a href="./041-sort-filter-and-paginate-table-data.md">Previous: Sort, Filter, and Paginate Table Data</a></p>
+<p align="right"><a href="./043-make-data-tables-responsive.md">Next: Make Data Tables Responsive</a></p>
+
+<hr clear="all">

@@ -1,5 +1,13 @@
 # 047 - Organize Content with Collapse and Calendar
 
+<hr>
+
+<p align="left"><a href="./046-show-images-and-carousel-content.md">Previous: Show Images and Carousel Content</a></p>
+<p align="right"><a href="./048-add-context-with-tooltip-popover-and-popconfirm.md">Next: Add Context with Tooltip, Popover, and Popconfirm</a></p>
+
+<hr clear="all">
+
+
 `Collapse` hides and reveals related sections. `Calendar` presents date-based information across a month or year. They solve different problems: Collapse organizes optional content, while Calendar helps people browse or select dates in a time grid.
 
 ## Learning goals
@@ -194,3 +202,10 @@ Use DatePicker for a single date field in a form. Use Calendar when browsing dat
 - [Ant Design Calendar](https://ant.design/components/calendar/)
 - [Ant Design DatePicker](https://ant.design/components/date-picker/)
 - [Day.js documentation](https://day.js.org/docs/en/parse/parse)
+
+<hr>
+
+<p align="left"><a href="./046-show-images-and-carousel-content.md">Previous: Show Images and Carousel Content</a></p>
+<p align="right"><a href="./048-add-context-with-tooltip-popover-and-popconfirm.md">Next: Add Context with Tooltip, Popover, and Popconfirm</a></p>
+
+<hr clear="all">

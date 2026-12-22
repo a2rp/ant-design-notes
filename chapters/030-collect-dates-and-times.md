@@ -1,5 +1,13 @@
 # Chapter 030: Collect Dates and Times
 
+<hr>
+
+<p align="left"><a href="./029-choose-values-with-select-autocomplete-and-mentions.md">Previous: Choose Values with Select, AutoComplete, and Mentions</a></p>
+<p align="right"><a href="./031-choose-hierarchical-and-multiple-values.md">Next: Choose Hierarchical and Multiple Values</a></p>
+
+<hr clear="all">
+
+
 Date and time controls help users select calendar dates, time-of-day values, or ranges. Ant Design provides `DatePicker` and `TimePicker`, including range variants. These controls return date-library values as well as formatted strings, so the application should decide how to validate and store the information.
 
 ## Learning goals
@@ -192,3 +200,10 @@ A time like 09:30 has no date or timezone. It becomes a specific instant only wh
 - [Ant Design: TimePicker](https://ant.design/components/time-picker/) - time formats, steps, and disabled times.
 - [Day.js: Parsing and Formatting](https://day.js.org/docs/en/parse/parse) - the date-library values used by the default picker setup.
 - [IANA Time Zone Database](https://www.iana.org/time-zones) - timezone rules for systems that work with local civil time.
+
+<hr>
+
+<p align="left"><a href="./029-choose-values-with-select-autocomplete-and-mentions.md">Previous: Choose Values with Select, AutoComplete, and Mentions</a></p>
+<p align="right"><a href="./031-choose-hierarchical-and-multiple-values.md">Next: Choose Hierarchical and Multiple Values</a></p>
+
+<hr clear="all">

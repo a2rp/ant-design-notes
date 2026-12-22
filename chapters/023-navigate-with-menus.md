@@ -1,5 +1,13 @@
 # Chapter 023: Navigate with Menus
 
+<hr>
+
+<p align="left"><a href="./022-guide-users-with-breadcrumbs.md">Previous: Guide Users with Breadcrumbs</a></p>
+<p align="right"><a href="./024-show-actions-with-dropdowns.md">Next: Show Actions with Dropdowns</a></p>
+
+<hr clear="all">
+
+
 `Menu` organizes navigation choices into a horizontal or vertical interface. It supports nested items, selected states, and collapsed inline presentation. This chapter covers menu structure, controlled selection, route integration, and choosing a menu mode that matches the page.
 
 ## Learning goals
@@ -181,3 +189,10 @@ No. Use Menu for structured navigation. For a few footer links or inline links, 
 - [Ant Design: Menu](https://ant.design/components/menu/) - item definitions, modes, and controlled state.
 - [React Router: `useLocation`](https://reactrouter.com/api/hooks/useLocation) - reading the current route location.
 - [React Router: Link](https://reactrouter.com/api/components/Link) - client-side navigation links.
+
+<hr>
+
+<p align="left"><a href="./022-guide-users-with-breadcrumbs.md">Previous: Guide Users with Breadcrumbs</a></p>
+<p align="right"><a href="./024-show-actions-with-dropdowns.md">Next: Show Actions with Dropdowns</a></p>
+
+<hr clear="all">

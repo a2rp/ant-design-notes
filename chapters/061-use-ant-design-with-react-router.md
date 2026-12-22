@@ -1,5 +1,13 @@
 # 061 - Use Ant Design with React Router
 
+<hr>
+
+<p align="left"><a href="./060-compose-reusable-components-and-patterns.md">Previous: Compose Reusable Components and Patterns</a></p>
+<p align="right"><a href="./062-connect-forms-to-apis-and-asynchronous-data.md">Next: Connect Forms to APIs and Asynchronous Data</a></p>
+
+<hr clear="all">
+
+
 Ant Design provides visual and interaction components. React Router connects pages to URLs and browser navigation. They work well together when each has a clear job: the router owns location and route matching, while Ant Design renders navigation and layout. This chapter uses the declarative APIs common to current React Router releases; check the documentation for the version installed in your app because package modes and APIs evolve.
 
 ## Learning goals
@@ -168,3 +176,10 @@ For long pages, decide whether navigation should preserve scroll position or sta
 - [React Router: ScrollRestoration](https://reactrouter.com/api/components/ScrollRestoration)
 - [Ant Design Menu](https://ant.design/components/menu)
 - [Ant Design Layout](https://ant.design/components/layout)
+
+<hr>
+
+<p align="left"><a href="./060-compose-reusable-components-and-patterns.md">Previous: Compose Reusable Components and Patterns</a></p>
+<p align="right"><a href="./062-connect-forms-to-apis-and-asynchronous-data.md">Next: Connect Forms to APIs and Asynchronous Data</a></p>
+
+<hr clear="all">

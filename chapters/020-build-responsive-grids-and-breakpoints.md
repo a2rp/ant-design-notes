@@ -1,5 +1,13 @@
 # Chapter 020: Build Responsive Grids and Breakpoints
 
+<hr>
+
+<p align="left"><a href="./019-compose-pages-with-layout.md">Previous: Compose Pages with Layout</a></p>
+<p align="right"><a href="./021-arrange-content-with-flex-space-and-divider.md">Next: Arrange Content with Flex, Space, and Divider</a></p>
+
+<hr clear="all">
+
+
 Responsive layouts rearrange content to fit the available space. Ant Design's `Row` and `Col` form a 24-column grid, and responsive props let a column use different widths at different viewport breakpoints. This chapter explains the grid model, gutters, responsive spans, ordering, and when a different layout approach may be simpler.
 
 ## Learning goals
@@ -179,3 +187,10 @@ Ant Design supports breakpoint customization through theme configuration. Check 
 - [Ant Design: Grid](https://ant.design/components/grid/) - Row, Col, responsive spans, gutters, and breakpoint hook.
 - [Ant Design: Layout](https://ant.design/components/layout/) - composing larger page regions around grid content.
 - [MDN: CSS Grid Layout](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout) - an alternative for custom two-dimensional layouts.
+
+<hr>
+
+<p align="left"><a href="./019-compose-pages-with-layout.md">Previous: Compose Pages with Layout</a></p>
+<p align="right"><a href="./021-arrange-content-with-flex-space-and-divider.md">Next: Arrange Content with Flex, Space, and Divider</a></p>
+
+<hr clear="all">

@@ -1,5 +1,13 @@
 # 008 - Build Your First Ant Design Screen
 
+<hr>
+
+<p align="left"><a href="./007-install-ant-design-and-the-icon-package.md">Previous: Install Ant Design and the Icon Package</a></p>
+<p align="right"><a href="./009-structure-an-ant-design-react-application.md">Next: Structure an Ant Design React Application</a></p>
+
+<hr clear="all">
+
+
 ## What you will learn
 
 In this chapter, you will turn the Vite starter into a small, useful React screen. You will learn to:
@@ -270,3 +278,10 @@ What should you add if completion can fail because the server is unavailable?
 - [Ant Design Typography](https://ant.design/components/typography/)
 - [React: Adding interactivity](https://react.dev/learn/adding-interactivity)
 - [React: Managing state](https://react.dev/learn/managing-state)
+
+<hr>
+
+<p align="left"><a href="./007-install-ant-design-and-the-icon-package.md">Previous: Install Ant Design and the Icon Package</a></p>
+<p align="right"><a href="./009-structure-an-ant-design-react-application.md">Next: Structure an Ant Design React Application</a></p>
+
+<hr clear="all">

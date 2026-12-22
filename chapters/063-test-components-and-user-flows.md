@@ -1,5 +1,13 @@
 # 063 - Test Components and User Flows
 
+<hr>
+
+<p align="left"><a href="./062-connect-forms-to-apis-and-asynchronous-data.md">Previous: Connect Forms to APIs and Asynchronous Data</a></p>
+<p align="right"><a href="./064-improve-performance-and-bundle-size.md">Next: Improve Performance and Bundle Size</a></p>
+
+<hr clear="all">
+
+
 Component tests should verify what a person can observe and do, not Ant Design's private DOM structure. A useful test checks the accessible interface, the user's action, and the resulting outcome. This keeps tests meaningful when internal markup changes during a library update.
 
 ## Learning goals
@@ -90,3 +98,10 @@ Ant Design may emit warnings when a test omits a required provider or renders a 
 - [Testing Library: user-event](https://testing-library.com/docs/user-event/intro/)
 - [Vitest: Testing React](https://vitest.dev/guide/)
 - [Ant Design Testing](https://ant.design/docs/blog/testing)
+
+<hr>
+
+<p align="left"><a href="./062-connect-forms-to-apis-and-asynchronous-data.md">Previous: Connect Forms to APIs and Asynchronous Data</a></p>
+<p align="right"><a href="./064-improve-performance-and-bundle-size.md">Next: Improve Performance and Bundle Size</a></p>
+
+<hr clear="all">

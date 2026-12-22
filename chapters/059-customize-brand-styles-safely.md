@@ -1,5 +1,13 @@
 # 059 - Customize Brand Styles Safely
 
+<hr>
+
+<p align="left"><a href="./058-localize-content-and-handle-direction-and-dates.md">Previous: Localize Content and Handle Direction and Dates</a></p>
+<p align="right"><a href="./060-compose-reusable-components-and-patterns.md">Next: Compose Reusable Components and Patterns</a></p>
+
+<hr clear="all">
+
+
 A branded interface should feel distinct while remaining consistent, readable, and maintainable. Ant Design's token system is the preferred starting point because it lets the library coordinate colors, spacing, borders, and component states. Reaching immediately for broad CSS selectors can fix one screenshot while quietly breaking other pages, themes, or upgrades.
 
 ## Learning goals
@@ -124,3 +132,10 @@ When a token does not produce the desired result, inspect the component's token 
 - [Ant Design ConfigProvider](https://ant.design/components/config-provider)
 - [Ant Design Button design tokens](https://ant.design/components/button#design-token)
 - [W3C WAI: Understanding contrast](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html)
+
+<hr>
+
+<p align="left"><a href="./058-localize-content-and-handle-direction-and-dates.md">Previous: Localize Content and Handle Direction and Dates</a></p>
+<p align="right"><a href="./060-compose-reusable-components-and-patterns.md">Next: Compose Reusable Components and Patterns</a></p>
+
+<hr clear="all">

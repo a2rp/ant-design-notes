@@ -1,5 +1,13 @@
 # Chapter 019: Compose Pages with Layout
 
+<hr>
+
+<p align="left"><a href="./018-build-actions-with-button-and-floatbutton.md">Previous: Build Actions with Button and FloatButton</a></p>
+<p align="right"><a href="./020-build-responsive-grids-and-breakpoints.md">Next: Build Responsive Grids and Breakpoints</a></p>
+
+<hr clear="all">
+
+
 Most application pages have a shared structure: a navigation area, a header, a main content region, and sometimes a footer or sidebar. Ant Design's `Layout` components provide a starting structure for these regions. They do not decide the complete page design for you, but they help organize a responsive shell.
 
 ## Learning goals
@@ -169,3 +177,10 @@ Yes. Layout supports nested structures and more than one `Sider`. Use multiple s
 - [Ant Design: Layout](https://ant.design/components/layout/) - layout regions, responsive sider behavior, and API.
 - [Ant Design: Menu](https://ant.design/components/menu/) - navigation menu structure and props.
 - [MDN: CSS `min-height`](https://developer.mozilla.org/en-US/docs/Web/CSS/min-height) - viewport-based minimum height behavior.
+
+<hr>
+
+<p align="left"><a href="./018-build-actions-with-button-and-floatbutton.md">Previous: Build Actions with Button and FloatButton</a></p>
+<p align="right"><a href="./020-build-responsive-grids-and-breakpoints.md">Next: Build Responsive Grids and Breakpoints</a></p>
+
+<hr clear="all">

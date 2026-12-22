@@ -1,5 +1,13 @@
 # 067 - Upgrade and Migrate Ant Design
 
+<hr>
+
+<p align="left"><a href="./066-use-ant-design-with-nextjs-and-server-rendering.md">Previous: Use Ant Design with Next.js and Server Rendering</a></p>
+<p align="right"><a href="./068-capstone-build-a-responsive-admin-dashboard.md">Next: Capstone: Build a Responsive Admin Dashboard</a></p>
+
+<hr clear="all">
+
+
 Upgrading a component library changes a product's dependencies, rendered markup, styling, and sometimes interaction behavior. Treat migration as a planned engineering change with a baseline, a compatibility review, and user-flow validation. Do not update the package version and assume the UI is correct because the build passed.
 
 ## Learning goals
@@ -78,3 +86,10 @@ Use a lockfile and commit the dependency change so the exact dependency graph ca
 - [Ant Design: Customize Theme](https://ant.design/docs/react/customize-theme)
 - [Ant Design: Using with Next.js](https://ant.design/docs/react/use-with-next)
 - [npm: package-lock.json](https://docs.npmjs.com/cli/configuring-npm/package-lock-json)
+
+<hr>
+
+<p align="left"><a href="./066-use-ant-design-with-nextjs-and-server-rendering.md">Previous: Use Ant Design with Next.js and Server Rendering</a></p>
+<p align="right"><a href="./068-capstone-build-a-responsive-admin-dashboard.md">Next: Capstone: Build a Responsive Admin Dashboard</a></p>
+
+<hr clear="all">

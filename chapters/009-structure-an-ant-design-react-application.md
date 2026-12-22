@@ -1,5 +1,13 @@
 # 009 - Structure an Ant Design React Application
 
+<hr>
+
+<p align="left"><a href="./008-build-your-first-ant-design-screen.md">Previous: Build Your First Ant Design Screen</a></p>
+<p align="right"><a href="./010-configure-the-application-with-configprovider.md">Next: Configure the Application with ConfigProvider</a></p>
+
+<hr clear="all">
+
+
 ## What you will learn
 
 This chapter explains how to organize a small React application so that it remains understandable as it grows. You will learn:
@@ -350,3 +358,10 @@ In the example, why does `SetupTaskCard` receive `onComplete`?
 - [React: Sharing state between components](https://react.dev/learn/sharing-state-between-components)
 - [React: Understanding your UI as a tree](https://react.dev/learn/understanding-your-ui-as-a-tree)
 - [Vite: Getting started](https://vite.dev/guide/)
+
+<hr>
+
+<p align="left"><a href="./008-build-your-first-ant-design-screen.md">Previous: Build Your First Ant Design Screen</a></p>
+<p align="right"><a href="./010-configure-the-application-with-configprovider.md">Next: Configure the Application with ConfigProvider</a></p>
+
+<hr clear="all">

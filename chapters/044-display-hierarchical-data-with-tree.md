@@ -1,5 +1,13 @@
 # 044 - Display Hierarchical Data with Tree
 
+<hr>
+
+<p align="left"><a href="./043-make-data-tables-responsive.md">Previous: Make Data Tables Responsive</a></p>
+<p align="right"><a href="./045-explain-records-with-descriptions-and-timeline.md">Next: Explain Records with Descriptions and Timeline</a></p>
+
+<hr clear="all">
+
+
 Tree presents parent and child relationships such as folders, organization structures, product categories, and permission groups. It supports expanding nodes, selecting nodes, checking nodes, and loading children asynchronously. Decide which of those interactions users need before making the whole tree interactive.
 
 ## Learning goals
@@ -159,3 +167,10 @@ Keep the parent branch available for retry, show a clear error or retry affordan
 
 - [Ant Design Tree](https://ant.design/components/tree/)
 - [Ant Design TreeSelect](https://ant.design/components/tree-select/)
+
+<hr>
+
+<p align="left"><a href="./043-make-data-tables-responsive.md">Previous: Make Data Tables Responsive</a></p>
+<p align="right"><a href="./045-explain-records-with-descriptions-and-timeline.md">Next: Explain Records with Descriptions and Timeline</a></p>
+
+<hr clear="all">

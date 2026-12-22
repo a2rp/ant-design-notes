@@ -1,5 +1,13 @@
 # 070 - Practice Exercises and Solutions
 
+<hr>
+
+<p align="left"><a href="./069-capstone-build-a-form-driven-workflow.md">Previous: Capstone: Build a Form-Driven Workflow</a></p>
+<p align="right"><a href="./071-glossary-troubleshooting-and-next-steps.md">Next: Glossary, Troubleshooting, and Next Steps</a></p>
+
+<hr clear="all">
+
+
 Use these exercises to review the course. Every problem includes an answer in this chapter. Check the installed Ant Design version if an API has changed.
 
 ## Learning goals
@@ -268,3 +276,10 @@ For each solution, explain the data flow, name the accessible control, and descr
 - [Ant Design Popconfirm](https://ant.design/components/popconfirm)
 - [React Router useSearchParams](https://reactrouter.com/api/hooks/useSearchParams)
 - [Testing Library user-event](https://testing-library.com/docs/user-event/intro/)
+
+<hr>
+
+<p align="left"><a href="./069-capstone-build-a-form-driven-workflow.md">Previous: Capstone: Build a Form-Driven Workflow</a></p>
+<p align="right"><a href="./071-glossary-troubleshooting-and-next-steps.md">Next: Glossary, Troubleshooting, and Next Steps</a></p>
+
+<hr clear="all">

@@ -1,5 +1,13 @@
 # 058 - Localize Content and Handle Direction and Dates
 
+<hr>
+
+<p align="left"><a href="./057-support-accessibility-keyboard-and-semantic-dom.md">Previous: Support Accessibility, Keyboard Use, and Semantic DOM</a></p>
+<p align="right"><a href="./059-customize-brand-styles-safely.md">Next: Customize Brand Styles Safely</a></p>
+
+<hr clear="all">
+
+
 Localization means adapting an interface for a language, region, writing direction, and local conventions. Translating button labels is only one part. Dates, numbers, currency, plural forms, validation messages, time zones, and layout direction can also change. Ant Design can localize component-provided text, while application content still needs a localization strategy.
 
 ## Learning goals
@@ -124,3 +132,10 @@ Translation keys should describe meaning rather than screen position. Provide co
 - [MDN: Intl.DateTimeFormat](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat)
 - [MDN: Intl.NumberFormat](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat)
 - [W3C: HTML dir global attribute](https://www.w3.org/International/questions/qa-html-dir)
+
+<hr>
+
+<p align="left"><a href="./057-support-accessibility-keyboard-and-semantic-dom.md">Previous: Support Accessibility, Keyboard Use, and Semantic DOM</a></p>
+<p align="right"><a href="./059-customize-brand-styles-safely.md">Next: Customize Brand Styles Safely</a></p>
+
+<hr clear="all">

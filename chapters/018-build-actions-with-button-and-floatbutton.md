@@ -1,5 +1,13 @@
 # Chapter 018: Build Actions with Button and FloatButton
 
+<hr>
+
+<p align="left"><a href="./017-use-icons-effectively.md">Previous: Use Icons Effectively</a></p>
+<p align="right"><a href="./019-compose-pages-with-layout.md">Next: Compose Pages with Layout</a></p>
+
+<hr clear="all">
+
+
 Buttons trigger operations. A good button makes the next action clear, communicates its priority, and responds correctly while work is in progress or unavailable. Ant Design's `Button` covers common in-flow actions, while `FloatButton` is for a small number of important actions that should remain available as the user browses.
 
 ## Learning goals
@@ -210,3 +218,10 @@ Set `htmlType="button"`. Use `htmlType="submit"` for the form submission action.
 - [Ant Design: Button](https://ant.design/components/button/) - button types, states, and API.
 - [Ant Design: FloatButton](https://ant.design/components/float-button/) - floating actions, groups, and BackTop.
 - [MDN: `<button>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/button) - native button behavior and type attribute.
+
+<hr>
+
+<p align="left"><a href="./017-use-icons-effectively.md">Previous: Use Icons Effectively</a></p>
+<p align="right"><a href="./019-compose-pages-with-layout.md">Next: Compose Pages with Layout</a></p>
+
+<hr clear="all">

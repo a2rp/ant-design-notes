@@ -1,5 +1,13 @@
 # 046 - Show Images and Carousel Content
 
+<hr>
+
+<p align="left"><a href="./045-explain-records-with-descriptions-and-timeline.md">Previous: Explain Records with Descriptions and Timeline</a></p>
+<p align="right"><a href="./047-organize-content-with-collapse-and-calendar.md">Next: Organize Content with Collapse and Calendar</a></p>
+
+<hr clear="all">
+
+
 `Image` displays a picture and can provide a preview interaction. `Carousel` cycles through a small set of related slides. Both can save space, but they need accessible descriptions and predictable controls. A carousel should not hide important content behind automatic movement.
 
 ## Learning goals
@@ -191,3 +199,10 @@ Use a gallery when people need to scan, compare, or choose among many images at 
 - [Ant Design Carousel](https://ant.design/components/carousel/)
 - [W3C WAI: Images tutorial](https://www.w3.org/WAI/tutorials/images/)
 - [W3C WAI: Carousels tutorial](https://www.w3.org/WAI/tutorials/carousels/)
+
+<hr>
+
+<p align="left"><a href="./045-explain-records-with-descriptions-and-timeline.md">Previous: Explain Records with Descriptions and Timeline</a></p>
+<p align="right"><a href="./047-organize-content-with-collapse-and-calendar.md">Next: Organize Content with Collapse and Calendar</a></p>
+
+<hr clear="all">

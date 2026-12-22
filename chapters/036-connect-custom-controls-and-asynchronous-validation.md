@@ -1,5 +1,13 @@
 # 036 - Connect Custom Controls and Asynchronous Validation
 
+<hr>
+
+<p align="left"><a href="./035-build-dynamic-forms-and-dependent-fields.md">Previous: Build Dynamic Forms and Dependent Fields</a></p>
+<p align="right"><a href="./037-present-content-with-card-avatar-badge-and-tag.md">Next: Present Content with Card, Avatar, Badge, and Tag</a></p>
+
+<hr clear="all">
+
+
 Ant Design Form can bind its built-in controls directly. A custom or third-party control needs a small adapter when it uses a different value prop, emits a different event shape, or stores a different data type. This chapter shows how to connect those controls without creating duplicate state or confusing validation.
 
 ## Learning goals
@@ -269,3 +277,10 @@ No. Use it only when asynchronous work can update state outside the form's valid
 - [Ant Design Input](https://ant.design/components/input/)
 - [Ant Design Button](https://ant.design/components/button/)
 - [React: Sharing state between components](https://react.dev/learn/sharing-state-between-components)
+
+<hr>
+
+<p align="left"><a href="./035-build-dynamic-forms-and-dependent-fields.md">Previous: Build Dynamic Forms and Dependent Fields</a></p>
+<p align="right"><a href="./037-present-content-with-card-avatar-badge-and-tag.md">Next: Present Content with Card, Avatar, Badge, and Tag</a></p>
+
+<hr clear="all">

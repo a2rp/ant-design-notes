@@ -1,5 +1,13 @@
 # Chapter 025: Switch Views with Tabs and Segmented Controls
 
+<hr>
+
+<p align="left"><a href="./024-show-actions-with-dropdowns.md">Previous: Show Actions with Dropdowns</a></p>
+<p align="right"><a href="./026-navigate-flows-with-steps-pagination-and-anchor.md">Next: Navigate Flows with Steps, Pagination, and Anchor</a></p>
+
+<hr clear="all">
+
+
 Tabs and Segmented both let users choose one option from a small set, but they are suited to different jobs. Tabs are navigation between related content panels. Segmented is a compact single-choice control that often changes a view or setting. This chapter shows how to select the right one and keep selection state connected to the displayed content.
 
 ## Learning goals
@@ -171,3 +179,10 @@ No. Keeping them mounted preserves state but uses resources. Destroying them can
 - [Ant Design: Tabs](https://ant.design/components/tabs/) - items, active state, and panel behavior.
 - [Ant Design: Segmented](https://ant.design/components/segmented/) - single-choice modes and controlled selection.
 - [React: Sharing State Between Components](https://react.dev/learn/sharing-state-between-components) - placing selection state where related controls can use it.
+
+<hr>
+
+<p align="left"><a href="./024-show-actions-with-dropdowns.md">Previous: Show Actions with Dropdowns</a></p>
+<p align="right"><a href="./026-navigate-flows-with-steps-pagination-and-anchor.md">Next: Navigate Flows with Steps, Pagination, and Anchor</a></p>
+
+<hr clear="all">

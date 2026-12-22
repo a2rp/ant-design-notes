@@ -1,5 +1,13 @@
 # 045 - Explain Records with Descriptions and Timeline
 
+<hr>
+
+<p align="left"><a href="./044-display-hierarchical-data-with-tree.md">Previous: Display Hierarchical Data with Tree</a></p>
+<p align="right"><a href="./046-show-images-and-carousel-content.md">Next: Show Images and Carousel Content</a></p>
+
+<hr clear="all">
+
+
 `Descriptions` presents a set of read-only label and value pairs, commonly on a record detail page. `Timeline` shows events in chronological or reverse chronological order. Together they can explain both the current state of a record and how it reached that state.
 
 ## Learning goals
@@ -172,3 +180,10 @@ Use it for read-only review. Use Form fields for editing and validation.
 - [Ant Design Descriptions](https://ant.design/components/descriptions/)
 - [Ant Design Timeline](https://ant.design/components/timeline/)
 - [MDN: Intl.DateTimeFormat](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat)
+
+<hr>
+
+<p align="left"><a href="./044-display-hierarchical-data-with-tree.md">Previous: Display Hierarchical Data with Tree</a></p>
+<p align="right"><a href="./046-show-images-and-carousel-content.md">Next: Show Images and Carousel Content</a></p>
+
+<hr clear="all">

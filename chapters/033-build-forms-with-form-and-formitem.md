@@ -1,5 +1,13 @@
 # 033 - Build Forms with Form and Form.Item
 
+<hr>
+
+<p align="left"><a href="./032-use-slider-rate-colorpicker-and-upload.md">Previous: Use Slider, Rate, ColorPicker, and Upload</a></p>
+<p align="right"><a href="./034-lay-out-forms-and-validate-fields.md">Next: Lay Out Forms and Validate Fields</a></p>
+
+<hr clear="all">
+
+
 Ant Design `Form` keeps a set of field values together and coordinates validation and submission. `Form.Item` connects a named field to its child control, displays a label and help, and reports validation feedback. This chapter builds a small sign-in form and explains the pieces you will reuse in larger forms.
 
 ## Learning goals
@@ -283,3 +291,10 @@ Yes. Put helper text in `Form.Item`'s `extra` or `help`. If the layout needs a n
 - [Ant Design Input](https://ant.design/components/input/)
 - [Ant Design Checkbox](https://ant.design/components/checkbox/)
 - [Ant Design Switch](https://ant.design/components/switch/)
+
+<hr>
+
+<p align="left"><a href="./032-use-slider-rate-colorpicker-and-upload.md">Previous: Use Slider, Rate, ColorPicker, and Upload</a></p>
+<p align="right"><a href="./034-lay-out-forms-and-validate-fields.md">Next: Lay Out Forms and Validate Fields</a></p>
+
+<hr clear="all">

@@ -1,5 +1,13 @@
 # Chapter 029: Choose Values with Select, AutoComplete, and Mentions
 
+<hr>
+
+<p align="left"><a href="./028-collect-choices-with-checkbox-radio-and-switch.md">Previous: Collect Choices with Checkbox, Radio, and Switch</a></p>
+<p align="right"><a href="./030-collect-dates-and-times.md">Next: Collect Dates and Times</a></p>
+
+<hr clear="all">
+
+
 Select, AutoComplete, and Mentions all show suggestions, but they collect different kinds of values. Select chooses from a known set. AutoComplete is a text input with suggestions, so users can usually enter their own text. Mentions suggests people or tags when a trigger character such as `@` or `#` appears in a text field.
 
 ## Learning goals
@@ -194,3 +202,10 @@ Keep the field usable, show a clear error or retry message, and do not present s
 - [Ant Design: Select](https://ant.design/components/select/) - known choices, search, and multiple selection.
 - [Ant Design: AutoComplete](https://ant.design/components/auto-complete/) - free-form text and suggestions.
 - [Ant Design: Mentions](https://ant.design/components/mentions/) - triggered mention options and text value.
+
+<hr>
+
+<p align="left"><a href="./028-collect-choices-with-checkbox-radio-and-switch.md">Previous: Collect Choices with Checkbox, Radio, and Switch</a></p>
+<p align="right"><a href="./030-collect-dates-and-times.md">Next: Collect Dates and Times</a></p>
+
+<hr clear="all">

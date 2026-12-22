@@ -1,5 +1,13 @@
 # Chapter 014: Create Light, Dark, and Compact Themes
 
+<hr>
+
+<p align="left"><a href="./013-work-with-design-tokens-and-theme-algorithms.md">Previous: Work with Design Tokens and Theme Algorithms</a></p>
+<p align="right"><a href="./015-customize-global-and-component-tokens.md">Next: Customize Global and Component Tokens</a></p>
+
+<hr clear="all">
+
+
 Ant Design provides built-in theme algorithms for a standard light appearance, a dark appearance, and compact spacing. A theme can be changed by updating the `theme` prop passed to `ConfigProvider`. This chapter builds a small theme switcher and explains how to keep the selected mode clear and predictable.
 
 ## Learning goals
@@ -253,3 +261,10 @@ Those colors are likely hard-coded in your CSS. Use tokens through `theme.useTok
 - [Ant Design: ConfigProvider](https://ant.design/components/config-provider/) - the theme provider API.
 - [React: `useMemo`](https://react.dev/reference/react/useMemo) - memoizing a derived theme configuration when useful.
 - [React: Sharing State Between Components](https://react.dev/learn/sharing-state-between-components) - lifting the selected mode so a control and provider use the same state.
+
+<hr>
+
+<p align="left"><a href="./013-work-with-design-tokens-and-theme-algorithms.md">Previous: Work with Design Tokens and Theme Algorithms</a></p>
+<p align="right"><a href="./015-customize-global-and-component-tokens.md">Next: Customize Global and Component Tokens</a></p>
+
+<hr clear="all">

@@ -1,5 +1,13 @@
 # 068 - Capstone: Build a Responsive Admin Dashboard
 
+<hr>
+
+<p align="left"><a href="./067-upgrade-and-migrate-ant-design.md">Previous: Upgrade and Migrate Ant Design</a></p>
+<p align="right"><a href="./069-capstone-build-a-form-driven-workflow.md">Next: Capstone: Build a Form-Driven Workflow</a></p>
+
+<hr clear="all">
+
+
 This capstone combines the foundations, navigation, forms, data display, themes, responsive layout, and testing patterns from earlier chapters. Build a fictional operations dashboard with sample data. Label the data as illustrative and do not imply that the interface connects to a real business account.
 
 ## Learning goals
@@ -126,3 +134,10 @@ Test desktop, tablet, and narrow phone widths. Check navigation drawer open/clos
 - [Ant Design Grid](https://ant.design/components/grid)
 - [Ant Design Form](https://ant.design/components/form)
 - [React Router: Routing](https://reactrouter.com/start/declarative/routing)
+
+<hr>
+
+<p align="left"><a href="./067-upgrade-and-migrate-ant-design.md">Previous: Upgrade and Migrate Ant Design</a></p>
+<p align="right"><a href="./069-capstone-build-a-form-driven-workflow.md">Next: Capstone: Build a Form-Driven Workflow</a></p>
+
+<hr clear="all">

@@ -1,5 +1,13 @@
 # 043 - Make Data Tables Responsive
 
+<hr>
+
+<p align="left"><a href="./042-select-and-edit-table-rows.md">Previous: Select and Edit Table Rows</a></p>
+<p align="right"><a href="./044-display-hierarchical-data-with-tree.md">Next: Display Hierarchical Data with Tree</a></p>
+
+<hr clear="all">
+
+
 A table can have many useful columns on a desktop and become unusable on a phone. Responsive design means preserving the task and information, not merely shrinking every column. Decide which fields are essential, which can move into a detail view, and when contained horizontal scrolling is appropriate.
 
 ## Learning goals
@@ -160,3 +168,10 @@ Check whether cells wrap, truncate, or expand as intended, whether actions remai
 - [Ant Design Grid](https://ant.design/components/grid/)
 - [Ant Design Descriptions](https://ant.design/components/descriptions/)
 - [W3C WAI: Tables tutorial](https://www.w3.org/WAI/tutorials/tables/)
+
+<hr>
+
+<p align="left"><a href="./042-select-and-edit-table-rows.md">Previous: Select and Edit Table Rows</a></p>
+<p align="right"><a href="./044-display-hierarchical-data-with-tree.md">Next: Display Hierarchical Data with Tree</a></p>
+
+<hr clear="all">

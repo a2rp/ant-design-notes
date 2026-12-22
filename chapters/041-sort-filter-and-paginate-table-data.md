@@ -1,5 +1,13 @@
 # 041 - Sort, Filter, and Paginate Table Data
 
+<hr>
+
+<p align="left"><a href="./040-build-tables-with-table.md">Previous: Build Tables with Table</a></p>
+<p align="right"><a href="./042-select-and-edit-table-rows.md">Next: Select and Edit Table Rows</a></p>
+
+<hr clear="all">
+
+
 Tables become useful when people can narrow and order records. Ant Design Table supports local sorting and filtering through column definitions and reports changes through `onChange`. For remote data, keep query state in React and ask the service for the requested page and filters.
 
 ## Learning goals
@@ -185,3 +193,10 @@ No. Empty means a successful query had zero results. A failure means the request
 - [Ant Design Table](https://ant.design/components/table/)
 - [Ant Design Pagination](https://ant.design/components/pagination/)
 - [React: Choosing the state structure](https://react.dev/learn/choosing-the-state-structure)
+
+<hr>
+
+<p align="left"><a href="./040-build-tables-with-table.md">Previous: Build Tables with Table</a></p>
+<p align="right"><a href="./042-select-and-edit-table-rows.md">Next: Select and Edit Table Rows</a></p>
+
+<hr clear="all">

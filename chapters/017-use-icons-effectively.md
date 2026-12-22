@@ -1,5 +1,13 @@
 # Chapter 017: Use Icons Effectively
 
+<hr>
+
+<p align="left"><a href="./016-display-text-with-typography.md">Previous: Display Text with Typography</a></p>
+<p align="right"><a href="./018-build-actions-with-button-and-floatbutton.md">Next: Build Actions with Button and FloatButton</a></p>
+
+<hr clear="all">
+
+
 Icons help people recognize actions and concepts quickly, but an icon should not make an interface harder to understand. Ant Design Icons provides React components for icons that work with Ant Design's visual system. This chapter covers installation, imports, sizing, color, accessible labels, and choosing an icon that fits its purpose.
 
 ## Learning goals
@@ -164,3 +172,10 @@ Yes. A class is useful for repeated visual styling. For state-sensitive colors, 
 - [Ant Design Icons](https://ant.design/components/icon/) - icon component behavior and usage.
 - [Ant Design Icons package](https://github.com/ant-design/ant-design-icons) - package exports and project information.
 - [W3C WAI: Button Tutorial](https://www.w3.org/WAI/tutorials/forms/buttons/) - accessible button names and behavior.
+
+<hr>
+
+<p align="left"><a href="./016-display-text-with-typography.md">Previous: Display Text with Typography</a></p>
+<p align="right"><a href="./018-build-actions-with-button-and-floatbutton.md">Next: Build Actions with Button and FloatButton</a></p>
+
+<hr clear="all">

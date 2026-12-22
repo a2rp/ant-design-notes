@@ -1,5 +1,13 @@
 # 064 - Improve Performance and Bundle Size
 
+<hr>
+
+<p align="left"><a href="./063-test-components-and-user-flows.md">Previous: Test Components and User Flows</a></p>
+<p align="right"><a href="./065-debug-common-ant-design-issues.md">Next: Debug Common Ant Design Issues</a></p>
+
+<hr clear="all">
+
+
 Performance work should begin with evidence. A slow page may be caused by a large JavaScript bundle, an expensive render, too many DOM nodes, a slow request, or a layout problem. Applying memoization everywhere can make code harder to understand without fixing the cause.
 
 ## Learning goals
@@ -84,3 +92,10 @@ Bundle analysis can reveal a package that is unexpectedly large. Replace it only
 - [Ant Design Table](https://ant.design/components/table)
 - [Vite: Build Performance](https://vite.dev/guide/performance)
 - [Chrome DevTools: Performance](https://developer.chrome.com/docs/devtools/performance/overview)
+
+<hr>
+
+<p align="left"><a href="./063-test-components-and-user-flows.md">Previous: Test Components and User Flows</a></p>
+<p align="right"><a href="./065-debug-common-ant-design-issues.md">Next: Debug Common Ant Design Issues</a></p>
+
+<hr clear="all">

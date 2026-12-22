@@ -1,5 +1,13 @@
 # 071 - Glossary, Troubleshooting, and Next Steps
 
+<hr>
+
+<p align="left"><a href="./070-practice-exercises-and-solutions.md">Previous: Practice Exercises and Solutions</a></p>
+<p align="right"><a href="../README.md">All chapters</a></p>
+
+<hr clear="all">
+
+
 This final chapter gathers essential terms, answers recurring questions, and gives a practical plan for continuing beyond the notes. Use the glossary as a quick reference, then return to the relevant chapter for examples.
 
 ## Learning goals
@@ -127,3 +135,10 @@ The 71 chapters now form a path from foundations through components, routing, fo
 - [React Documentation](https://react.dev/learn)
 - [Next.js App Router Documentation](https://nextjs.org/docs/app)
 - [W3C Web Accessibility Initiative](https://www.w3.org/WAI/)
+
+<hr>
+
+<p align="left"><a href="./070-practice-exercises-and-solutions.md">Previous: Practice Exercises and Solutions</a></p>
+<p align="right"><a href="../README.md">All chapters</a></p>
+
+<hr clear="all">

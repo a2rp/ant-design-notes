@@ -1,5 +1,13 @@
 # 049 - Show Dialogs with Modal and Drawer
 
+<hr>
+
+<p align="left"><a href="./048-add-context-with-tooltip-popover-and-popconfirm.md">Previous: Add Context with Tooltip, Popover, and Popconfirm</a></p>
+<p align="right"><a href="./050-give-feedback-with-alert-message-and-notification.md">Next: Give Feedback with Alert, Message, and Notification</a></p>
+
+<hr clear="all">
+
+
 Modal and Drawer present a focused task above the current page. A Modal interrupts the page to ask for a decision or a compact task. A Drawer slides in from an edge and keeps more of the current page in view. Use either only when the task benefits from remaining in context.
 
 ## Learning goals
@@ -186,3 +194,10 @@ Yes. Use a route for long workflows, deep-linkable content, or tasks that should
 - [Ant Design Drawer](https://ant.design/components/drawer/)
 - [Ant Design Form](https://ant.design/components/form/)
 - [W3C WAI-ARIA Authoring Practices: Dialog](https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/)
+
+<hr>
+
+<p align="left"><a href="./048-add-context-with-tooltip-popover-and-popconfirm.md">Previous: Add Context with Tooltip, Popover, and Popconfirm</a></p>
+<p align="right"><a href="./050-give-feedback-with-alert-message-and-notification.md">Next: Give Feedback with Alert, Message, and Notification</a></p>
+
+<hr clear="all">
