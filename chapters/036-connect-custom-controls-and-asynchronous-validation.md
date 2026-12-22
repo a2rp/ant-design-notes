@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Build Dynamic Forms and Dependent Fields](./035-build-dynamic-forms-and-dependent-fields.md) | [Next: Present Content with Card, Avatar, Badge, and Tag](./037-present-content-with-card-avatar-badge-and-tag.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./035-build-dynamic-forms-and-dependent-fields.md">Previous: Build Dynamic Forms and Dependent Fields</a></td>
+      <td align="right"><a href="./037-present-content-with-card-avatar-badge-and-tag.md">Next: Present Content with Card, Avatar, Badge, and Tag</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -282,8 +287,13 @@ No. Use it only when asynchronous work can update state outside the form's valid
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Build Dynamic Forms and Dependent Fields](./035-build-dynamic-forms-and-dependent-fields.md) | [Next: Present Content with Card, Avatar, Badge, and Tag](./037-present-content-with-card-avatar-badge-and-tag.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./035-build-dynamic-forms-and-dependent-fields.md">Previous: Build Dynamic Forms and Dependent Fields</a></td>
+      <td align="right"><a href="./037-present-content-with-card-avatar-badge-and-tag.md">Next: Present Content with Card, Avatar, Badge, and Tag</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

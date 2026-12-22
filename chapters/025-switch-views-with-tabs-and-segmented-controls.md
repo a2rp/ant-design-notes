@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Show Actions with Dropdowns](./024-show-actions-with-dropdowns.md) | [Next: Navigate Flows with Steps, Pagination, and Anchor](./026-navigate-flows-with-steps-pagination-and-anchor.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./024-show-actions-with-dropdowns.md">Previous: Show Actions with Dropdowns</a></td>
+      <td align="right"><a href="./026-navigate-flows-with-steps-pagination-and-anchor.md">Next: Navigate Flows with Steps, Pagination, and Anchor</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -184,8 +189,13 @@ No. Keeping them mounted preserves state but uses resources. Destroying them can
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Show Actions with Dropdowns](./024-show-actions-with-dropdowns.md) | [Next: Navigate Flows with Steps, Pagination, and Anchor](./026-navigate-flows-with-steps-pagination-and-anchor.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./024-show-actions-with-dropdowns.md">Previous: Show Actions with Dropdowns</a></td>
+      <td align="right"><a href="./026-navigate-flows-with-steps-pagination-and-anchor.md">Next: Navigate Flows with Steps, Pagination, and Anchor</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

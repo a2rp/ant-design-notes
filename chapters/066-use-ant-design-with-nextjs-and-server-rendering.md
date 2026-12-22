@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Debug Common Ant Design Issues](./065-debug-common-ant-design-issues.md) | [Next: Upgrade and Migrate Ant Design](./067-upgrade-and-migrate-ant-design.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./065-debug-common-ant-design-issues.md">Previous: Debug Common Ant Design Issues</a></td>
+      <td align="right"><a href="./067-upgrade-and-migrate-ant-design.md">Next: Upgrade and Migrate Ant Design</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -165,8 +170,13 @@ Run the production build and inspect server-rendered routes. Test a direct URL a
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Debug Common Ant Design Issues](./065-debug-common-ant-design-issues.md) | [Next: Upgrade and Migrate Ant Design](./067-upgrade-and-migrate-ant-design.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./065-debug-common-ant-design-issues.md">Previous: Debug Common Ant Design Issues</a></td>
+      <td align="right"><a href="./067-upgrade-and-migrate-ant-design.md">Next: Upgrade and Migrate Ant Design</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

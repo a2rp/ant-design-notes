@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Localize Content and Handle Direction and Dates](./058-localize-content-and-handle-direction-and-dates.md) | [Next: Compose Reusable Components and Patterns](./060-compose-reusable-components-and-patterns.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./058-localize-content-and-handle-direction-and-dates.md">Previous: Localize Content and Handle Direction and Dates</a></td>
+      <td align="right"><a href="./060-compose-reusable-components-and-patterns.md">Next: Compose Reusable Components and Patterns</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -137,8 +142,13 @@ When a token does not produce the desired result, inspect the component's token 
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Localize Content and Handle Direction and Dates](./058-localize-content-and-handle-direction-and-dates.md) | [Next: Compose Reusable Components and Patterns](./060-compose-reusable-components-and-patterns.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./058-localize-content-and-handle-direction-and-dates.md">Previous: Localize Content and Handle Direction and Dates</a></td>
+      <td align="right"><a href="./060-compose-reusable-components-and-patterns.md">Next: Compose Reusable Components and Patterns</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

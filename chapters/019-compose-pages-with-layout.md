@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Build Actions with Button and FloatButton](./018-build-actions-with-button-and-floatbutton.md) | [Next: Build Responsive Grids and Breakpoints](./020-build-responsive-grids-and-breakpoints.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./018-build-actions-with-button-and-floatbutton.md">Previous: Build Actions with Button and FloatButton</a></td>
+      <td align="right"><a href="./020-build-responsive-grids-and-breakpoints.md">Next: Build Responsive Grids and Breakpoints</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -182,8 +187,13 @@ Yes. Layout supports nested structures and more than one `Sider`. Use multiple s
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Build Actions with Button and FloatButton](./018-build-actions-with-button-and-floatbutton.md) | [Next: Build Responsive Grids and Breakpoints](./020-build-responsive-grids-and-breakpoints.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./018-build-actions-with-button-and-floatbutton.md">Previous: Build Actions with Button and FloatButton</a></td>
+      <td align="right"><a href="./020-build-responsive-grids-and-breakpoints.md">Next: Build Responsive Grids and Breakpoints</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

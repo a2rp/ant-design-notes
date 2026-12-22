@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Guide Users with Tour](./053-guide-users-with-tour.md) | [Next: Build a Dashboard with Ant Design](./055-build-a-dashboard-with-ant-design.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./053-guide-users-with-tour.md">Previous: Guide Users with Tour</a></td>
+      <td align="right"><a href="./055-build-a-dashboard-with-ant-design.md">Next: Build a Dashboard with Ant Design</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -160,8 +165,13 @@ Only if that behavior is expected and clearly communicated. Keep important detai
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Guide Users with Tour](./053-guide-users-with-tour.md) | [Next: Build a Dashboard with Ant Design](./055-build-a-dashboard-with-ant-design.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./053-guide-users-with-tour.md">Previous: Guide Users with Tour</a></td>
+      <td align="right"><a href="./055-build-a-dashboard-with-ant-design.md">Next: Build a Dashboard with Ant Design</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

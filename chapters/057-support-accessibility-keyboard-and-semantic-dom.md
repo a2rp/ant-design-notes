@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Create Responsive Mobile Interactions](./056-create-responsive-mobile-interactions.md) | [Next: Localize Content and Handle Direction and Dates](./058-localize-content-and-handle-direction-and-dates.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./056-create-responsive-mobile-interactions.md">Previous: Create Responsive Mobile Interactions</a></td>
+      <td align="right"><a href="./058-localize-content-and-handle-direction-and-dates.md">Next: Localize Content and Handle Direction and Dates</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -146,8 +151,13 @@ When customizing an Ant Design component, inspect its documented props and seman
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Create Responsive Mobile Interactions](./056-create-responsive-mobile-interactions.md) | [Next: Localize Content and Handle Direction and Dates](./058-localize-content-and-handle-direction-and-dates.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./056-create-responsive-mobile-interactions.md">Previous: Create Responsive Mobile Interactions</a></td>
+      <td align="right"><a href="./058-localize-content-and-handle-direction-and-dates.md">Next: Localize Content and Handle Direction and Dates</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

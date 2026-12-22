@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Collect Dates and Times](./030-collect-dates-and-times.md) | [Next: Use Slider, Rate, ColorPicker, and Upload](./032-use-slider-rate-colorpicker-and-upload.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./030-collect-dates-and-times.md">Previous: Collect Dates and Times</a></td>
+      <td align="right"><a href="./032-use-slider-rate-colorpicker-and-upload.md">Next: Use Slider, Rate, ColorPicker, and Upload</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -220,8 +225,13 @@ That depends on the data model. Decide whether selecting a parent includes desce
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Collect Dates and Times](./030-collect-dates-and-times.md) | [Next: Use Slider, Rate, ColorPicker, and Upload](./032-use-slider-rate-colorpicker-and-upload.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./030-collect-dates-and-times.md">Previous: Collect Dates and Times</a></td>
+      <td align="right"><a href="./032-use-slider-rate-colorpicker-and-upload.md">Next: Use Slider, Rate, ColorPicker, and Upload</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

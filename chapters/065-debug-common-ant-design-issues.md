@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Improve Performance and Bundle Size](./064-improve-performance-and-bundle-size.md) | [Next: Use Ant Design with Next.js and Server Rendering](./066-use-ant-design-with-nextjs-and-server-rendering.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./064-improve-performance-and-bundle-size.md">Previous: Improve Performance and Bundle Size</a></td>
+      <td align="right"><a href="./066-use-ant-design-with-nextjs-and-server-rendering.md">Next: Use Ant Design with Next.js and Server Rendering</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -93,8 +98,13 @@ For production-only issues, compare production build settings, browser console o
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Improve Performance and Bundle Size](./064-improve-performance-and-bundle-size.md) | [Next: Use Ant Design with Next.js and Server Rendering](./066-use-ant-design-with-nextjs-and-server-rendering.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./064-improve-performance-and-bundle-size.md">Previous: Improve Performance and Bundle Size</a></td>
+      <td align="right"><a href="./066-use-ant-design-with-nextjs-and-server-rendering.md">Next: Use Ant Design with Next.js and Server Rendering</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

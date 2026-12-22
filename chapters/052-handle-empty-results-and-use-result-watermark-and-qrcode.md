@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Show Progress, Loading, and Skeleton States](./051-show-progress-loading-and-skeleton-states.md) | [Next: Guide Users with Tour](./053-guide-users-with-tour.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./051-show-progress-loading-and-skeleton-states.md">Previous: Show Progress, Loading, and Skeleton States</a></td>
+      <td align="right"><a href="./053-guide-users-with-tour.md">Next: Guide Users with Tour</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -170,8 +175,13 @@ Provide the destination or invitation URL as readable text with a Copy action, a
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Show Progress, Loading, and Skeleton States](./051-show-progress-loading-and-skeleton-states.md) | [Next: Guide Users with Tour](./053-guide-users-with-tour.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./051-show-progress-loading-and-skeleton-states.md">Previous: Show Progress, Loading, and Skeleton States</a></td>
+      <td align="right"><a href="./053-guide-users-with-tour.md">Next: Guide Users with Tour</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

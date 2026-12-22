@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Customize Brand Styles Safely](./059-customize-brand-styles-safely.md) | [Next: Use Ant Design with React Router](./061-use-ant-design-with-react-router.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./059-customize-brand-styles-safely.md">Previous: Customize Brand Styles Safely</a></td>
+      <td align="right"><a href="./061-use-ant-design-with-react-router.md">Next: Use Ant Design with React Router</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -109,8 +114,13 @@ Document non-obvious prop behavior and supported values. If a component depends 
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Customize Brand Styles Safely](./059-customize-brand-styles-safely.md) | [Next: Use Ant Design with React Router](./061-use-ant-design-with-react-router.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./059-customize-brand-styles-safely.md">Previous: Customize Brand Styles Safely</a></td>
+      <td align="right"><a href="./061-use-ant-design-with-react-router.md">Next: Use Ant Design with React Router</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

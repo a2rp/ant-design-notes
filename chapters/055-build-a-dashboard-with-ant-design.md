@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Design Feedback and Confirmation Patterns](./054-design-feedback-and-confirmation-patterns.md) | [Next: Create Responsive Mobile Interactions](./056-create-responsive-mobile-interactions.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./054-design-feedback-and-confirmation-patterns.md">Previous: Design Feedback and Confirmation Patterns</a></td>
+      <td align="right"><a href="./056-create-responsive-mobile-interactions.md">Next: Create Responsive Mobile Interactions</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -197,8 +202,13 @@ They can be plausible for a visual demo, but the interface must label them as sa
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Design Feedback and Confirmation Patterns](./054-design-feedback-and-confirmation-patterns.md) | [Next: Create Responsive Mobile Interactions](./056-create-responsive-mobile-interactions.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./054-design-feedback-and-confirmation-patterns.md">Previous: Design Feedback and Confirmation Patterns</a></td>
+      <td align="right"><a href="./056-create-responsive-mobile-interactions.md">Next: Create Responsive Mobile Interactions</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

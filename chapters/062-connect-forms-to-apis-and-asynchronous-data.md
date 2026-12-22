@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Use Ant Design with React Router](./061-use-ant-design-with-react-router.md) | [Next: Test Components and User Flows](./063-test-components-and-user-flows.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./061-use-ant-design-with-react-router.md">Previous: Use Ant Design with React Router</a></td>
+      <td align="right"><a href="./063-test-components-and-user-flows.md">Next: Test Components and User Flows</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -178,8 +183,13 @@ Use a loading label or `aria-busy` on the relevant region when appropriate. Keep
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Use Ant Design with React Router](./061-use-ant-design-with-react-router.md) | [Next: Test Components and User Flows](./063-test-components-and-user-flows.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./061-use-ant-design-with-react-router.md">Previous: Use Ant Design with React Router</a></td>
+      <td align="right"><a href="./063-test-components-and-user-flows.md">Next: Test Components and User Flows</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

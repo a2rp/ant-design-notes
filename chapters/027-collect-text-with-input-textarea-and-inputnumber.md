@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Navigate Flows with Steps, Pagination, and Anchor](./026-navigate-flows-with-steps-pagination-and-anchor.md) | [Next: Collect Choices with Checkbox, Radio, and Switch](./028-collect-choices-with-checkbox-radio-and-switch.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./026-navigate-flows-with-steps-pagination-and-anchor.md">Previous: Navigate Flows with Steps, Pagination, and Anchor</a></td>
+      <td align="right"><a href="./028-collect-choices-with-checkbox-radio-and-switch.md">Next: Collect Choices with Checkbox, Radio, and Switch</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -217,8 +222,13 @@ No. Show a counter when a meaningful limit exists or users need to plan content 
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Navigate Flows with Steps, Pagination, and Anchor](./026-navigate-flows-with-steps-pagination-and-anchor.md) | [Next: Collect Choices with Checkbox, Radio, and Switch](./028-collect-choices-with-checkbox-radio-and-switch.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./026-navigate-flows-with-steps-pagination-and-anchor.md">Previous: Navigate Flows with Steps, Pagination, and Anchor</a></td>
+      <td align="right"><a href="./028-collect-choices-with-checkbox-radio-and-switch.md">Next: Collect Choices with Checkbox, Radio, and Switch</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

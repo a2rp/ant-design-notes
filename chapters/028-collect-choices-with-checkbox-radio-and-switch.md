@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Collect Text with Input, TextArea, and InputNumber](./027-collect-text-with-input-textarea-and-inputnumber.md) | [Next: Choose Values with Select, AutoComplete, and Mentions](./029-choose-values-with-select-autocomplete-and-mentions.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./027-collect-text-with-input-textarea-and-inputnumber.md">Previous: Collect Text with Input, TextArea, and InputNumber</a></td>
+      <td align="right"><a href="./029-choose-values-with-select-autocomplete-and-mentions.md">Next: Choose Values with Select, AutoComplete, and Mentions</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -213,8 +218,13 @@ No. It represents a partial selection of child options. Store the selected child
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Collect Text with Input, TextArea, and InputNumber](./027-collect-text-with-input-textarea-and-inputnumber.md) | [Next: Choose Values with Select, AutoComplete, and Mentions](./029-choose-values-with-select-autocomplete-and-mentions.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./027-collect-text-with-input-textarea-and-inputnumber.md">Previous: Collect Text with Input, TextArea, and InputNumber</a></td>
+      <td align="right"><a href="./029-choose-values-with-select-autocomplete-and-mentions.md">Next: Choose Values with Select, AutoComplete, and Mentions</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

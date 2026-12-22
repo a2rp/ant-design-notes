@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Understand CSS-in-JS and Semantic DOM](./012-understand-css-in-js-and-semantic-dom.md) | [Next: Create Light, Dark, and Compact Themes](./014-create-light-dark-and-compact-themes.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./012-understand-css-in-js-and-semantic-dom.md">Previous: Understand CSS-in-JS and Semantic DOM</a></td>
+      <td align="right"><a href="./014-create-light-dark-and-compact-themes.md">Next: Create Light, Dark, and Compact Themes</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -331,8 +336,13 @@ Yes. The `algorithm` setting accepts an array. For example, `algorithm: [theme.d
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Understand CSS-in-JS and Semantic DOM](./012-understand-css-in-js-and-semantic-dom.md) | [Next: Create Light, Dark, and Compact Themes](./014-create-light-dark-and-compact-themes.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./012-understand-css-in-js-and-semantic-dom.md">Previous: Understand CSS-in-JS and Semantic DOM</a></td>
+      <td align="right"><a href="./014-create-light-dark-and-compact-themes.md">Next: Create Light, Dark, and Compact Themes</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

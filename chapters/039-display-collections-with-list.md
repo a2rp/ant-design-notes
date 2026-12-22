@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Summarize Data with Statistic](./038-summarize-data-with-statistic.md) | [Next: Build Tables with Table](./040-build-tables-with-table.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./038-summarize-data-with-statistic.md">Previous: Summarize Data with Statistic</a></td>
+      <td align="right"><a href="./040-build-tables-with-table.md">Next: Build Tables with Table</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -193,8 +198,13 @@ State that there are no results and, where useful, explain how to get results, s
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Summarize Data with Statistic](./038-summarize-data-with-statistic.md) | [Next: Build Tables with Table](./040-build-tables-with-table.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./038-summarize-data-with-statistic.md">Previous: Summarize Data with Statistic</a></td>
+      <td align="right"><a href="./040-build-tables-with-table.md">Next: Build Tables with Table</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

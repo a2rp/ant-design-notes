@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Use Slider, Rate, ColorPicker, and Upload](./032-use-slider-rate-colorpicker-and-upload.md) | [Next: Lay Out Forms and Validate Fields](./034-lay-out-forms-and-validate-fields.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./032-use-slider-rate-colorpicker-and-upload.md">Previous: Use Slider, Rate, ColorPicker, and Upload</a></td>
+      <td align="right"><a href="./034-lay-out-forms-and-validate-fields.md">Next: Lay Out Forms and Validate Fields</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -296,8 +301,13 @@ Yes. Put helper text in `Form.Item`'s `extra` or `help`. If the layout needs a n
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Use Slider, Rate, ColorPicker, and Upload](./032-use-slider-rate-colorpicker-and-upload.md) | [Next: Lay Out Forms and Validate Fields](./034-lay-out-forms-and-validate-fields.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./032-use-slider-rate-colorpicker-and-upload.md">Previous: Use Slider, Rate, ColorPicker, and Upload</a></td>
+      <td align="right"><a href="./034-lay-out-forms-and-validate-fields.md">Next: Lay Out Forms and Validate Fields</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

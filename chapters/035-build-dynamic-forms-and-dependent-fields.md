@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Lay Out Forms and Validate Fields](./034-lay-out-forms-and-validate-fields.md) | [Next: Connect Custom Controls and Asynchronous Validation](./036-connect-custom-controls-and-asynchronous-validation.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./034-lay-out-forms-and-validate-fields.md">Previous: Lay Out Forms and Validate Fields</a></td>
+      <td align="right"><a href="./036-connect-custom-controls-and-asynchronous-validation.md">Next: Connect Custom Controls and Asynchronous Validation</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -295,8 +300,13 @@ Yes. Use the `move` operation supplied by Form.List and provide a keyboard-acces
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Lay Out Forms and Validate Fields](./034-lay-out-forms-and-validate-fields.md) | [Next: Connect Custom Controls and Asynchronous Validation](./036-connect-custom-controls-and-asynchronous-validation.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./034-lay-out-forms-and-validate-fields.md">Previous: Lay Out Forms and Validate Fields</a></td>
+      <td align="right"><a href="./036-connect-custom-controls-and-asynchronous-validation.md">Next: Connect Custom Controls and Asynchronous Validation</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

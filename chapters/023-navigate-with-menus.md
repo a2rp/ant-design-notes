@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Guide Users with Breadcrumbs](./022-guide-users-with-breadcrumbs.md) | [Next: Show Actions with Dropdowns](./024-show-actions-with-dropdowns.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./022-guide-users-with-breadcrumbs.md">Previous: Guide Users with Breadcrumbs</a></td>
+      <td align="right"><a href="./024-show-actions-with-dropdowns.md">Next: Show Actions with Dropdowns</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -194,8 +199,13 @@ No. Use Menu for structured navigation. For a few footer links or inline links, 
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Guide Users with Breadcrumbs](./022-guide-users-with-breadcrumbs.md) | [Next: Show Actions with Dropdowns](./024-show-actions-with-dropdowns.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./022-guide-users-with-breadcrumbs.md">Previous: Guide Users with Breadcrumbs</a></td>
+      <td align="right"><a href="./024-show-actions-with-dropdowns.md">Next: Show Actions with Dropdowns</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

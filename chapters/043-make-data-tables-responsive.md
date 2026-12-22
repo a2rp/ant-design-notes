@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Select and Edit Table Rows](./042-select-and-edit-table-rows.md) | [Next: Display Hierarchical Data with Tree](./044-display-hierarchical-data-with-tree.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./042-select-and-edit-table-rows.md">Previous: Select and Edit Table Rows</a></td>
+      <td align="right"><a href="./044-display-hierarchical-data-with-tree.md">Next: Display Hierarchical Data with Tree</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -173,8 +178,13 @@ Check whether cells wrap, truncate, or expand as intended, whether actions remai
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Select and Edit Table Rows](./042-select-and-edit-table-rows.md) | [Next: Display Hierarchical Data with Tree](./044-display-hierarchical-data-with-tree.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./042-select-and-edit-table-rows.md">Previous: Select and Edit Table Rows</a></td>
+      <td align="right"><a href="./044-display-hierarchical-data-with-tree.md">Next: Display Hierarchical Data with Tree</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

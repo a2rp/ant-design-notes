@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Make Data Tables Responsive](./043-make-data-tables-responsive.md) | [Next: Explain Records with Descriptions and Timeline](./045-explain-records-with-descriptions-and-timeline.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./043-make-data-tables-responsive.md">Previous: Make Data Tables Responsive</a></td>
+      <td align="right"><a href="./045-explain-records-with-descriptions-and-timeline.md">Next: Explain Records with Descriptions and Timeline</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -172,8 +177,13 @@ Keep the parent branch available for retry, show a clear error or retry affordan
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Make Data Tables Responsive](./043-make-data-tables-responsive.md) | [Next: Explain Records with Descriptions and Timeline](./045-explain-records-with-descriptions-and-timeline.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./043-make-data-tables-responsive.md">Previous: Make Data Tables Responsive</a></td>
+      <td align="right"><a href="./045-explain-records-with-descriptions-and-timeline.md">Next: Explain Records with Descriptions and Timeline</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Arrange Content with Flex, Space, and Divider](./021-arrange-content-with-flex-space-and-divider.md) | [Next: Navigate with Menus](./023-navigate-with-menus.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./021-arrange-content-with-flex-space-and-divider.md">Previous: Arrange Content with Flex, Space, and Divider</a></td>
+      <td align="right"><a href="./023-navigate-with-menus.md">Next: Navigate with Menus</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -154,8 +159,13 @@ It can accept route-like `items`, and `itemRender` can adapt the rendered item. 
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Arrange Content with Flex, Space, and Divider](./021-arrange-content-with-flex-space-and-divider.md) | [Next: Navigate with Menus](./023-navigate-with-menus.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./021-arrange-content-with-flex-space-and-divider.md">Previous: Arrange Content with Flex, Space, and Divider</a></td>
+      <td align="right"><a href="./023-navigate-with-menus.md">Next: Navigate with Menus</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

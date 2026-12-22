@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Test Components and User Flows](./063-test-components-and-user-flows.md) | [Next: Debug Common Ant Design Issues](./065-debug-common-ant-design-issues.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./063-test-components-and-user-flows.md">Previous: Test Components and User Flows</a></td>
+      <td align="right"><a href="./065-debug-common-ant-design-issues.md">Next: Debug Common Ant Design Issues</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -97,8 +102,13 @@ Bundle analysis can reveal a package that is unexpectedly large. Replace it only
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Test Components and User Flows](./063-test-components-and-user-flows.md) | [Next: Debug Common Ant Design Issues](./065-debug-common-ant-design-issues.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./063-test-components-and-user-flows.md">Previous: Test Components and User Flows</a></td>
+      <td align="right"><a href="./065-debug-common-ant-design-issues.md">Next: Debug Common Ant Design Issues</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

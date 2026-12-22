@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Create Light, Dark, and Compact Themes](./014-create-light-dark-and-compact-themes.md) | [Next: Display Text with Typography](./016-display-text-with-typography.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./014-create-light-dark-and-compact-themes.md">Previous: Create Light, Dark, and Compact Themes</a></td>
+      <td align="right"><a href="./016-display-text-with-typography.md">Next: Display Text with Typography</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -264,8 +269,13 @@ Use the documented token or component API first. Internal markup and generated c
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Create Light, Dark, and Compact Themes](./014-create-light-dark-and-compact-themes.md) | [Next: Display Text with Typography](./016-display-text-with-typography.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./014-create-light-dark-and-compact-themes.md">Previous: Create Light, Dark, and Compact Themes</a></td>
+      <td align="right"><a href="./016-display-text-with-typography.md">Next: Display Text with Typography</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Compose Pages with Layout](./019-compose-pages-with-layout.md) | [Next: Arrange Content with Flex, Space, and Divider](./021-arrange-content-with-flex-space-and-divider.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./019-compose-pages-with-layout.md">Previous: Compose Pages with Layout</a></td>
+      <td align="right"><a href="./021-arrange-content-with-flex-space-and-divider.md">Next: Arrange Content with Flex, Space, and Divider</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -192,8 +197,13 @@ Ant Design supports breakpoint customization through theme configuration. Check 
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Compose Pages with Layout](./019-compose-pages-with-layout.md) | [Next: Arrange Content with Flex, Space, and Divider](./021-arrange-content-with-flex-space-and-divider.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./019-compose-pages-with-layout.md">Previous: Compose Pages with Layout</a></td>
+      <td align="right"><a href="./021-arrange-content-with-flex-space-and-divider.md">Next: Arrange Content with Flex, Space, and Divider</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

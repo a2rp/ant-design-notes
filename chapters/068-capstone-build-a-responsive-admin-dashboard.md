@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Upgrade and Migrate Ant Design](./067-upgrade-and-migrate-ant-design.md) | [Next: Capstone: Build a Form-Driven Workflow](./069-capstone-build-a-form-driven-workflow.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./067-upgrade-and-migrate-ant-design.md">Previous: Upgrade and Migrate Ant Design</a></td>
+      <td align="right"><a href="./069-capstone-build-a-form-driven-workflow.md">Next: Capstone: Build a Form-Driven Workflow</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -139,8 +144,13 @@ Test desktop, tablet, and narrow phone widths. Check navigation drawer open/clos
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Upgrade and Migrate Ant Design](./067-upgrade-and-migrate-ant-design.md) | [Next: Capstone: Build a Form-Driven Workflow](./069-capstone-build-a-form-driven-workflow.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./067-upgrade-and-migrate-ant-design.md">Previous: Upgrade and Migrate Ant Design</a></td>
+      <td align="right"><a href="./069-capstone-build-a-form-driven-workflow.md">Next: Capstone: Build a Form-Driven Workflow</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

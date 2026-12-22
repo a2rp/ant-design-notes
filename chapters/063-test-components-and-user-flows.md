@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Connect Forms to APIs and Asynchronous Data](./062-connect-forms-to-apis-and-asynchronous-data.md) | [Next: Improve Performance and Bundle Size](./064-improve-performance-and-bundle-size.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./062-connect-forms-to-apis-and-asynchronous-data.md">Previous: Connect Forms to APIs and Asynchronous Data</a></td>
+      <td align="right"><a href="./064-improve-performance-and-bundle-size.md">Next: Improve Performance and Bundle Size</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -103,8 +108,13 @@ Ant Design may emit warnings when a test omits a required provider or renders a 
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Connect Forms to APIs and Asynchronous Data](./062-connect-forms-to-apis-and-asynchronous-data.md) | [Next: Improve Performance and Bundle Size](./064-improve-performance-and-bundle-size.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./062-connect-forms-to-apis-and-asynchronous-data.md">Previous: Connect Forms to APIs and Asynchronous Data</a></td>
+      <td align="right"><a href="./064-improve-performance-and-bundle-size.md">Next: Improve Performance and Bundle Size</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

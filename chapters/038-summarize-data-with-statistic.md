@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Present Content with Card, Avatar, Badge, and Tag](./037-present-content-with-card-avatar-badge-and-tag.md) | [Next: Display Collections with List](./039-display-collections-with-list.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./037-present-content-with-card-avatar-badge-and-tag.md">Previous: Present Content with Card, Avatar, Badge, and Tag</a></td>
+      <td align="right"><a href="./039-display-collections-with-list.md">Next: Display Collections with List</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -196,8 +201,13 @@ No. It displays time based on the browser clock. A server must validate any actu
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Present Content with Card, Avatar, Badge, and Tag](./037-present-content-with-card-avatar-badge-and-tag.md) | [Next: Display Collections with List](./039-display-collections-with-list.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./037-present-content-with-card-avatar-badge-and-tag.md">Previous: Present Content with Card, Avatar, Badge, and Tag</a></td>
+      <td align="right"><a href="./039-display-collections-with-list.md">Next: Display Collections with List</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

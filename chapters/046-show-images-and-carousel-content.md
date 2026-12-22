@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Explain Records with Descriptions and Timeline](./045-explain-records-with-descriptions-and-timeline.md) | [Next: Organize Content with Collapse and Calendar](./047-organize-content-with-collapse-and-calendar.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./045-explain-records-with-descriptions-and-timeline.md">Previous: Explain Records with Descriptions and Timeline</a></td>
+      <td align="right"><a href="./047-organize-content-with-collapse-and-calendar.md">Next: Organize Content with Collapse and Calendar</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -204,8 +209,13 @@ Use a gallery when people need to scan, compare, or choose among many images at 
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Explain Records with Descriptions and Timeline](./045-explain-records-with-descriptions-and-timeline.md) | [Next: Organize Content with Collapse and Calendar](./047-organize-content-with-collapse-and-calendar.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./045-explain-records-with-descriptions-and-timeline.md">Previous: Explain Records with Descriptions and Timeline</a></td>
+      <td align="right"><a href="./047-organize-content-with-collapse-and-calendar.md">Next: Organize Content with Collapse and Calendar</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

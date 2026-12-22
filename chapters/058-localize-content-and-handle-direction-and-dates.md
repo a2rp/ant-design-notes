@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Support Accessibility, Keyboard Use, and Semantic DOM](./057-support-accessibility-keyboard-and-semantic-dom.md) | [Next: Customize Brand Styles Safely](./059-customize-brand-styles-safely.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./057-support-accessibility-keyboard-and-semantic-dom.md">Previous: Support Accessibility, Keyboard Use, and Semantic DOM</a></td>
+      <td align="right"><a href="./059-customize-brand-styles-safely.md">Next: Customize Brand Styles Safely</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -137,8 +142,13 @@ Translation keys should describe meaning rather than screen position. Provide co
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Support Accessibility, Keyboard Use, and Semantic DOM](./057-support-accessibility-keyboard-and-semantic-dom.md) | [Next: Customize Brand Styles Safely](./059-customize-brand-styles-safely.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./057-support-accessibility-keyboard-and-semantic-dom.md">Previous: Support Accessibility, Keyboard Use, and Semantic DOM</a></td>
+      <td align="right"><a href="./059-customize-brand-styles-safely.md">Next: Customize Brand Styles Safely</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

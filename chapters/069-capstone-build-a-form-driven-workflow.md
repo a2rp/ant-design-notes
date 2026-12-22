@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Capstone: Build a Responsive Admin Dashboard](./068-capstone-build-a-responsive-admin-dashboard.md) | [Next: Practice Exercises and Solutions](./070-practice-exercises-and-solutions.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./068-capstone-build-a-responsive-admin-dashboard.md">Previous: Capstone: Build a Responsive Admin Dashboard</a></td>
+      <td align="right"><a href="./070-practice-exercises-and-solutions.md">Next: Practice Exercises and Solutions</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -147,8 +152,13 @@ Associate labels with inputs, announce validation errors, keep focus visible, an
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Capstone: Build a Responsive Admin Dashboard](./068-capstone-build-a-responsive-admin-dashboard.md) | [Next: Practice Exercises and Solutions](./070-practice-exercises-and-solutions.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./068-capstone-build-a-responsive-admin-dashboard.md">Previous: Capstone: Build a Responsive Admin Dashboard</a></td>
+      <td align="right"><a href="./070-practice-exercises-and-solutions.md">Next: Practice Exercises and Solutions</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

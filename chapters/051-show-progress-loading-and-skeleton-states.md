@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Give Feedback with Alert, Message, and Notification](./050-give-feedback-with-alert-message-and-notification.md) | [Next: Handle Empty Results and Use Result, Watermark, and QRCode](./052-handle-empty-results-and-use-result-watermark-and-qrcode.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./050-give-feedback-with-alert-message-and-notification.md">Previous: Give Feedback with Alert, Message, and Notification</a></td>
+      <td align="right"><a href="./052-handle-empty-results-and-use-result-watermark-and-qrcode.md">Next: Handle Empty Results and Use Result, Watermark, and QRCode</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -159,8 +164,13 @@ No. Loading means work is pending. Empty means the request succeeded and there i
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Give Feedback with Alert, Message, and Notification](./050-give-feedback-with-alert-message-and-notification.md) | [Next: Handle Empty Results and Use Result, Watermark, and QRCode](./052-handle-empty-results-and-use-result-watermark-and-qrcode.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./050-give-feedback-with-alert-message-and-notification.md">Previous: Give Feedback with Alert, Message, and Notification</a></td>
+      <td align="right"><a href="./052-handle-empty-results-and-use-result-watermark-and-qrcode.md">Next: Handle Empty Results and Use Result, Watermark, and QRCode</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

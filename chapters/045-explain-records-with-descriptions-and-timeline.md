@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Display Hierarchical Data with Tree](./044-display-hierarchical-data-with-tree.md) | [Next: Show Images and Carousel Content](./046-show-images-and-carousel-content.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./044-display-hierarchical-data-with-tree.md">Previous: Display Hierarchical Data with Tree</a></td>
+      <td align="right"><a href="./046-show-images-and-carousel-content.md">Next: Show Images and Carousel Content</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -185,8 +190,13 @@ Use it for read-only review. Use Form fields for editing and validation.
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Display Hierarchical Data with Tree](./044-display-hierarchical-data-with-tree.md) | [Next: Show Images and Carousel Content](./046-show-images-and-carousel-content.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./044-display-hierarchical-data-with-tree.md">Previous: Display Hierarchical Data with Tree</a></td>
+      <td align="right"><a href="./046-show-images-and-carousel-content.md">Next: Show Images and Carousel Content</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Install Ant Design and the Icon Package](./007-install-ant-design-and-the-icon-package.md) | [Next: Structure an Ant Design React Application](./009-structure-an-ant-design-react-application.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./007-install-ant-design-and-the-icon-package.md">Previous: Install Ant Design and the Icon Package</a></td>
+      <td align="right"><a href="./009-structure-an-ant-design-react-application.md">Next: Structure an Ant Design React Application</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -283,8 +288,13 @@ What should you add if completion can fail because the server is unavailable?
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Install Ant Design and the Icon Package](./007-install-ant-design-and-the-icon-package.md) | [Next: Structure an Ant Design React Application](./009-structure-an-ant-design-react-application.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./007-install-ant-design-and-the-icon-package.md">Previous: Install Ant Design and the Icon Package</a></td>
+      <td align="right"><a href="./009-structure-an-ant-design-react-application.md">Next: Structure an Ant Design React Application</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

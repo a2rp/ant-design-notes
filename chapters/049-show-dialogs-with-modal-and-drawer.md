@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Add Context with Tooltip, Popover, and Popconfirm](./048-add-context-with-tooltip-popover-and-popconfirm.md) | [Next: Give Feedback with Alert, Message, and Notification](./050-give-feedback-with-alert-message-and-notification.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./048-add-context-with-tooltip-popover-and-popconfirm.md">Previous: Add Context with Tooltip, Popover, and Popconfirm</a></td>
+      <td align="right"><a href="./050-give-feedback-with-alert-message-and-notification.md">Next: Give Feedback with Alert, Message, and Notification</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -199,8 +204,13 @@ Yes. Use a route for long workflows, deep-linkable content, or tasks that should
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Add Context with Tooltip, Popover, and Popconfirm](./048-add-context-with-tooltip-popover-and-popconfirm.md) | [Next: Give Feedback with Alert, Message, and Notification](./050-give-feedback-with-alert-message-and-notification.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./048-add-context-with-tooltip-popover-and-popconfirm.md">Previous: Add Context with Tooltip, Popover, and Popconfirm</a></td>
+      <td align="right"><a href="./050-give-feedback-with-alert-message-and-notification.md">Next: Give Feedback with Alert, Message, and Notification</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

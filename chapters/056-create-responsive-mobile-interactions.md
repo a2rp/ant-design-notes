@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Build a Dashboard with Ant Design](./055-build-a-dashboard-with-ant-design.md) | [Next: Support Accessibility, Keyboard Use, and Semantic DOM](./057-support-accessibility-keyboard-and-semantic-dom.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./055-build-a-dashboard-with-ant-design.md">Previous: Build a Dashboard with Ant Design</a></td>
+      <td align="right"><a href="./057-support-accessibility-keyboard-and-semantic-dom.md">Next: Support Accessibility, Keyboard Use, and Semantic DOM</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -140,8 +145,13 @@ Do not disable browser zoom. Test at 200 percent zoom and check that labels rema
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Build a Dashboard with Ant Design](./055-build-a-dashboard-with-ant-design.md) | [Next: Support Accessibility, Keyboard Use, and Semantic DOM](./057-support-accessibility-keyboard-and-semantic-dom.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./055-build-a-dashboard-with-ant-design.md">Previous: Build a Dashboard with Ant Design</a></td>
+      <td align="right"><a href="./057-support-accessibility-keyboard-and-semantic-dom.md">Next: Support Accessibility, Keyboard Use, and Semantic DOM</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

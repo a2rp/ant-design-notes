@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Switch Views with Tabs and Segmented Controls](./025-switch-views-with-tabs-and-segmented-controls.md) | [Next: Collect Text with Input, TextArea, and InputNumber](./027-collect-text-with-input-textarea-and-inputnumber.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./025-switch-views-with-tabs-and-segmented-controls.md">Previous: Switch Views with Tabs and Segmented Controls</a></td>
+      <td align="right"><a href="./027-collect-text-with-input-textarea-and-inputnumber.md">Next: Collect Text with Input, TextArea, and InputNumber</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -250,8 +255,13 @@ No. Anchor is for sections within the current document. Use a router or navigati
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Switch Views with Tabs and Segmented Controls](./025-switch-views-with-tabs-and-segmented-controls.md) | [Next: Collect Text with Input, TextArea, and InputNumber](./027-collect-text-with-input-textarea-and-inputnumber.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./025-switch-views-with-tabs-and-segmented-controls.md">Previous: Switch Views with Tabs and Segmented Controls</a></td>
+      <td align="right"><a href="./027-collect-text-with-input-textarea-and-inputnumber.md">Next: Collect Text with Input, TextArea, and InputNumber</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

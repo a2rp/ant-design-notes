@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Show Dialogs with Modal and Drawer](./049-show-dialogs-with-modal-and-drawer.md) | [Next: Show Progress, Loading, and Skeleton States](./051-show-progress-loading-and-skeleton-states.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./049-show-dialogs-with-modal-and-drawer.md">Previous: Show Dialogs with Modal and Drawer</a></td>
+      <td align="right"><a href="./051-show-progress-loading-and-skeleton-states.md">Next: Show Progress, Loading, and Skeleton States</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -171,8 +176,13 @@ Only when the content is urgent enough to interrupt reading. Routine updates are
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Show Dialogs with Modal and Drawer](./049-show-dialogs-with-modal-and-drawer.md) | [Next: Show Progress, Loading, and Skeleton States](./051-show-progress-loading-and-skeleton-states.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./049-show-dialogs-with-modal-and-drawer.md">Previous: Show Dialogs with Modal and Drawer</a></td>
+      <td align="right"><a href="./051-show-progress-loading-and-skeleton-states.md">Next: Show Progress, Loading, and Skeleton States</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Sort, Filter, and Paginate Table Data](./041-sort-filter-and-paginate-table-data.md) | [Next: Make Data Tables Responsive](./043-make-data-tables-responsive.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./041-sort-filter-and-paginate-table-data.md">Previous: Sort, Filter, and Paginate Table Data</a></td>
+      <td align="right"><a href="./043-make-data-tables-responsive.md">Next: Make Data Tables Responsive</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -207,8 +212,13 @@ Remove archived IDs from the data and clear or reconcile selected keys. Confirm 
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Sort, Filter, and Paginate Table Data](./041-sort-filter-and-paginate-table-data.md) | [Next: Make Data Tables Responsive](./043-make-data-tables-responsive.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./041-sort-filter-and-paginate-table-data.md">Previous: Sort, Filter, and Paginate Table Data</a></td>
+      <td align="right"><a href="./043-make-data-tables-responsive.md">Next: Make Data Tables Responsive</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

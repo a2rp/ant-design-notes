@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Organize Content with Collapse and Calendar](./047-organize-content-with-collapse-and-calendar.md) | [Next: Show Dialogs with Modal and Drawer](./049-show-dialogs-with-modal-and-drawer.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./047-organize-content-with-collapse-and-calendar.md">Previous: Organize Content with Collapse and Calendar</a></td>
+      <td align="right"><a href="./049-show-dialogs-with-modal-and-drawer.md">Next: Show Dialogs with Modal and Drawer</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -209,8 +214,13 @@ Usually not. Keep it open, show the failure, and let the user retry or cancel.
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Organize Content with Collapse and Calendar](./047-organize-content-with-collapse-and-calendar.md) | [Next: Show Dialogs with Modal and Drawer](./049-show-dialogs-with-modal-and-drawer.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./047-organize-content-with-collapse-and-calendar.md">Previous: Organize Content with Collapse and Calendar</a></td>
+      <td align="right"><a href="./049-show-dialogs-with-modal-and-drawer.md">Next: Show Dialogs with Modal and Drawer</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

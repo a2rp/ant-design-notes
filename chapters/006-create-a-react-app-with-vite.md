@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Prepare the Development Environment](./005-prepare-the-development-environment.md) | [Next: Install Ant Design and the Icon Package](./007-install-ant-design-and-the-icon-package.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./005-prepare-the-development-environment.md">Previous: Prepare the Development Environment</a></td>
+      <td align="right"><a href="./007-install-ant-design-and-the-icon-package.md">Next: Install Ant Design and the Icon Package</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -333,8 +338,13 @@ The terminal says Vite is running, but your browser is blank. What should you ch
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Prepare the Development Environment](./005-prepare-the-development-environment.md) | [Next: Install Ant Design and the Icon Package](./007-install-ant-design-and-the-icon-package.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./005-prepare-the-development-environment.md">Previous: Prepare the Development Environment</a></td>
+      <td align="right"><a href="./007-install-ant-design-and-the-icon-package.md">Next: Install Ant Design and the Icon Package</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

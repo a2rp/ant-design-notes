@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Compose Reusable Components and Patterns](./060-compose-reusable-components-and-patterns.md) | [Next: Connect Forms to APIs and Asynchronous Data](./062-connect-forms-to-apis-and-asynchronous-data.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./060-compose-reusable-components-and-patterns.md">Previous: Compose Reusable Components and Patterns</a></td>
+      <td align="right"><a href="./062-connect-forms-to-apis-and-asynchronous-data.md">Next: Connect Forms to APIs and Asynchronous Data</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -181,8 +186,13 @@ For long pages, decide whether navigation should preserve scroll position or sta
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Compose Reusable Components and Patterns](./060-compose-reusable-components-and-patterns.md) | [Next: Connect Forms to APIs and Asynchronous Data](./062-connect-forms-to-apis-and-asynchronous-data.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./060-compose-reusable-components-and-patterns.md">Previous: Compose Reusable Components and Patterns</a></td>
+      <td align="right"><a href="./062-connect-forms-to-apis-and-asynchronous-data.md">Next: Connect Forms to APIs and Asynchronous Data</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

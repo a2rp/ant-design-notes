@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Structure an Ant Design React Application](./009-structure-an-ant-design-react-application.md) | [Next: Load Styles and Understand Style Reset](./011-load-styles-and-understand-style-reset.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./009-structure-an-ant-design-react-application.md">Previous: Structure an Ant Design React Application</a></td>
+      <td align="right"><a href="./011-load-styles-and-understand-style-reset.md">Next: Load Styles and Understand Style Reset</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -300,8 +305,13 @@ The entire app should use the same primary color and medium-sized controls. Whic
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Structure an Ant Design React Application](./009-structure-an-ant-design-react-application.md) | [Next: Load Styles and Understand Style Reset](./011-load-styles-and-understand-style-reset.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./009-structure-an-ant-design-react-application.md">Previous: Structure an Ant Design React Application</a></td>
+      <td align="right"><a href="./011-load-styles-and-understand-style-reset.md">Next: Load Styles and Understand Style Reset</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Build Responsive Grids and Breakpoints](./020-build-responsive-grids-and-breakpoints.md) | [Next: Guide Users with Breadcrumbs](./022-guide-users-with-breadcrumbs.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./020-build-responsive-grids-and-breakpoints.md">Previous: Build Responsive Grids and Breakpoints</a></td>
+      <td align="right"><a href="./022-guide-users-with-breadcrumbs.md">Next: Guide Users with Breadcrumbs</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -205,8 +210,13 @@ Yes. Set `wrap` so its children can move to another line when there is not enoug
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Build Responsive Grids and Breakpoints](./020-build-responsive-grids-and-breakpoints.md) | [Next: Guide Users with Breadcrumbs](./022-guide-users-with-breadcrumbs.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./020-build-responsive-grids-and-breakpoints.md">Previous: Build Responsive Grids and Breakpoints</a></td>
+      <td align="right"><a href="./022-guide-users-with-breadcrumbs.md">Next: Guide Users with Breadcrumbs</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

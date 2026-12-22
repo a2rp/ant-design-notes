@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Understand Ant Design and Ant Design of React](./002-understand-ant-design-and-ant-design-of-react.md) | [Next: Review HTML, CSS, JavaScript, and React Foundations](./004-review-html-css-javascript-and-react-foundations.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./002-understand-ant-design-and-ant-design-of-react.md">Previous: Understand Ant Design and Ant Design of React</a></td>
+      <td align="right"><a href="./004-review-html-css-javascript-and-react-foundations.md">Next: Review HTML, CSS, JavaScript, and React Foundations</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -258,8 +263,13 @@ Other clear questions are valid. Each should relate the value to a real user tas
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Understand Ant Design and Ant Design of React](./002-understand-ant-design-and-ant-design-of-react.md) | [Next: Review HTML, CSS, JavaScript, and React Foundations](./004-review-html-css-javascript-and-react-foundations.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./002-understand-ant-design-and-ant-design-of-react.md">Previous: Understand Ant Design and Ant Design of React</a></td>
+      <td align="right"><a href="./004-review-html-css-javascript-and-react-foundations.md">Next: Review HTML, CSS, JavaScript, and React Foundations</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

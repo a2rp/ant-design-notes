@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Customize Global and Component Tokens](./015-customize-global-and-component-tokens.md) | [Next: Use Icons Effectively](./017-use-icons-effectively.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./015-customize-global-and-component-tokens.md">Previous: Customize Global and Component Tokens</a></td>
+      <td align="right"><a href="./017-use-icons-effectively.md">Next: Use Icons Effectively</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -295,8 +300,13 @@ No. The component exposes an edit interaction and callback. The application deci
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Customize Global and Component Tokens](./015-customize-global-and-component-tokens.md) | [Next: Use Icons Effectively](./017-use-icons-effectively.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./015-customize-global-and-component-tokens.md">Previous: Customize Global and Component Tokens</a></td>
+      <td align="right"><a href="./017-use-icons-effectively.md">Next: Use Icons Effectively</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

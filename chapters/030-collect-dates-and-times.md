@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Choose Values with Select, AutoComplete, and Mentions](./029-choose-values-with-select-autocomplete-and-mentions.md) | [Next: Choose Hierarchical and Multiple Values](./031-choose-hierarchical-and-multiple-values.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./029-choose-values-with-select-autocomplete-and-mentions.md">Previous: Choose Values with Select, AutoComplete, and Mentions</a></td>
+      <td align="right"><a href="./031-choose-hierarchical-and-multiple-values.md">Next: Choose Hierarchical and Multiple Values</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -205,8 +210,13 @@ A time like 09:30 has no date or timezone. It becomes a specific instant only wh
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Choose Values with Select, AutoComplete, and Mentions](./029-choose-values-with-select-autocomplete-and-mentions.md) | [Next: Choose Hierarchical and Multiple Values](./031-choose-hierarchical-and-multiple-values.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./029-choose-values-with-select-autocomplete-and-mentions.md">Previous: Choose Values with Select, AutoComplete, and Mentions</a></td>
+      <td align="right"><a href="./031-choose-hierarchical-and-multiple-values.md">Next: Choose Hierarchical and Multiple Values</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

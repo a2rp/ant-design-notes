@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Navigate with Menus](./023-navigate-with-menus.md) | [Next: Switch Views with Tabs and Segmented Controls](./025-switch-views-with-tabs-and-segmented-controls.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./023-navigate-with-menus.md">Previous: Navigate with Menus</a></td>
+      <td align="right"><a href="./025-switch-views-with-tabs-and-segmented-controls.md">Next: Switch Views with Tabs and Segmented Controls</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -196,8 +201,13 @@ Use Popover for custom popup content such as a small interactive panel. Use Drop
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Navigate with Menus](./023-navigate-with-menus.md) | [Next: Switch Views with Tabs and Segmented Controls](./025-switch-views-with-tabs-and-segmented-controls.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./023-navigate-with-menus.md">Previous: Navigate with Menus</a></td>
+      <td align="right"><a href="./025-switch-views-with-tabs-and-segmented-controls.md">Next: Switch Views with Tabs and Segmented Controls</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

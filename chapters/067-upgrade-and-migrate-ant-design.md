@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Use Ant Design with Next.js and Server Rendering](./066-use-ant-design-with-nextjs-and-server-rendering.md) | [Next: Capstone: Build a Responsive Admin Dashboard](./068-capstone-build-a-responsive-admin-dashboard.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./066-use-ant-design-with-nextjs-and-server-rendering.md">Previous: Use Ant Design with Next.js and Server Rendering</a></td>
+      <td align="right"><a href="./068-capstone-build-a-responsive-admin-dashboard.md">Next: Capstone: Build a Responsive Admin Dashboard</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -91,8 +96,13 @@ Use a lockfile and commit the dependency change so the exact dependency graph ca
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Use Ant Design with Next.js and Server Rendering](./066-use-ant-design-with-nextjs-and-server-rendering.md) | [Next: Capstone: Build a Responsive Admin Dashboard](./068-capstone-build-a-responsive-admin-dashboard.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./066-use-ant-design-with-nextjs-and-server-rendering.md">Previous: Use Ant Design with Next.js and Server Rendering</a></td>
+      <td align="right"><a href="./068-capstone-build-a-responsive-admin-dashboard.md">Next: Capstone: Build a Responsive Admin Dashboard</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

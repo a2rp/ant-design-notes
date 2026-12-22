@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Show Images and Carousel Content](./046-show-images-and-carousel-content.md) | [Next: Add Context with Tooltip, Popover, and Popconfirm](./048-add-context-with-tooltip-popover-and-popconfirm.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./046-show-images-and-carousel-content.md">Previous: Show Images and Carousel Content</a></td>
+      <td align="right"><a href="./048-add-context-with-tooltip-popover-and-popconfirm.md">Next: Add Context with Tooltip, Popover, and Popconfirm</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -207,8 +212,13 @@ Use DatePicker for a single date field in a form. Use Calendar when browsing dat
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Show Images and Carousel Content](./046-show-images-and-carousel-content.md) | [Next: Add Context with Tooltip, Popover, and Popconfirm](./048-add-context-with-tooltip-popover-and-popconfirm.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./046-show-images-and-carousel-content.md">Previous: Show Images and Carousel Content</a></td>
+      <td align="right"><a href="./048-add-context-with-tooltip-popover-and-popconfirm.md">Next: Add Context with Tooltip, Popover, and Popconfirm</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

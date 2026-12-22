@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Choose Hierarchical and Multiple Values](./031-choose-hierarchical-and-multiple-values.md) | [Next: Build Forms with Form and Form.Item](./033-build-forms-with-form-and-formitem.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./031-choose-hierarchical-and-multiple-values.md">Previous: Choose Hierarchical and Multiple Values</a></td>
+      <td align="right"><a href="./033-build-forms-with-form-and-formitem.md">Next: Build Forms with Form and Form.Item</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -269,8 +274,13 @@ Use `onChange` when the interface needs to react continuously while a color chan
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Choose Hierarchical and Multiple Values](./031-choose-hierarchical-and-multiple-values.md) | [Next: Build Forms with Form and Form.Item](./033-build-forms-with-form-and-formitem.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./031-choose-hierarchical-and-multiple-values.md">Previous: Choose Hierarchical and Multiple Values</a></td>
+      <td align="right"><a href="./033-build-forms-with-form-and-formitem.md">Next: Build Forms with Form and Form.Item</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

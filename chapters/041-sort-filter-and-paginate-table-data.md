@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Build Tables with Table](./040-build-tables-with-table.md) | [Next: Select and Edit Table Rows](./042-select-and-edit-table-rows.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./040-build-tables-with-table.md">Previous: Build Tables with Table</a></td>
+      <td align="right"><a href="./042-select-and-edit-table-rows.md">Next: Select and Edit Table Rows</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -198,8 +203,13 @@ No. Empty means a successful query had zero results. A failure means the request
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Build Tables with Table](./040-build-tables-with-table.md) | [Next: Select and Edit Table Rows](./042-select-and-edit-table-rows.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./040-build-tables-with-table.md">Previous: Build Tables with Table</a></td>
+      <td align="right"><a href="./042-select-and-edit-table-rows.md">Next: Select and Edit Table Rows</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

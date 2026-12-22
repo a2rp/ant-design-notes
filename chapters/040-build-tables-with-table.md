@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Display Collections with List](./039-display-collections-with-list.md) | [Next: Sort, Filter, and Paginate Table Data](./041-sort-filter-and-paginate-table-data.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./039-display-collections-with-list.md">Previous: Display Collections with List</a></td>
+      <td align="right"><a href="./041-sort-filter-and-paginate-table-data.md">Next: Sort, Filter, and Paginate Table Data</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -230,8 +235,13 @@ No. A table is useful for shared fields and comparison. A list is often clearer 
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Display Collections with List](./039-display-collections-with-list.md) | [Next: Sort, Filter, and Paginate Table Data](./041-sort-filter-and-paginate-table-data.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./039-display-collections-with-list.md">Previous: Display Collections with List</a></td>
+      <td align="right"><a href="./041-sort-filter-and-paginate-table-data.md">Next: Sort, Filter, and Paginate Table Data</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

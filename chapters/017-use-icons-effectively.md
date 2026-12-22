@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Display Text with Typography](./016-display-text-with-typography.md) | [Next: Build Actions with Button and FloatButton](./018-build-actions-with-button-and-floatbutton.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./016-display-text-with-typography.md">Previous: Display Text with Typography</a></td>
+      <td align="right"><a href="./018-build-actions-with-button-and-floatbutton.md">Next: Build Actions with Button and FloatButton</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -177,8 +182,13 @@ Yes. A class is useful for repeated visual styling. For state-sensitive colors, 
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Display Text with Typography](./016-display-text-with-typography.md) | [Next: Build Actions with Button and FloatButton](./018-build-actions-with-button-and-floatbutton.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./016-display-text-with-typography.md">Previous: Display Text with Typography</a></td>
+      <td align="right"><a href="./018-build-actions-with-button-and-floatbutton.md">Next: Build Actions with Button and FloatButton</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Capstone: Build a Form-Driven Workflow](./069-capstone-build-a-form-driven-workflow.md) | [Next: Glossary, Troubleshooting, and Next Steps](./071-glossary-troubleshooting-and-next-steps.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./069-capstone-build-a-form-driven-workflow.md">Previous: Capstone: Build a Form-Driven Workflow</a></td>
+      <td align="right"><a href="./071-glossary-troubleshooting-and-next-steps.md">Next: Glossary, Troubleshooting, and Next Steps</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -281,8 +286,13 @@ For each solution, explain the data flow, name the accessible control, and descr
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Capstone: Build a Form-Driven Workflow](./069-capstone-build-a-form-driven-workflow.md) | [Next: Glossary, Troubleshooting, and Next Steps](./071-glossary-troubleshooting-and-next-steps.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./069-capstone-build-a-form-driven-workflow.md">Previous: Capstone: Build a Form-Driven Workflow</a></td>
+      <td align="right"><a href="./071-glossary-troubleshooting-and-next-steps.md">Next: Glossary, Troubleshooting, and Next Steps</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

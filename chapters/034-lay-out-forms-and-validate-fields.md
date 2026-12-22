@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Build Forms with Form and Form.Item](./033-build-forms-with-form-and-formitem.md) | [Next: Build Dynamic Forms and Dependent Fields](./035-build-dynamic-forms-and-dependent-fields.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./033-build-forms-with-form-and-formitem.md">Previous: Build Forms with Form and Form.Item</a></td>
+      <td align="right"><a href="./035-build-dynamic-forms-and-dependent-fields.md">Next: Build Dynamic Forms and Dependent Fields</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -256,8 +261,13 @@ Do not use placeholder as the only label. It disappears during typing and may no
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Build Forms with Form and Form.Item](./033-build-forms-with-form-and-formitem.md) | [Next: Build Dynamic Forms and Dependent Fields](./035-build-dynamic-forms-and-dependent-fields.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./033-build-forms-with-form-and-formitem.md">Previous: Build Forms with Form and Form.Item</a></td>
+      <td align="right"><a href="./035-build-dynamic-forms-and-dependent-fields.md">Next: Build Dynamic Forms and Dependent Fields</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

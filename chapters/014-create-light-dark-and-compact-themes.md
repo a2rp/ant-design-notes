@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Work with Design Tokens and Theme Algorithms](./013-work-with-design-tokens-and-theme-algorithms.md) | [Next: Customize Global and Component Tokens](./015-customize-global-and-component-tokens.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./013-work-with-design-tokens-and-theme-algorithms.md">Previous: Work with Design Tokens and Theme Algorithms</a></td>
+      <td align="right"><a href="./015-customize-global-and-component-tokens.md">Next: Customize Global and Component Tokens</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -266,8 +271,13 @@ Those colors are likely hard-coded in your CSS. Use tokens through `theme.useTok
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Work with Design Tokens and Theme Algorithms](./013-work-with-design-tokens-and-theme-algorithms.md) | [Next: Customize Global and Component Tokens](./015-customize-global-and-component-tokens.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./013-work-with-design-tokens-and-theme-algorithms.md">Previous: Work with Design Tokens and Theme Algorithms</a></td>
+      <td align="right"><a href="./015-customize-global-and-component-tokens.md">Next: Customize Global and Component Tokens</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

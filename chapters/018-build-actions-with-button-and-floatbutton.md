@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Use Icons Effectively](./017-use-icons-effectively.md) | [Next: Compose Pages with Layout](./019-compose-pages-with-layout.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./017-use-icons-effectively.md">Previous: Use Icons Effectively</a></td>
+      <td align="right"><a href="./019-compose-pages-with-layout.md">Next: Compose Pages with Layout</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -223,8 +228,13 @@ Set `htmlType="button"`. Use `htmlType="submit"` for the form submission action.
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Use Icons Effectively](./017-use-icons-effectively.md) | [Next: Compose Pages with Layout](./019-compose-pages-with-layout.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./017-use-icons-effectively.md">Previous: Use Icons Effectively</a></td>
+      <td align="right"><a href="./019-compose-pages-with-layout.md">Next: Compose Pages with Layout</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

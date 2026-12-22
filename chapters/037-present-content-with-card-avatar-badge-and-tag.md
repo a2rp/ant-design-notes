@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Connect Custom Controls and Asynchronous Validation](./036-connect-custom-controls-and-asynchronous-validation.md) | [Next: Summarize Data with Statistic](./038-summarize-data-with-statistic.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./036-connect-custom-controls-and-asynchronous-validation.md">Previous: Connect Custom Controls and Asynchronous Validation</a></td>
+      <td align="right"><a href="./038-summarize-data-with-statistic.md">Next: Summarize Data with Statistic</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -232,8 +237,13 @@ Yes, but label actions clearly and ensure they are separate keyboard controls. A
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Connect Custom Controls and Asynchronous Validation](./036-connect-custom-controls-and-asynchronous-validation.md) | [Next: Summarize Data with Statistic](./038-summarize-data-with-statistic.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./036-connect-custom-controls-and-asynchronous-validation.md">Previous: Connect Custom Controls and Asynchronous Validation</a></td>
+      <td align="right"><a href="./038-summarize-data-with-statistic.md">Next: Summarize Data with Statistic</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>

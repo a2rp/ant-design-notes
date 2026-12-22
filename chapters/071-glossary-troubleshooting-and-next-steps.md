@@ -2,9 +2,14 @@
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Practice Exercises and Solutions](./070-practice-exercises-and-solutions.md) | [All chapters](../README.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./070-practice-exercises-and-solutions.md">Previous: Practice Exercises and Solutions</a></td>
+      <td align="right"><a href="../README.md">All chapters</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
 
@@ -140,8 +145,13 @@ The 71 chapters now form a path from foundations through components, routing, fo
 
 <hr>
 
-| Previous chapter | Next chapter |
-| :--- | ---: |
-| [Previous: Practice Exercises and Solutions](./070-practice-exercises-and-solutions.md) | [All chapters](../README.md) |
+<table>
+  <tbody>
+    <tr>
+      <td><a href="./070-practice-exercises-and-solutions.md">Previous: Practice Exercises and Solutions</a></td>
+      <td align="right"><a href="../README.md">All chapters</a></td>
+    </tr>
+  </tbody>
+</table>
 
 <hr>
